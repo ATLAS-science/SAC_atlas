@@ -1,0 +1,78 @@
+# SAC 1990
+# source: Crossref (https://api.crossref.org/), read 2026-12-14: the papers of the IEEE proceedings
+#   of the 1990 Symposium on Applied Computing, which dblp does not list
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04)
+# A person is joined to a dblp person when exactly one SAC author or exactly one dblp person
+# has the same full name; the others are written by name only.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# Left out: 0 records with no authors.
+Information technology information resources: the haves, the have nots | D.D. Fisher {D. D. Fisher Dblpbhaxihie}
+A depth-first approach to system integration | A.T.-I. Yaung {Alan T. Yaung Dblpcfxdahd}
+A design approach for a distributed test automation system | S. Glicker {S. Glicker Dblpbhaxjaad}; F. Hosch
+Correspondent computing for software implementation fault tolerance | P.-N. Lee {P.-N. Lee Dblpfixbcie}; J. Blankenship
+Classification of medical software | P. Schneider; M.L.A. Hines
+Neural networks for invariant object recognition | A.D. Kulkarni {A.D. Kulkarni Dblpibxgeib}; A.C. Yap; P. Byars {P. Byars Dblpbgbxhggj}
+Comparing learning accuracies of neural nets and decision-tree classifier systems | A.K. Rigler {A. K. Rigler Dblpcixdeci}; D.C. St. Clair {Daniel C. St. Clair Dblpibxecdi}
+An improved n-dimensional self-organizing neural network simulator | C. Wheatley
+A spreadsheet method for studying neural networks | D.C. Walter; M.M. McMillan
+The functional data model and a dataflow style of query processing | F. Golshani
+DAVID: NASA's heterogeneous distributed database management system | B. Bhasker; S.-H.S. Huang; B.E. Jacobs
+Incremental clustering for dynamic document databases | F. Can; N.D. Drochak
+Improvement of concurrency control within object-oriented database systems | S. Wang
+A backpropagation system for hypercubes | G. Whitson {G. Whitson Dblpgcxchgh}; C. Wu; A. Ermongkonchai {A. Ermongkonchai Dblpbhaxiigh}; J. Weber
+Parallelization of the dynamic programming algorithm for the matrix chain product on a hypercube | S.A. Strate {S.A. Strate Dblpabxeije}; R.L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+A functional program describing a simple reservoir model and its potential for parallel computation | R.L. Page; M.E. Sexton; R.L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+Parallel algorithms on a mesh with multiple broadcasting | C.-H. Lung
+Automatic knowledge acquisition for expert systems | M.W. Wheeler {M.W. Wheeler Dblpbhaxihij}; M. Schneider
+A knowledge-based assistant for pesticide identification | P. Schneider; S.K. Graham
+Building critiquing expert systems in Prolog | M. Shifman
+The design of an object-oriented modular expert system shell | J.C. Na; B.E. Mayfield; K.M. George {K. M. George Dblpbjxbbed}
+Ternary Boolean algebra unification | R. Wilkerson {Ralph W. Wilkerson Dblpcbxfecj}; D. Murphy; J. Jenness; B. Pinet; D. Brazeal
+Denotational semantics-directed compilation using Prolog | A. Pan; B.R. Bryant {Barrett R. Bryant Dblpbxbrbryant}
+A logic based approach to the recognition of overlapping 2-D geometrical objects | D. Roach; H. Berghel {Hal Berghel Dblpbxhalberghel}; Y. Cheng
+Structural properties of the graph of augmented sparse approximate inverses | J.D.F. Cosgrove; J.C. Diaz {J. C. Diaz Dblpacxgfbg}
+Graph processing by which to evacuate a mine | T.M. Hughes
+A statistical mechanics approach to the directed Steiner problem on networks | L.J. Osborne {L.J. Osborne Dblphaxdifb}
+An application algorithm for the via minimization problem in channel routing | H. Kim
+An expert decision support system for auditor 'going concern' evaluations | C.R. Harris; W.T. Harris
+An expert system solution to a constraint satisfaction problem in academic administration | G. McDonald; M. McDonald
+Expert systems as overlapping logical theories | D. Roach; H. Berghel {Hal Berghel Dblpbxhalberghel}
+A rule based expert system for check routing and cash letter management | J. Chamberlin; D. Mooney; A. Caraway; J. Talburt {John R. Talburt Dblpgbxfjia}
+A conceptual view of temporal databases | E.J. Coburn
+Reload in a main memory database system: MARS | L. Gruenwald {L. Gruenwald Dblpgxlegruenwald}; M. Eich
+Query optimization in the ADDS multidatabase system | T. Reyes; W. Lee; P. Olson; G. Thomas; G. Thompson; B. Vassaur
+Assignment of term descriptors to clusters | S.K. Bhatia {Sanjiv K. Bhatia Dblpdjxdfhf}; J.S. Deogun {Jitender S. Deogun Dblpdxjitendersdeogun}; V.V. Raghavan
+Using active messages to implement office procedures | D.Y. Liu; K. Wong; E.A. Unger {E.A. Unger Dblpgcxfed}
+Temporal specification of an integrity kernel for multimedia office systems | S. Ramanna; J.F. Peters; E.A. Unger {E.A. Unger Dblpgcxfed}
+A database model for user interface management systems | G.T. Anderson; L. Wang; R. Madabhushi
+A semantic interpreter for a transportable command language interface | L.E. Moore; M.B. O'Neal {Michael B. O'Neal Dblpjjxefce}
+Approximate string matching and the automation of word games | H. Berghel {Hal Berghel Dblpbxhalberghel}; D. Roach; J. Talburt {John R. Talburt Dblpgbxfjia}
+Generation of solution sets for unconstrained crossword puzzles | G. Harris
+On the Bayesian estimation and computation of the number of solutions to crossword puzzles | G.H. Harris {G. H. Harris Dblpidxbaab}; J.J.H. Forster {John J. H. Forster Dblphgxdgb}
+Connection Machine implementation of an appropriate inverse preconditioning with minimum residual iteration | J.C. Diaz {J. C. Diaz Dblpacxgfbg}; T. Mansfield
+CONDUCTOR: a model for reliable interprocess communication | J.F. Peters; S. Ramanna
+Monitoring distributed embedded systems | R. Ford
+A parallel algorithm for the symmetric eigenvalue problem | M.G.-M. Thio; S.K. Dhall {Sudarshan K. Dhall Dblpgixgihi}; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}
+FRED: a frame-based methodology for representing the entry-relationship diagrams | H. Saiedian {Hossein Saiedian Dblpsxhosseinsaiedian}; T.J. Strasser
+IAM: an RDBMS implementation architecture for microcomputers | R. Hashemi-Nassab
+A common user software interface for shared microcomputers | P.C. Isaacson; T.A. Scott
+Prioritized protocols for multi-bus local area networks | X.J. Ma; N. Subramanian
+Decentralized multi-point routing in wide area networks | N. Subramanian; S. Liu
+Message routing algorithms for static task scheduling | M.-F. Wang
+Object-oriented database support for hierarchical performance modeling of real-time distributed software systems | R.A. Ammar; P. Zhang
+Description of a new approach to object inheritance | H.M. Al-Haddad {H. M. Al-Haddad Dblphcxfgac}; K.M. George {K. M. George Dblpbjxbbed}; M.H. Samadzadeh {Mansur H. Samadzadeh Dblpsxmansurhsamadzadeh}
+Management of spatial data: basic issues and some solutions | E. Clementini {E. Clementini Dblpijxeich}; P. Di Felice {P. Di Felice Dblpgcxccjb}
+'Deercare'-a deer population and hunting simulation model | C.C. Barnett; D.J. Stewart; C.J. Amlaner
+The introduction of simulation modeling to wildlife management in Arkansas | C.J. Amlaner; C.C. Barnett; D.J. Stewart
+User friendly front end for a MPS PC program | J.-I. Perng; E. Unger {E.A. Unger Dblpgcxfed}
+PC based software for real time decoding and partial encoding IFS codes | V.R. Doshi; S.R. McNeill
+Automatic vectorization of scanned engineering drawings | A. Manesh; J. Wrobel; J. Gao
+A distributed group tool for issue analysis | S. Hayne; T. Purdin {Titus D. M. Purdin Dblpbcxgeic}
+A fast Pascal program for the product of large sparse matrices on personal computers | A. Agnifili; P. Di Felice {P. Di Felice Dblpgcxccjb}
+Compressing tries for storing dictionaries | T.D.M. Purdin {Titus D. M. Purdin Dblpbcxgeic}
+A faster algorithm for weighted distance tiles | J.A. Hoskins {Josiah A. Hoskins Dblpbexbdeb}; W.D. Hoskins {W. D. Hoskins Dblpiexdbed}
+Data compression with Huffman coding; an efficient dynamic implementation using file partitioning | F. Saeed; H. Lu; G.E. Hedrick {George E. Hedrick Dblpecxgejc}
+The generalized M/G/C//N-queue as a model for time-sharing systems | A. Tehranipour {A. Tehranipour Dblpbccxbdbh}; L. Lipsky {L. Lipsky Dblpdgxegfe}
+A highly reliable pyramid tree network architecture | M. Mohsin; B. Gupta {B. Gupta Dblpbexefgf}
+The conditional and residual waiting time distributions of the M/G/1 queue | A. van de Liefvoort {A. van de Liefvoort Dblpcjxecdc}
+Evolution of architectural design representations | R.E. Courtney; D.A. Gustafson

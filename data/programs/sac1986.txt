@@ -1,0 +1,22 @@
+# SAC 1986
+# source: https://dblp.org/db/conf/sac/ (tracks as headed on the dblp page of 1986)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
+# A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
+# Left out: 0 records with no authors.
+@session Invited Presentation | 
+@invited Performance of advanced architectures | Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+@session Contributed Presentations | 
+Experiences with the Intel Hypercube | William J. Ouchark {William J. Ouchark Dblpbhaxjajc}; Jay A. Davis {Jay A. Davis Dblpbhaxiidb}; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}; Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}
+A Mathematical Software Environment | Donald L. Williams {Donald L. Williams Dblpbhaxjaja}
+Incorporating software engineering techniques into a computer architecture course | Arlen N. Long {Arlen N. Long Dblpbcxbgec}; Sharilyn A. Thoreson {Sharilyn A. Thoreson Dblpefxeggj}
+CADD for Conoco exploration | Kendall White {Kendall White Dblphcxeihi}
+Microcomputer technology for drilling | Henry D. Shapiro {Henry D. Shapiro Dblpiexfeb}; B. V. Randall {B. V. Randall Dblpbhaxijje}
+The Oklahoma advanced parallel processing research facility | J. C. Diaz {J. C. Diaz Dblpacxgfbg}
+The versatility of color mapping | Samuel P. Uselton {Samuel P. Uselton Dblpddxfib}; Mark E. Lee {Mark E. Lee Dblpbgxeeaf}; Randy A. Brown {Randy A. Brown Dblpbhaxiihf}
+The study of a new parametrized spline algorithm | Bai-Jiun Tu {Bai-Jiun Tu Dblpbhaxihfi}; Yu-Tang Fei {Yu-Tang Fei Dblpbhaxijjg}
+Calculating the block preconditioner on parallel multivector processors | J. C. Diaz {J. C. Diaz Dblpacxgfbg}
+Design issues in distributed multidatabase systems | Glenn R. Thompson {Glenn R. Thompson Dblpfcxdgif}; Yuri Breitbart {Yuri Breitbart Dblpbxyuribreitbart}
+A parallel Data Base Machine for query translation in a distributed database system | M. Mehdi Owrang O. {M. Mehdi Owrang O. Dblpgdxdagd}; Massoud Omidvar {Massoud Omidvar Dblpjjxcabi}
+Dividing patterns into deterministic regions | Binh Duong {Binh Duong Dblpbhaxiiee}; K. M. George {K. M. George Dblpbjxbbed}
+Applying program restructuring to dataflow environments | Sharilyn A. Thoreson {Sharilyn A. Thoreson Dblpefxeggj}; Arlen N. Long {Arlen N. Long Dblpbcxbgec}

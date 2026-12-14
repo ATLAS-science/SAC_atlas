@@ -1,0 +1,128 @@
+# SAC 1998
+# source: https://dblp.org/db/conf/sac/ (tracks as headed on the dblp page of 1998)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
+# GAP: no tracks or sessions (the proceedings list the papers only).
+# Left out: 0 records with no authors.
+@keynote Beowulf PC clusters: breaking the cost barrier to high end application computing (keynote address - abstract) | Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}
+Synchronizing group transaction with rendezvous in a distributed Ada environment | Marta Patiño-Martínez {Marta Patiño-Martínez Dblpjhxdaeb}; Ricardo Jiménez-Peris {Ricardo Jiménez-Peris Dblpeaxeiag}; Sergio Arévalo {Sergio Arévalo Dblpccxejdh}
+Strategies for developing reusable software components in Ada-95 | Shan Barkataki {Shan Barkataki Dblpehxdggc}; Stuart Harte {Stuart Harte Dblpijxei}; Patricia J. Dousette {Patricia J. Dousette Dblpcexgcci}; Gary Johnson {Gary Johnson Dblpgbxfadb}
+Light analysis of complex systems | Massimo Marchiori {Massimo Marchiori Dblpmxmmarchiori}
+Parallel genetic algorithm to solve the satisfiability problem | Nicole Nemer-Preece {Nicole Nemer-Preece Dblpjdxdjbh}; Ralph W. Wilkerson {Ralph W. Wilkerson Dblpcbxfecj}
+Off-line scheduling of a real-time system | Klaus Schild {Klaus Schild Dblpiexejfj}; Jörg Würtz {Jörg Würtz Dblpwxjorgwurtz}
+Succinct model semantics: a simple model for inclusive interpretations | Sei Chun {Sei Chun Dblpfexceb}; Huizhu Lu {Huizhu Lu Dblpdexddhc}; Jonghoon Chun {Jonghoon Chun Dblphaxdhdd}
+Incorporating multi-pass attribute grammars for the high-level synthesis of ASICs | George Economakos {George Economakos Dblpfhxfajg}; George K. Papakonstantinou {George K. Papakonstantinou Dblpiixcagj}; Panayotis Tsanakas {Panayotis Tsanakas Dblpgdxfihf}
+Recursive, object-oriented structures for molecular modeling | Curtis Lisle {Curtis Lisle Dblpfexebjb}; Rebecca J. Parsons {Rebecca J. Parsons Dblphfxdjdj}
+The development of profiles for children with attention deficit disorder and monkeys: a neural network approach | Ray R. Hashemi {Ray R. Hashemi Dblpgbxfggc}; Michael S. Terry {Michael S. Terry Dblpagxciaf}; Alexander A. Tyler {Alexander A. Tyler Dblpeexcgfi}; William Slikker {William Slikker Dblpafxfhha}; Merle G. Paule {Merle G. Paule Dblphjxcdbh}
+Maximum likelihood based classification for the microstructure of human sleep | José Allen Lima {José Allen Lima Dblpajxehbf}; Agostinho C. Rosa {Agostinho C. Rosa Dblprxagostinhocrosa}
+Classification and organizational issues in distributed problem solving | Mehdi T. Harandi {Mehdi T. Harandi Dblphxmehditharandi}; G. Rendon {G. Rendon Dblpjcxbja}
+Enhancing the exploitation of data mining in relational database systems via the rough sets theory including precision variables | Fernando Machuca {Fernando Machuca Dblpjexgiba}; Marta Millán {Marta Millán Dblpeixeefb}
+Evaluating multi-valued inverse functions using clustering and fuzzy approximations | Maria A. Walden {Maria A. Walden Dblphgxcjjc}; Marwan Bikdash {Marwan Bikdash Dblpbjxcejh}; Abdollah Homaifar {Abdollah Homaifar Dblpjbxiei}
+Incremental construction of torus networks | Nobuyuki Nezu {Nobuyuki Nezu Dblpgixbfgh}; Huizhu Lu {Huizhu Lu Dblpdexddhc}
+Routing algorithms for tree-hypercube networks | Mahmoud Al-Omari {Mahmoud Al-Omari Dblpeixbeij}; Hani Abu-Salem {Hani Abu-Salem Dblphaxfifc}
+Replacement algorithms for object caching | Saied Hosseini-Khayat {Saied Hosseini-Khayat Dblpiixgceb}
+Analysis of buffer replacement policies for WWW proxy | Ilhwan Kim {Ilhwan Kim Dblpbgxchhe}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}; Joonwon Lee {Joonwon Lee Dblpcjxdhcd}
+Design issues and alternatives for setting up real-time interactive Telelectures | Constantin Arapis {Constantin Arapis Dblphhxfeg}; Dimitri Konstantas {Dimitri Konstantas Dblpbbxeaai}; Thomi Pilioura {Thomi Pilioura Dblpcixgggc}
+Towards a MASC appliances-based educational paradigm | Sandeep Chatterjee {Sandeep Chatterjee Dblpagxfhhc}
+A multimedia system for interactive learning of organ literature | Suna Chung {Suna Chung Dblphaxebgj}; Sam Chung {Sam Chung Dblpccxbajb}
+Specification-consistent coordination model for computations | Edgar F. A. Lederer {Edgar F. A. Lederer Dblpcjxfdjh}; Romeo A. Dumitrescu {Romeo A. Dumitrescu Dblpjhxbdbd}
+Coordinating distributed applets with Shade/Java | Paolo Ciancarini {Paolo Ciancarini Dblpcxpciancarini}; Davide Rossi {Davide Rossi Dblpedxcibfyc}
+Using coordination for cooperative constraint solving | Farhad Arbab {Farhad Arbab Dblpcfxdfbi}; Éric Monfroy {Eric Monfroy Dblpcjxfide}
+Coordinating autonomous entities | Oliver Krone {Oliver Krone Dblpebxgdei}; Fabrice Chantemargue {Fabrice Chantemargue Dblpfdxdgea}; Thierry Dagaeff {Thierry Dagaeff Dblpiixeigf}; Michael Schumacher {Michael Schumacher Dblpgfxfci}; Béat Hirsbrunner {Béat Hirsbrunner Dblpedxbacf}
+A software architecture for distributed control systems and its transition system semantics | Marcello M. Bonsangue {Marcello M. Bonsangue Dblpjjxfgfc}; Joost N. Kok {Joost N. Kok Dblpkxjoostnkok}; Maarten Boasson {Maarten Boasson Dblpcdxdddc}; Edwin D. de Jong {Edwin D. de Jong Dblpigxfee}
+On the expressive power of a language for programming coordination media | Enrico Denti {Enrico Denti Dblpacxbbad}; Antonio Natali {Antonio Natali Dblpnxantonionatali}; Andrea Omicini {Andrea Omicini Dblpoxandreaomicini}
+Open, distributed coordination with finesse | Andrew Berry {Andrew Berry Dblpggxchjayb}; Simon M. Kaplan {Simon M. Kaplan Dblphaxbcgb}
+Modelling activities in information systems using the coordination language MANIFOLD | George A. Papadopoulos {George A. Papadopoulos Dblppxgeorgeangelospapadopoulos}; Farhad Arbab {Farhad Arbab Dblpcfxdfbi}
+Multilingual and multiparadigm integration of a tuple channel-based coordination model | Manuel Díaz {Manuel Díaz Dblpdxmanueldiaz}; Bartolomé Rubio {Bartolomé Rubio Dblphixfhgi}; José M. Troya {José M. Troya Dblptxjosemtroya}
+A specification language for the WIDE workflow model | Daniel Kim Chung Chan {Daniel Kim Chung Chan Dblpbigxjdbd}; Jochem Vonk {Jochem Vonk Dblpgexdccf}; Gabriel Sanchez {Gabriel Sanchez Dblpigxgicd}; Paul W. P. J. Grefen {Paul W. P. J. Grefen Dblpgxpaulwpjgrefen}; Peter M. G. Apers {Peter M. G. Apers Dblpaxpetermgapers}
+Coordination in information systems based on an object-oriented framework | Rob L. W. van de Weg {Rob L. W. van de Weg Dblpcjxgagf}; Rolf Engmann {Rolf Engmann Dblpfjxffai}
+4DIS: a temporal framework for unifying meta-data and data evolution | Antonio Si {Antonio Si Dblpdfxfjfi}; Hong Va Leong {Hong Va Leong Dblplxhongvaleong}; Peter Y. Wu {Peter Y. Wu Dblpchxdicg}
+A tour on the TriGS active database system - architectue and implementation | Gerti Kappel {Gerti Kappel Dblpkxgkappel}; Stefan Rausch-Schott {Stefan Rausch-Schott Dblpegxbhc}; Werner Retschitzegger {Werner Retschitzegger Dblprxwretschitzegger}
+View maintenance and change notification for application program views | Martin Staudt {Martin Staudt Dblpgfxdffb}; Christoph Quix {Christoph Quix Dblpqxchristophquix}; Manfred A. Jeusfeld {Manfred A. Jeusfeld Dblpjxmanfredajeusfeld}
+Spatio-temporal database support for legacy applications | Michael H. Böhlen {Michael H. Böhlen Dblpbxmichaelhbohlen}; Christian S. Jensen {Christian S. Jensen Dblpjxchristiansjensen}; Bjørn Skjellaug {Bjørn Skjellaug Dblpjdxcidg}
+Towards historical R-trees | Mario A. Nascimento {Mario A. Nascimento Dblpnxmarioanascimento}; Jefferson R. O. Silva {Jefferson R. O. Silva Dblpaexdacd}
+Support to content-based image query in object-oriented databases | Caetano Traina Jr. {Caetano Traina Jr. Dblptxcaetanotrainajr}; Agma J. M. Traina {Agma J. M. Traina Dblptxagmajmtraina}; Rildo R. dos Santos {Rildo R. dos Santos Dblpfdxgghj}; Edna Y. Senzako {Edna Y. Senzako Dblphdxgegc}
+Querying virtual videos using path and temporal expressions | Rafael Lozano {Rafael Lozano Dblphbxdide}; Hervé Martin {Hervé Martin Dblpaixfjfg}
+An overview of post information warfare data recovery | Brajendra Panda {Brajendra Panda Dblpfcxcbbc}; Joseph Giordano {Joseph Giordano Dblpabxdgdi}
+@invited Algebraic aspects of fuzzy logic (invited talk) | Antonio Di Nola {Antonio Di Nola Dblpgbxdfb}
+Families of fuzzy implication operators within measure M1 and their pseudo-strict | Nasreddine Hallam {Nasreddine Hallam Dblpbexgfjf}; Kok Meng Yew {Kok Meng Yew Dblpbgxhhh}
+Object oriented process modeling with fuzzy logic | Luigi Benedicenti {Luigi Benedicenti Dblpbfxdajg}; Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}; Tullio Vernazza {Tullio Vernazza Dblpcexehej}; Andrea Valerio {Andrea Valerio Dblpijxcdhe}
+Fast recall of reusable fuzzy plans using acyclic directed graph memory | Moataz A. Ahmed {Moataz A. Ahmed Dblpaexgihi}; Ernesto Damiani {Ernesto Damiani Dblpdxedamiani}; David C. Rine {David C. Rine Dblpegxich}
+Fuzzy clustering improves convergence of the backpropagation algorithm | Adel M. Abunawass {Adel M. Abunawass Dblpafxeigj}; Opinderjit Singh Bhella {Opinderjit Singh Bhella Dblpcexggdf}; Min Ding {Min Ding Dblpjixdfja}; Weiqun Li {Weiqun Li Dblpjaxffej}
+Adaptive control of Bolu highway tunnel ventilation system using fuzzy logic | Ercüment Karakas {Ercüment Karakas Dblpjaxbheh}; Hasan Külünk {Hasan Külünk Dblpjaxigi}
+Fuzzy logic based noise reduction of digitally recorded speech signal | Nevcihan Duru {Nevcihan Duru Dblpgdxgicg}; Tarik Duru {Tarik Duru Dblpjcxbggf}; Nurettin Abut {Nurettin Abut Dblpejxgbgg}
+Tuning fuzzy software components with a distributed evolutionary engine | Andrea Bottari {Andrea Bottari Dblpecxfife}; Gianni Degli Antoni {Gianni Degli Antoni Dblpbixgbaj}; Andrea Tettamanzi {Andrea G. B. Tettamanzi Dblptxandreatettamanzi}
+ANATEMA: a neural approach to extended markup of SGML documents | Ottavio M. D'Antona {Ottavio M. D'Antona Dblpcjxeegh}; M. W. Lo Campo {M. W. Lo Campo Dblpcbxgebf}
+A combinatorial evolution strategy for dynamic channel assignment in cellular radio | Harilaos G. Sandalidis {Harilaos G. Sandalidis Dblpdbxefbj}; Peter P. Stavroulakis {Peter P. Stavroulakis Dblpaixbhbj}; Joe Rodriguez-Tellez {Joe Rodriguez-Tellez Dblphgxhgi}
+Group classification using a mix of genetic programming and genetic algorithms | Aaron H. Konstam {Aaron H. Konstam Dblpbcxbdhe}
+Comparing decoding algorithms in a weight-coded GA for TSP | Bryant A. Julstrom {Bryant A. Julstrom Dblpjxbryantajulstrom}
+Finding rural postman tours | Clarissa Cook {Clarissa Cook Dblpadxfdbf}; Dale A. Schoenefeld {Dale A. Schoenefeld Dblphjxbbfd}; Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+A weight-coded genetic algorithm for the minimum weight triangulation problem | Kerry Capp {Kerry Capp Dblpgfxecec}; Bryant A. Julstrom {Bryant A. Julstrom Dblpjxbryantajulstrom}
+Using a genetic algorithm to find good linear error-correcting codes | Kelly M. McGuire {Kelly M. McGuire Dblpibxgddg}; Roberta Evans Sabin {Roberta Evans Sabin Dblpfdxbfhd}
+Adaptive linkage crossover | Ayed A. Salman {Ayed A. Salman Dblpedxdbee}; Kishan Mehrotra {Kishan Mehrotra Dblpmxkgmehrotra}; Chilukuri K. Mohan {Chilukuri K. Mohan Dblpmxckmohan}
+Keep-best reproduction: a selection strategy for genetic algorithms | Kay C. Wiese {Kay C. Wiese Dblpwxkaycwiese}; Scott D. Goodwin {Scott D. Goodwin Dblpcjxgega}
+The selfish gene algorithm: a new evolutionary optimization strategy | Fulvio Corno {Fulvio Corno Dblpfjxchhh}; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Giovanni Squillero {Giovanni Squillero Dblpiaxchg}
+Solving the rural postman problem using a genetic algorithm with a graph transformation | Myung-Ju Kang {Myung-Ju Kang Dblpcgxgedh}; Chi-Geun Han {Chi-Geun Han Dblpdexdbia}
+Efficient and adaptive Lagrange-multiplier methods for continuous nonlinear optimization | Tao Wang {Tao Wang Dblpbcxfidiyec}; Benjamin W. Wah {Benjamin W. Wah Dblpwxbenjaminwwah}
+A simple heuristic based genetic algorithm for the maximum clique problem | Elena Marchiori {Elena Marchiori Dblpmxelenamarchiori}
+Selective crossover: towards fitter offspring | Chilukuri K. Mohan {Chilukuri K. Mohan Dblpmxckmohan}
+Riemann mapping based constraint handling for evolutionary search | Dae Gyu Kim {Dae Gyu Kim Dblphhxdcbc}
+Scalability of an MPI-based fast messy genetic algorithm | Laurence D. Merkle {Laurence D. Merkle Dblpjjxedig}; George H. Gates Jr. {George H. Gates Jr. Dblpjixfebj}; Gary B. Lamont {Gary B. Lamont Dblpihxfebb}
+Incremental view update for a mobile data warehouse | Ken C. K. Lee {Ken C. K. Lee Dblpeixgagf}; Antonio Si {Antonio Si Dblpdfxfjfi}; Hong Va Leong {Hong Va Leong Dblplxhongvaleong}
+Document archiving, replication and migration container for mobile Web users | Peter Stañski {Peter Stañski Dblpfcxcedf}; Stephen Giles {Stephen Giles Dblpbdxgefd}; Arkady B. Zaslavsky {Arkady B. Zaslavsky Dblpzxarkadybzaslavsky}
+System support for transparency and network-aware adaptation in mobile environments | Aline Baggio {Aline Baggio Dblpdbxdf}
+File hoarding under NFS and Linux | Dorota M. Huizinga {Dorota M. Huizinga Dblpiexiaa}; Heather Sherman {Heather Sherman Dblpfdxcbgj}
+Location-aware query processing in mobile database systems | Hans-Erich Kottkamp {Hans-Erich Kottkamp Dblpabxgbcb}; Olaf Zukunft {Olaf Zukunft Dblpzxozukunft}
+Transactional workflow paradigm: its application to mobile computing | Venu K. Murthy {Venu K. Murthy Dblpecxgiai}
+Community viewer: visualizing community formation on personal digital assistants | Toshikazu Nishimura {Toshikazu Nishimura Dblpafxjfb}; Hirofumi Yamaki {Hirofumi Yamaki Dblpahxggej}; Takaaki Komura {Takaaki Komura Dblpijxcaef}; Toru Ishida {Toru Ishida Dblphbxfbgd}
+Supporting video in heterogeneous mobile environments | Nicholas J. Yeadon {Nicholas J. Yeadon Dblpjixfcaa}; Nigel Davies {Nigel Davies Dblpsxnigeldavies}; Adrian Friday {Adrian Friday Dblpbaxgaff}; Gordon S. Blair {Gordon S. Blair Dblpbxgordonsblair}
+An architecture for mobile BDI agents | Paolo Busetta {Paolo Busetta Dblpiexcbdi}; Kotagiri Ramamohanarao {Kotagiri Ramamohanarao Dblprxkramamohanarao}
+Modelling and simulation of fractional ARIMA processes based on importance sampling | Jung-Shian Li {Jung-Shian Li Dblphgxffdb}; Adam Wolisz {Adam Wolisz Dblpwxadamwolisz}; Radu Popescu-Zeletin {Radu Popescu-Zeletin Dblppxradupopescuzeletin}
+Overview of a telepresence environment for distributed musical rehearsals | Dimitri Konstantas {Dimitri Konstantas Dblpbbxeaai}
+A genetic model for video content based retrieval | Cyril Decleir {Cyril Decleir Dblpbbxcjcc}; Mohand-Said Hacid {Mohand-Said Hacid Dblphxmohandsaidhacid}; Jacques Kouloumdjian {Jacques Kouloumdjian Dblpagxdheb}
+A generalized content-based image retrieval system | Nina L. Ma {Nina L. Ma Dblpfhxceca}; Jesse S. Jin {Jesse S. Jin Dblpahxdffd}
+Interactive multimedia scenario: modeling rendering | Michalis Vazirgiannis {Michalis Vazirgiannis Dblpvxmvazirgiannis}; I. Stamati {I. Stamati Dblpfixcdif}; M. Trafalis {M. Trafalis Dblpiixghgd}; Michael Hatzopoulos {Michael Hatzopoulos Dblpfexgdfa}
+Applying videogame technologies to video conferencing systems | Toshikazu Nishimura {Toshikazu Nishimura Dblpafxjfb}; Hideyuki Nakanishi {Hideyuki Nakanishi Dblpnxhideyukinakanishi}; Chikara Yoshida {Chikara Yoshida Dblpchxffgc}; Toru Ishida {Toru Ishida Dblphbxfbgd}
+An experiment in medical information retrieval | Venu Dasigi {Venu Dasigi Dblphbxfdhd}
+An experiment for building reusable video information models | Nuno Correia {Nuno Correia Dblpjjxcbbb}; António Grilo {António Grilo Dblpgdxgeei}; Artur Caetano {Artur Caetano Dblpdaxecdb}; Nuno Guimarães {Nuno Guimarães Dblpdjxbaef}
+Evaluating HyperDisco as an infrastructure for digital libraries | Uffe Kock Wiil {Uffe Kock Wiil Dblpwxuffekockwiil}
+Flexible search functions for multimedia data with text and other auxiliary data | Yahiko Kambayashi {Yahiko Kambayashi Dblpkxyahikokambayashi}; Kaoru Katayama {Kaoru Katayama Dblpjgxgihb}; Toshihiro Kakimoto {Toshihiro Kakimoto Dblpcixdeed}; Hajime Iwamoto {Hajime Iwamoto Dblpfhxfica}
+Trading memory for disk bandwidth in video-on-demand servers | Weifeng Shi {Weifeng Shi Dblpcfxfafb}; Shahram Ghandeharizadeh {Shahram Ghandeharizadeh Dblpgxsghandeharizadeh}
+A measure for image quality | Phu Dung Le {Phu Dung Le Dblpjcxfiag}; Bala Srinivasan {Bala Srinivasan Dblpjaxdhhyc}; Salahadin Mohammed {Salahadin Mohammed Dblpjhxfcbd}; Santosh Kulkarni {Santosh Kulkarni Dblpbaxbbdayd}; Campbell Wilson {Campbell Wilson Dblpwxcampbellwilson}
+A vertex-based shape coding approach for similar shape retrieval | Jia Wang {Jia Wang Dblpfixgcjjyc}; Raj Acharya {Raj Acharya Dblpjhxdgdi}
+Modeling video objects in 4DIS temporal database system | Antonio Si {Antonio Si Dblpdfxfjfi}; Rynson W. H. Lau {Rynson W. H. Lau Dblplxrynsonwhlau}; Qing Li {Qing Li Dblpbibxcgijyb}; Hong Va Leong {Hong Va Leong Dblplxhongvaleong}
+On the verification of open distributed systems | Mads Dam {Mads Dam Dblpdxmadsdam}; Lars-Åke Fredlund {Lars-Åke Fredlund Dblpfxlarsakefredlund}
+Efficient kernel support for reliable communication | Robert D. Russell {Robert D. Russell Dblpeixccag}; Philip J. Hatcher {Philip J. Hatcher Dblphxphilipjhatcher}
+Integrated network computing models, programming modes and software tools | Venu K. Murthy {Venu K. Murthy Dblpecxgiai}; E. V. Krishnamurthy {E. V. Krishnamurthy Dblpkxevkrishnamurthy}
+A realization of a concurrent object-oriented programming | Chang-Hyun Jo {Chang-Hyun Jo Dblphexbcjh}; Chan-Ho Lee {Chan-Ho Lee Dblpifxfjj}; Jea Gi Son {Jea Gi Son Dblpibxecfc}
+Randomized load distribution of arbitrary trees in distributed networks | Jaafar Gaber {Jaafar Gaber Dblpjdxgghf}; Bernard Toursel {Bernard Toursel Dblpaaxcedf}
+A method for them embedding of arbitrary communication topologies into configurable parallel computers | Otto Wohlmuth {Otto Wohlmuth Dblpebxbjfd}; Friedrich Mayer-Lindenberg {Friedrich Mayer-Lindenberg Dblpaaxhbh}
+A group theoretic approach to data and code partitioning | Matthias Besch {Matthias Besch Dblpedxbhij}; Hans Werner Pohl {Hans Werner Pohl Dblpbhxgej}
+Performance evaluation of probabilistic tree embedding in cube-connected cycles | Keqin Li {Keqin Li Dblpcahxgffj}
+Average diameter of network structures and its estimation | Zhizhang Shen {Zhizhang Shen Dblpagxdcgb}
+Performance of the hyper-ring multicomputer | Fadi N. Sibai {Fadi N. Sibai Dblphgxehgi}
+The hyper-ring network: a cost-efficient topology for scalable multicomputers | Fadi N. Sibai {Fadi N. Sibai Dblphgxehgi}
+Deterministic and randomized algorithms for distributed on-line task assignment and load balancing without load status information | Keqin Li {Keqin Li Dblpcahxgffj}
+Two dimensional maximal elements problem on a reconfigurable optical pipelined bus system | Haklin Kimm {Haklin Kimm Dblpcfxbiic}
+Coarse grained parallel computing on heterogeneous systems | Pat Morin {Pat Morin Dblpcexbhgj}
+A recursive time estimation algorithm for program traces under resource constraints | Dingchao Li {Dingchao Li Dblpgcxicf}; Yuji Iwahori {Yuji Iwahori Dblpbfxgehb}; Naohiro Ishii {Naohiro Ishii Dblpcgxfjgg}
+A multiple processor approach to data compression | John L. Simpson {John L. Simpson Dblpchxgjjj}; Chaman L. Sabharwal {Chaman L. Sabharwal Dblpicxbjaa}
+Scheduling control mechanisms for managing indeterminate object behavior | En-Hsin Huang {En-Hsin Huang Dblpajxfdi}; Tzilla Elrad {Tzilla Elrad Dblpbjxbeea}
+Virtual synchronization: uncoupling synchronization annotations from synchronization code | Stephan Reitzner {Stephan Reitzner Dblpejxdeed}
+Cappuccino - A C++ to Java translator | Frank Buddrus {Frank Buddrus Dblpbxfbuddrus}; Jörg Schödel {Jörg Schödel Dblpifxefbh}
+Shoaling waves simulator | Suzanne M. Lea {Suzanne M. Lea Dblpcexfdg}; Matthew Lybanon {Matthew Lybanon Dblpdcxcbj}; Peter M. Smith {Peter M. Smith Dblpegxedf}
+A factoring algorithm in F2[x] | Fausto Montoya Vitini {Fausto Montoya Vitini Dblpiixfbcb}; Jaime Muñoz Masqué {Jaime Muñoz Masqué Dblpbaxgjfd}; Alberto Peinado Domínguez {Alberto Peinado Domínguez Dblpiixhee}
+Parallel scientific computing in PROMOTER: on the interface between appliction modelling and language design | Matthias Besch {Matthias Besch Dblpedxbhij}; Gerd Heber {Gerd Heber Dblpdaxbfbh}; Matthias Wilhelmi {Matthias Wilhelmi Dblphixcbhj}
+The parallelization of a physically based, spatially distributed hydrologic code for arctic regions | Donald J. Morton {Donald J. Morton Dblpejxcaeb}; Z. Zhang {Z. Zhang Dblphbxgegd}; Larry D. Hinzman {Larry D. Hinzman Dblpbdhxdihh}; S. O'Connor {S. O'Connor Dblpbfxbaba}
+Simulation of period-doubling behavior in distributed learning automata | Edward A. Billard {Edward A. Billard Dblpifxbdg}; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}
+HyperNews: a MEDIA application for the commercialization of an electronic newspaper | Jean-Henry Morin {Jean-Henry Morin Dblpdaxffec}; Dimitri Konstantas {Dimitri Konstantas Dblpbbxeaai}
+WEBCON: a toolkit for an automatic, data dictionary based connection of databases to the WWW | Peter Zoller {Peter Zoller Dblpidxejiayc}; Ulrike Sommer {Ulrike Sommer Dblpabxdcdf}
+Engineering flexible World Wide Web services | Markus W. Schranz {Markus W. Schranz Dblpjaxgjad}
+Automatic generation of diagrammatic Web site maps | Robert Inder {Robert Inder Dblpiixdije}; Jonathan Kilgour {Jonathan Kilgour Dblpigxffjj}; John Lee {John Lee Dblpdexfifiye}
+CASE for Web sites: towards an integration of traditional case concepts and novel development tools | Reinhard Jung {Reinhard Jung Dblpjxreinhardjung}; Robert Winter {Robert Winter Dblpiexcif}
+Ceilidh: collaborative writing on the Web | Richard J. Hughes {Richard J. Hughes Dblpddxejjg}; Jake Shewmake {Jake Shewmake Dblphbxdbjf}; Christopher R. Okelberry {Christopher R. Okelberry Dblpfaxdcfj}
+Enhancing navigation in the World Wide Web | Massimo Marchiori {Massimo Marchiori Dblpmxmmarchiori}
+Web-based dynamic information visualization using exact-time animation | Kay A. Robbins {Kay A. Robbins Dblphcxdchh}; Steven Robbins {Steven Robbins Dblpefxcgff}
+A new tool for SGML with applications for the World Wide Web | R. W. Matzen {R. W. Matzen Dblpgdxdgbc}; George E. Hedrick {George E. Hedrick Dblpecxgejc}
+Integrating information retrieval techniques with traditional DB methods in a Web-based database browser | Roberta Evans Sabin {Roberta Evans Sabin Dblpfdxbfhd}; Tieng K. Yap {Tieng K. Yap Dblpbdxfhg}
+Maintaining page coherence for dynamic HTML pages | Antonio Si {Antonio Si Dblpdfxfjfi}; Hong Va Leong {Hong Va Leong Dblplxhongvaleong}; Stanley M. T. Yau {Stanley M. T. Yau Dblpiixifc}

@@ -1,0 +1,57 @@
+# All SAC meetings (ACM/SIGAPP Symposium on Applied Computing), held every year in February, March or April.
+# The proceedings count the symposia: SAC 2013 = 28th, SAC 2025 = 40th, SAC 2026 = 41st, so n = year - 1985
+# (SAC 1986 = 1st, a one-day "Workshop on Applied Computing" at Oklahoma State University, Stillwater).
+# SAC 1987-1989 have no papers here: no record of their proceedings is in an open database, and their
+#          dates and places are not known yet.
+# SAC 1990 and 1991 were printed by the IEEE Computer Society; from 1992 the proceedings are ACM's.
+#
+# n        number of the symposium
+# year     year it took place
+# dates    dates of the symposium
+# place    city and country
+# web      where dates and place were read: the dblp record of the proceedings (from the ACM proceedings),
+#          or for 1990 and 1991 the Crossref record of the IEEE proceedings
+# program  the file in data/programs/ with its papers
+# checked  true when dates and place were read on the proceedings' record
+
+- {n: 1, year: 1986, dates: "October 10, 1986", place: "Stillwater, Oklahoma, USA", web: "https://dblp.org/db/conf/sac/wac1986.html", program: "sac1986.txt", checked: true}
+- {n: 2, year: 1987, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 3, year: 1988, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 4, year: 1989, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 5, year: 1990, dates: "April 5-6, 1990", place: "Fayetteville, Arkansas, USA", web: "Crossref record of the IEEE proceedings, https://doi.org/10.1109/SOAC.1990", program: "sac1990.txt", checked: true}
+- {n: 6, year: 1991, dates: "April 3-5, 1991", place: "Kansas City, Missouri, USA", web: "Crossref record of the IEEE proceedings, https://doi.org/10.1109/SOAC.1991", program: "sac1991.txt", checked: true}
+- {n: 7, year: 1992, dates: "March 1-3, 1992", place: "Kansas City, Missouri, USA", web: "https://dblp.org/db/conf/sac/sac1992.html", program: "sac1992.txt", checked: true}
+- {n: 8, year: 1993, dates: "February 14-16, 1993", place: "Indianapolis, Indiana, USA", web: "https://dblp.org/db/conf/sac/index.html (record conf/sac/1993)", program: "sac1993.txt", checked: true}
+- {n: 9, year: 1994, dates: "March 6-8, 1994", place: "Phoenix, Arizona, USA", web: "https://dblp.org/db/conf/sac/sac1994.html", program: "sac1994.txt", checked: true}
+- {n: 10, year: 1995, dates: "February 26-28, 1995", place: "Nashville, Tennessee, USA", web: "https://dblp.org/db/conf/sac/sac1995.html", program: "sac1995.txt", checked: true}
+- {n: 11, year: 1996, dates: "February 17-19, 1996", place: "Philadelphia, Pennsylvania, USA", web: "https://dblp.org/db/conf/sac/sac1996.html", program: "sac1996.txt", checked: true}
+- {n: 12, year: 1997, dates: "February 28 - March 1, 1997", place: "San Jose, California, USA", web: "https://dblp.org/db/conf/sac/index.html (record conf/sac/1997)", program: "sac1997.txt", checked: true}
+- {n: 13, year: 1998, dates: "February 27 - March 1, 1998", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sac/sac1998.html", program: "sac1998.txt", checked: true}
+- {n: 14, year: 1999, dates: "February 28 - March 2, 1999", place: "San Antonio, Texas, USA", web: "https://dblp.org/db/conf/sac/index.html (record conf/sac/1999)", program: "sac1999.txt", checked: true}
+- {n: 15, year: 2000, dates: "March 19-21, 2000", place: "Como, Italy", web: "https://dblp.org/db/conf/sac/sac2000-1.html", program: "sac2000.txt", checked: true}
+- {n: 16, year: 2001, dates: "March 11-14, 2001", place: "Las Vegas, Nevada, USA", web: "https://dblp.org/db/conf/sac/sac2001.html", program: "sac2001.txt", checked: true}
+- {n: 17, year: 2002, dates: "March 10-14, 2002", place: "Madrid, Spain", web: "https://dblp.org/db/conf/sac/sac2002.html", program: "sac2002.txt", checked: true}
+- {n: 18, year: 2003, dates: "March 9-12, 2003", place: "Melbourne, Florida, USA", web: "https://dblp.org/db/conf/sac/sac2003.html", program: "sac2003.txt", checked: true}
+- {n: 19, year: 2004, dates: "March 14-17, 2004", place: "Nicosia, Cyprus", web: "https://dblp.org/db/conf/sac/sac2004.html", program: "sac2004.txt", checked: true}
+- {n: 20, year: 2005, dates: "March 13-17, 2005", place: "Santa Fe, New Mexico, USA", web: "https://dblp.org/db/conf/sac/sac2005.html", program: "sac2005.txt", checked: true}
+- {n: 21, year: 2006, dates: "April 23-27, 2006", place: "Dijon, France", web: "https://dblp.org/db/conf/sac/sac2006.html", program: "sac2006.txt", checked: true}
+- {n: 22, year: 2007, dates: "March 11-15, 2007", place: "Seoul, Korea", web: "https://dblp.org/db/conf/sac/sac2007.html", program: "sac2007.txt", checked: true}
+- {n: 23, year: 2008, dates: "March 16-20, 2008", place: "Fortaleza, Ceará, Brazil", web: "https://dblp.org/db/conf/sac/sac2008.html", program: "sac2008.txt", checked: true}
+- {n: 24, year: 2009, dates: "March 9-12, 2009", place: "Honolulu, Hawaii, USA", web: "https://dblp.org/db/conf/sac/sac2009.html", program: "sac2009.txt", checked: true}
+- {n: 25, year: 2010, dates: "March 22-26, 2010", place: "Sierre, Switzerland", web: "https://dblp.org/db/conf/sac/sac2010.html", program: "sac2010.txt", checked: true}
+- {n: 26, year: 2011, dates: "March 21-24, 2011", place: "Taichung, Taiwan", web: "https://dblp.org/db/conf/sac/sac2011.html", program: "sac2011.txt", checked: true}
+- {n: 27, year: 2012, dates: "March 26-30, 2012", place: "Riva del Garda (Trento), Italy", web: "https://dblp.org/db/conf/sac/sac2012.html", program: "sac2012.txt", checked: true}
+- {n: 28, year: 2013, dates: "March 18-22, 2013", place: "Coimbra, Portugal", web: "https://dblp.org/db/conf/sac/sac2013.html", program: "sac2013.txt", checked: true}
+- {n: 29, year: 2014, dates: "March 24-28, 2014", place: "Gyeongju, Republic of Korea", web: "https://dblp.org/db/conf/sac/sac2014.html", program: "sac2014.txt", checked: true}
+- {n: 30, year: 2015, dates: "April 13-17, 2015", place: "Salamanca, Spain", web: "https://dblp.org/db/conf/sac/sac2015.html", program: "sac2015.txt", checked: true}
+- {n: 31, year: 2016, dates: "April 4-8, 2016", place: "Pisa, Italy", web: "https://dblp.org/db/conf/sac/sac2016.html", program: "sac2016.txt", checked: true}
+- {n: 32, year: 2017, dates: "April 3-7, 2017", place: "Marrakech, Morocco", web: "https://dblp.org/db/conf/sac/sac2017.html", program: "sac2017.txt", checked: true}
+- {n: 33, year: 2018, dates: "April 9-13, 2018", place: "Pau, France", web: "https://dblp.org/db/conf/sac/sac2018.html", program: "sac2018.txt", checked: true}
+- {n: 34, year: 2019, dates: "April 8-12, 2019", place: "Limassol, Cyprus", web: "https://dblp.org/db/conf/sac/sac2019.html", program: "sac2019.txt", checked: true}
+- {n: 35, year: 2020, dates: "March 30 - April 3, 2020", place: "online event (planned for Brno, Czech Republic)", web: "https://dblp.org/db/conf/sac/sac2020.html", program: "sac2020.txt", checked: true}
+- {n: 36, year: 2021, dates: "March 22-26, 2021", place: "virtual event (organised from the Republic of Korea)", web: "https://dblp.org/db/conf/sac/sac2021.html", program: "sac2021.txt", checked: true}
+- {n: 37, year: 2022, dates: "April 25-29, 2022", place: "virtual event", web: "https://dblp.org/db/conf/sac/sac2022.html", program: "sac2022.txt", checked: true}
+- {n: 38, year: 2023, dates: "March 27-31, 2023", place: "Tallinn, Estonia", web: "https://dblp.org/db/conf/sac/sac2023.html", program: "sac2023.txt", checked: true}
+- {n: 39, year: 2024, dates: "April 8-12, 2024", place: "Ávila, Spain", web: "https://dblp.org/db/conf/sac/sac2024.html", program: "sac2024.txt", checked: true}
+- {n: 40, year: 2025, dates: "March 31 - April 4, 2025", place: "Catania, Italy", web: "https://dblp.org/db/conf/sac/sac2025.html", program: "sac2025.txt", checked: true}
+- {n: 41, year: 2026, dates: "March 23-27, 2026", place: "Thessaloniki, Greece", web: "https://dblp.org/db/conf/sac/sac2026.html", program: "sac2026.txt", checked: true}

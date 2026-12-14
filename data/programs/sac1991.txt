@@ -1,0 +1,78 @@
+# SAC 1991
+# source: Crossref (https://api.crossref.org/), read 2026-12-14: the papers of the IEEE proceedings
+#   of the 1991 Symposium on Applied Computing, which dblp does not list
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04)
+# A person is joined to a dblp person when exactly one SAC author or exactly one dblp person
+# has the same full name; the others are written by name only.
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# Left out: 0 records with no authors.
+Construction of a main memory database testbed | C.H. Corti; M.H. Eich
+Processor scheduling and concurrency control in real-time main memory databases | Woosaeng Kim; T.-Y.M. Chan; J. Srivastava
+Data compression and database performance | G. Graefe; L.D. Shapiro
+Network dimensioning for a multi-service integrated digital network with dynamic routing | D. Medhi
+Heuristic routing algorithms for the switch box routing problems | Ming-Fang Wang {Ming-fang Wang Dblphixgfba}
+Centralized multi-point routing in wide area networks | N. Subramanian; S. Liu
+Estimating marginal costs for increased capacity in a local area network | J.R. Calhoun; T.J. Scott {T.J. Scott Dblpbjxchce}
+A parallel algorithm for the independent set problem | O. Murphy; A. Tehranipour {A. Tehranipour Dblpbccxbdbh}
+An efficient simulated annealing algorithm for graph bisectioning | Y.C. Zhao; L. Tao; K. Thulasiraman; M.N.S. Swamy
+Space optimal chromatic polynomial algorithm | L. Basenspiler; T. Hain; B. King
+On reordering conjunctions of literals; a simple, fast algorithm | P.B. Sheridan
+Practical spatial database access methods | B. Salzberg
+Logical vs. physical disk shadowing | G. Graefe; L.D. Shapiro
+Equidepth partitioning of a data set based on finding its medians | A.P. Gurajada; J. Srivastava
+An artificial neural expert system shell for hypercubes | G. Whitson {G. Whitson Dblpgcxchgh}; C. Wu; P. Taylor
+Controlled best-first search for near optimal solutions | A. Mahanti; S. Ghosh
+A project engineering tool to assist in the development and maintenance of project life cycles | S. Chandrashekar; B. Mayfield; M. Samadzadeh
+Performance of A* and IDA*-a worst case analysis | A. Mahanti; A.K. Pal; S. Ghosh; L.N. Kanal; D.S. Nau
+A projects-oriented data communications course using Turbo Pascal units | T.J. Scott {T.J. Scott Dblpbjxchce}
+Control flow extensions to the dataflow language SISAL | V. Vijayaraghavan; K.M. Kavi {Krishna M. Kavi Dblpkxkrishnamkavi}; B. Shirazi
+Parallel processing laboratory for optimal clustering methods | R.S. King
+An extended memoryless inference control model: partial-table level suppression | S.C. Hansen; E.A. Unger {E.A. Unger Dblpgcxfed}
+On flow control mechanisms and their impacts upon statistical databases | Yiping Ding {Yiping Ding Dblpddxjfh}; T.C. Ting
+A categorical entity-relationship model of databases | M.Z. Bleyberg
+Modularization in an object-oriented knowledge base system | G. Steinke
+Using a truth maintenance system to support knowledge base construction and evolution | G. McDonald; M. McDonald
+A nonmonotonic theory of plan synthesis | S.S. Hundal; F.M. Brown
+Creating user interfaces with Agentsheets | A. Repenning {Alexander Repenning Dblpjhxbhff}
+k-way merging and k-ary sorts | W.A. Greene
+A linear algebraic approach to queueing theory | L.R. Lipsky {L. Lipsky Dblpdgxegfe}; A. van de Liefvoort {A. van de Liefvoort Dblpcjxecdc}
+A methodology for evaluating the performance of RISC processors | M.S. Obaidat {Mohammad S. Obaidat Dblpjbxciic}; D.S. Abu-Saymeh {D. S. Abu-Saymeh Dblpbcexdjeb}
+Software metrics for parallel programs | I. Ahmad; M.H. Samadzadeh {Mansur H. Samadzadeh Dblpsxmansurhsamadzadeh}
+Migration to a distributed architecture for the Space Shuttle flight planning system | B.N. Corwin {B.N. Corwin Dblpbhaxihci}; R.L. Braddock {Robert L. Braddock Dblpbhaxihhj}
+A DIBOL/SOL database for a virological laboratory | M. Haucke; M. Purucker; H.M. Aus
+Using handheld computers to improve efficiency in oil industry field operations | T.G. Butler
+InFORM: a utility subsystem for converting scientific data into publication quality tables | G.F. Corley; P.R. Dennis; B.B. Randolph; M.C. Hirrel
+Monitoring of distributed systems | Y.C. Shim {Young-Chul Shim Dblpdbxfdjj}; C.V. Ramamoorthy {C. V. Ramamoorthy Dblpibxfbhh}
+Routing strategies for a hybrid network architecture | N. Subramanian; B. Kumar
+A non-FIFO checkpointing protocol for distributed systems | Fuyuan Chao {Fuyuan Chao Dblphfxbajib}; J.R. Kenevan
+Local hot spot control with bypassing for multistage interconnection networks | Hee Yong Youn {Hee Yong Youn Dblpjjxfaed}; C. Chevli
+An improved RCP-method for protocol test generation using backward UIO sequences | Xiaojun Shen; S. Scoggins; A. Tang
+A notion of rule-based software quality engineering | H.-L. Hausen
+An integrity model based on knowledge and belief | D.Y. Liu; E.A. Unger {E.A. Unger Dblpgcxfed}
+Query processing issues in object-oriented database system-preliminary ideas | M.T. Ozsu
+Design and implementation of an ER query and update interface | B. Czejdo {B. Czejdo Dblpdaxdbba}
+Neural nets for invariant object recognition | A.D. Kulkarni {A.D. Kulkarni Dblpibxgeib}; P. Byars {P. Byars Dblpbgbxhggj}
+Multispectral image analysis using artificial neural network system on a CRAY X-MP | A.D. Kulkarni {A.D. Kulkarni Dblpibxgeib}; G.M. Whitson {G. Whitson Dblpgcxchgh}; P. Byars {P. Byars Dblpbgbxhggj}
+Inductive learning from examples: a rough sets approach | R. Hashemi-Nassab; F.R. Jelovsek {Frederick R. Jelovsek Dblpbhaxiige}
+Decision support system for creativity management | V. Ongwisesphaiboon; I. Burnstein; A. Puri; M. Evens; M. Ginn
+Detection of parallelism in a computer program by grammatical means | F. Abdollahzadeh; M. Badii
+A high-performance, modular design paradigm for teletraffic simulation with CSIM | S. Scoggins
+Feasibility-study of a multiplexing strategy in road transport informatics for short range MRNs | W. Kremer; R. Hager
+A dynamic granularity locking protocol for tree-structured databases | S. Haldar; D.K. Subramanian
+Inheritance and subtyping (object-oriented databases) | M. Ancona
+Object-oriented design for automatic data acquisition | Z. Mo; Z. Chen
+Integration of database systems and Smalltalk | B. Czejdo {B. Czejdo Dblpdaxdbba}; M.C. Taylor {M.C. Taylor Dblpjaxcjfi}
+Multiple representations of abstract data types | K.M. George {K. M. George Dblpbjxbbed}; D.D. Fisher {D. D. Fisher Dblpbhaxihie}; G.E. Hedrick {George E. Hedrick Dblpecxgejc}; H.M. Al-Haddad {H. M. Al-Haddad Dblphcxfgac}
+Modelling messages as objects | H. Saiedian {Hossein Saiedian Dblpsxhosseinsaiedian}; A. Ravichandran
+Relating hierarchy design back to their predecessors | R.E. Courtney; D.A. Gustafson
+A branch oriented key management solution to dynamic access control in a hierarchy | Chi Sung Laih; Tzonelih Hwang {Tzonelih Hwang Dblpdgxbjcc}
+A public-key based dynamic password scheme | L. Harn
+An analyst-oriented development approach for real-time Ada software | T.R. Nicholas; D.P. Cichy; J. Spears
+Software reuse and information theory based metrics | W.R. Torres; M. Samadzadeh
+Recovery of shape and motion parameters for polyhedron-like objects | M.A. Penna; Jian Wu
+A distributed model and algorithm for binary search | M. Girou; T.L. Girou; I.H. Sudborough; I.G. Tollis
+On the 2*2 matrix multiplication | N.H. Bshouty
+On the problem of finding all maximum weight independent sets in interval and circular-arc graphs | Y.D. Liang {Y. Daniel Liang Dblpihxeeh}; S.K. Dhall {Sudarshan K. Dhall Dblpgixgihi}; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}
+A fast 'parsing' algorithm for conceptual clustering | N.S. Jaishankar
+An object-oriented conceptual model for the representation of geographic information | E. Clementini {E. Clementini Dblpijxeich}; P. Di Felice {P. Di Felice Dblpgcxccjb}; A. D'Atri
+The superfund cost estimating expert system | N. Ketterer; J. Schmuller; R. Buehler
