@@ -1,0 +1,143 @@
+{
+ "year": 1997,
+ "source": "https://www.sigapp.org/sac/sac1997/timetable.html, keynote1.html, keynote2.html, tutorials.html",
+ "read": "2026-12-14",
+ "note": "The USACM panel was held jointly with ACM '97.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Virtual Teams + Virtual Projects = Real Learning",
+     "authors": [
+      "Adele Goldberg {Adele Goldberg Dblpgxadelegoldberg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "The Future of Computers in Education: Learning 10 Lessons from the Past",
+     "authors": [
+      "Elliot Soloway {Elliot Soloway Dblpbgxcjcf}",
+      "Cathie Norris {Cathleen A. Norris Dblpecxbbje}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Data Mining: Developments and Challenges",
+     "authors": [
+      "Bhavani Thuraisingham {Bhavani Thuraisingham Dblptxbmthuraisingham}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Human Computer Interaction Models and Application Development",
+     "authors": [
+      "Pradip Peter Dey {Pradip Peter Dey Dblpecxchac} [moderator]",
+      "David Benyon {David Benyon Dblpbxdavidbenyon}",
+      "Gene Golovchinsky {Gene Golovchinsky Dblpgxgenegolovchinsky}",
+      "Santosh Mathan {Santosh Mathan Dblpbhxcdag}",
+      "Dewey Rundus {Dewey Rundus Dblpdexffci}",
+      "Arnold Smith {Arnold Smith Dblpcgxceaj}",
+      "Robert C. Williges {Robert C. Williges Dblpdfxgeid}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Copyright and the Net: Is Legislation the Answer?",
+     "authors": [
+      "Barbara Simons {Barbara B. Simons Dblpsxbarbarabsimons} [moderator]",
+      "Hank Barry",
+      "Pamela Samuelson {Pamela Samuelson Dblpsxpamelasamuelson}",
+      "Mark Stefik {Mark Stefik Dblpcdxbfih}",
+      "Gio Wiederhold {Gio Wiederhold Dblpwxgiowiederhold}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Research Issues on Very Large Workflow Management Systems",
+     "authors": [
+      "Gustavo Alonso {Gustavo Alonso Dblpaxgustavoalonso}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Fuzzy Neural Networks",
+     "authors": [
+      "Hans-Heinrich Bothe {Hans-Heinrich Bothe Dblpahxghie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Disconnected Browsing: WWW & Mobile Computing",
+     "authors": [
+      "Anupam Joshi {Anupam Joshi Dblpjxanupamjoshi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Principles of Computer Systems and Network Performance Evaluation",
+     "authors": [
+      "Mohammad S. Obaidat {Mohammad S. Obaidat Dblpjbxciic}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Coordination Models, Languages and Applications",
+     "authors": [
+      "George A. Papadopoulos {George Angelos Papadopoulos Dblppxgeorgeangelospapadopoulos}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Middleware for Distributed Object Management",
+     "authors": [
+      "Markus Tresch {Markus Tresch Dblpdaxcae}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgxadelegoldberg": "g/AdeleGoldberg",
+  "Dblpbgxcjcf": "16/2925",
+  "Dblpecxbbje": "42/1194",
+  "Dblptxbmthuraisingham": "t/BMThuraisingham",
+  "Dblpecxchac": "42/2702",
+  "Dblpbxdavidbenyon": "b/DavidBenyon",
+  "Dblpgxgenegolovchinsky": "g/GeneGolovchinsky",
+  "Dblpbhxcdag": "17/2306",
+  "Dblpdexffci": "34/5528",
+  "Dblpcgxceaj": "26/2409",
+  "Dblpdfxgeid": "35/6483",
+  "Dblpsxbarbarabsimons": "s/BarbaraBSimons",
+  "Dblpsxpamelasamuelson": "s/PamelaSamuelson",
+  "Dblpcdxbfih": "23/1587",
+  "Dblpwxgiowiederhold": "w/GioWiederhold",
+  "Dblpaxgustavoalonso": "a/GustavoAlonso",
+  "Dblpahxghie": "07/6784",
+  "Dblpjxanupamjoshi": "j/AnupamJoshi",
+  "Dblpjbxciic": "91/2882",
+  "Dblppxgeorgeangelospapadopoulos": "p/GeorgeAngelosPapadopoulos",
+  "Dblpdaxcae": "30/204"
+ }
+}

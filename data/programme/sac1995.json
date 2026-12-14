@@ -1,0 +1,94 @@
+{
+ "year": 1995,
+ "source": "https://www.sigapp.org/sac/sac1995/sac95program.htm and all_tutorials.htm",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Cyber-Surfing: The State-of-the-Art in Client Server Browsing and Navigators",
+     "authors": [
+      "Hal Berghel {Hal Berghel Dblpbxhalberghel}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "The Prospects for Architecture Independent Parallel Programming",
+     "authors": [
+      "Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "The Theory as the Pace Maker for the Applications: Too Far Ahead?",
+     "authors": [
+      "Bernd Reusch {Bernd Reusch Dblprxberndreusch} [moderator]",
+      "Patrick Bosc {Patrick Bosc Dblpdfxbccj}",
+      "Rainer Palm {Rainer Palm Dblpbjxfcfg}",
+      "Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}",
+      "Massimo Masetti {Massimo Masetti Dblpejxddga}",
+      "Madjid Fathi {Madjid Fathi Dblpeixegei}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Computational Intelligence in Medical and Technical Applications - Conditions and Methods",
+     "authors": [
+      "Madjid Fathi-Torbaghan {Madjid Fathi Dblpeixegei}",
+      "Christopher Tresp {Christopher Tresp Dblpfgxcceb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Parallel Database Systems Engineering",
+     "authors": [
+      "Kam-Fai Wong {Kam-Fai Wong Dblpwxkamfaiwong}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "The World Wide Web",
+     "authors": [
+      "Robert Inder {Robert Inder Dblpiixdije}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Object Oriented Programming Using Ada 9X",
+     "authors": [
+      "Brad Balfour"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxhalberghel": "b/HalBerghel",
+  "Dblpkxkenkennedy": "k/KenKennedy",
+  "Dblprxberndreusch": "r/BerndReusch",
+  "Dblpdfxbccj": "35/1229",
+  "Dblpbjxfcfg": "19/5256",
+  "Dblpgxmanfredglesner": "g/ManfredGlesner",
+  "Dblpejxddga": "49/3360",
+  "Dblpeixegei": "48/4648",
+  "Dblpfgxcceb": "56/2241",
+  "Dblpwxkamfaiwong": "w/KamFaiWong",
+  "Dblpiixdije": "88/3894"
+ }
+}

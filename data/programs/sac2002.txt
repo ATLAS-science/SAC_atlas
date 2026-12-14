@@ -18,6 +18,9 @@
 # a message of the track chairs (front matter, chairs of the track): Editorial message: special track on standardisation in IT
 # a message of the track chairs (front matter, chairs of the track): Editorial message: special track on virtual reality, digital media, and computer games
 # a message of the track chairs (front matter, chairs of the track): Editorial message: special track on web and E-business applications
+# programme: https://www.sigapp.org/sac/sac2002/Program.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 2 only in the programme
+#   The tutorials were cancelled (TutorialCall.htm).
 @session A.I. and computational logic | Chih-Cheng Hung {Chih-Cheng Hung Dblphbxegcf}; Agostinho Rosa {Agostinho Rosa Dblpddjxbeff}; Stefano Bistarelli {Stefano Bistarelli Dblpfdxgdia}
 Soft constraint propagation and solving in CHRs | Stefano Bistarelli {Stefano Bistarelli Dblpfdxgdia}; Thom W. Frühwirth {Thom W. Frühwirth Dblpfxtwfruhwirth}; Michael Marte {Michael Marte Dblpfexdbgb}
 Executable declarative business rules and their use in electronic commerce | Grigoris Antoniou {Grigoris Antoniou Dblpaxgrigorisantoniou}; M. Arief {M. Arief Dblpaxmarief}
@@ -230,3 +233,6 @@ User adaptive content delivery mechanism on the world wide web | Tadashi Nakano 
 Optimizing relational store for e-catalog queries: a data mining approach | Min Wang {Min Wang Dblpwxminwang}; Xiaoyang Sean Wang {Xiaoyang Sean Wang Dblpwxxiaoyangseanwang}
 Application run time estimation: a quality of service metric for web-based data mining services | Shonali Krishnaswamy {Shonali Krishnaswamy Dblpkxshonalikrishnaswamy}; Seng Wai Loke {Seng Wai Loke Dblplxsengwailoke}; Arkady B. Zaslavsky {Arkady B. Zaslavsky Dblpzxarkadybzaslavsky}
 An agreement centric access control mechanism for business to business e-commerce | Victoria Ungureanu {Victoria Ungureanu Dblpbbxchid}
+@session Keynotes | 
+@keynote Computational Functional Genomics | Alvis Brazma {Alvis Brazma Dblpifxfjed}
+@keynote How Applied Technology Allows Decrease Energy Consumption through TOU (Time of Use) Management: A Practical Case | Diego Pavia

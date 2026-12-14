@@ -4,6 +4,8 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2022/keynote.html and tutorial_program.html (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 2 only in the programme
 @session Distributed systems: CC - cloud computing and interoperability track | Priya Chandran {Priya Chandran Dblpcjxciej}; SD Madhu Kumar; Young-Gab Kim {Young-Gab Kim Dblpjhxcjcj}
 Transpose-xen: virtualized mixed-criticality through dynamic allocation | John McFarland {John McFarland Dblpchxihab}; Amro Awad {Amro Awad Dblpbehxajjj}
 Domain name service trust delegation in cloud computing: exploitation, risks, and defense | Craig Laprade {Craig Laprade Dblpchdxdihj}; H. Howie Huang {H. Howie Huang Dblpdjxfga}
@@ -337,3 +339,7 @@ Optimization of IoT slices in wifi enterprise networks | Foroutan Fami {Foroutan
 Lightweight VANET authentication protocols | Otto Benjamin Piramuthu {Otto Benjamin Piramuthu Dblpbhhxehha}; Matthew Caesar {Matthew C. Caesar Dblpajxdie}
 GPGPU wide-area calculations for estimation of electromagnetic field human exposure levels | Dariusz P. Wiecek {Dariusz P. Wiecek Dblpbgixfajcyc}; Jacek W. Wronski {Jacek W. Wronski Dblpdbjxjhge}
 An intelligent blockchain application for emergency medical services | Thomas Lavigne {Thomas Lavigne Dblpdbcxeacd}; Bacem Mbarek {Bacem Mbarek Dblpbgjxcibf}; Tomás Pitner {Tomás Pitner Dblpcixefhb}
+@session Keynotes | 
+@keynote Spatiotemporal Event Forecasting in Social Media | Chang-Tien Lu {Chang-Tien Lu Dblpaixedgh}
+@session Tutorials | 
+@talk Evolutionary Algorithms and Hyper-Heuristics | Nelishia Pillay {Nelishia Pillay Dblphaxibe}

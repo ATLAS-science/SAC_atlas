@@ -4,6 +4,8 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2024/keynote.php and tutorial_program.php (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 4 only in the programme
 @session Artificial Intelligence and Agents: AIED - Artificial Intelligence for Education Track | 
 Toward Scalable and Transparent Multimodal Analytics to Study Standard Medical Procedures: Linking Hand Movement, Proximity, and Gaze Data | Ville Heilala {Ville Heilala Dblpciaxgfde}; Sami Lehesvuori {Sami Lehesvuori Dblpcafxdgae}; Raija Hämäläinen {Raija Hämäläinen Dblpaexhidf}; Tommi Kärkkäinen {Tommi Kärkkäinen Dblphaxgjdb}
 The effectiveness of lightweight automated support for learning about dynamic systems with qualitative representations | Marco Kragten {Marco Kragten Dblpcjexhdie}; Bert Bredeweg {Bert Bredeweg Dblpfexhaai}
@@ -291,3 +293,9 @@ UX-Analyzer: Visualizing the interaction effort for web analytics | Juan Cruz Ga
 AsyncSLA: Towards a Service Level Agreement for Asynchronous Services | Marc Oriol {Marc Oriol Dblpbixbadfi}; Abel Gómez {Abel Gómez Dblpffxbeja}; Jordi Cabot {Jordi Cabot Dblpbixjei}
 Elysia: Optimizing JavaScript Web Framework | Chayapatr Archiwaranguprok {Chayapatr Archiwaranguprok Dblpdhfxghjd}; Kongkeit Khunpanitchot {Kongkeit Khunpanitchot Dblpdhfxgdjj}; Phoomparin Mano {Phoomparin Mano Dblpdhfxgjff}; Manachai Toahchoodee {Manachai Toahchoodee Dblpdjxbhgf}
 @poster Student Research Abstract: Least Privilege Persistent-Storage Access in Web Browsers | Gayatri Priyadarsini Kancherla {Gayatri Priyadarsini Kancherla Dblpdeaxidfe}
+@session Keynotes | 
+@keynote Bridging the Gap: My Experiences in Academia and Industry as an Applied Computing Researcher | Xue Liu {Xue (Steve) Liu Dblplxxueliu}
+@keynote Empowering Human Intelligence with AI Integration: Creating More Intelligent, Intuitive, and Understandable Systems | Paulo Novais {Paulo Novais Dblphhxcdcb}
+@session Tutorials | 
+@talk Smart Contract Analysis | Sangharatna Godboley {Sangharatna Godboley Dblpbeixigdc}
+@talk Specifying Requirements through Interaction Design | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}

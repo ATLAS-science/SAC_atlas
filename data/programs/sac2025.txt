@@ -4,6 +4,8 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2025/keynote.php and tutorial_program.php (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
 @session Information Systems: ADT - Accessible Devices and Technologies Track | 
 Feel the Wave: Using Waveguides as a Tactile Communication Interface for Deafblind People | Lucie Pantera {Lucie Pantera Dblpchdxgcgj}; Thomas Hebert {Thomas Hebert Dblpeaexjebc}; Ayoub Ben Dhiab {Ayoub Ben Dhiab Dblpceixcjcc}; Charles Hudin {Charles Hudin Dblpbfxjiib}; Sabrina A. Panëels {Sabrina A. Panëels Dblpiaxdfci}
 Road Accessibility Mapping through Smartphone-Based Sensing | Marija Nenadic {Marija Nenadic Dblpeaexjgji}; Claudio Enrico Palazzi {Claudio Enrico Palazzi Dblpedxecf}; Andrea Zanella {Andrea Zanella Dblpeaxfafj}
@@ -317,3 +319,11 @@ Predicting Battery Levels of Sensor Nodes Using Reinforcement Learning in Harsh 
 @session Software Design and Development: WE - Web Engineering Track | 
 An Adversarial Model with Diffusion for Robust Recommendation against Shilling Attack | Thi-Hanh Le {Thi-Hanh Le Dblpdbaxejbh}; Padipat Sitkrongwong {Padipat Sitkrongwong Dblpbdjxgigj}; Panagiotis Andriotis {Panagiotis Andriotis Dblpbcexidfd}; Quang-Thuy Ha {Quang-Thuy Ha Dblpabxbiej}; Atsuhiro Takasu {Atsuhiro Takasu Dblpdfxccbd}
 An Unsupervised Approach for Aspect-Based Sentiment Classification Using Attentional Neural Models | Luca Zampierin {Luca Zampierin Dblpdhbxebje}; Flavius Frasincar {Flavius Frasincar Dblpdaxcfjc}
+@session Keynotes | 
+@keynote Resilient AI in the Medical Domain | Carlo Sansone {Carlo Sansone Dblpjaxfdhh}
+@keynote The Pursuit of Privacy in the AI Age | Andrea Cavallaro {Andrea Cavallaro Dblpdgxdgi}
+@session Tutorials | 
+@talk Quantum Secure 6G: The Framework and Proof-of-Concept | Engin Zeydan {Engin Zeydan Dblpeixgbdj}
+@talk Engineering Greener Software | Juan Julián Merelo Guervós {Juan Julián Merelo Dblpmxjjmereloguervos}
+@talk Model Compression and Sparsity in Large Language Models | Shiwei Liu
+@talk Similarity Matching for Comparing Products in Feature Models | Mike Mannion {Mike Mannion Dblpddxfjcb}

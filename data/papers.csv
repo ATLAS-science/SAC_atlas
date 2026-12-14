@@ -15,7 +15,104 @@ edition,year,kind,title,people,session,programme
 1,1986,paper,A parallel Data Base Machine for query translation in a distributed database system,M. Mehdi Owrang O.; Massoud Omidvar,Contributed Presentations,sac1986.txt
 1,1986,paper,Dividing patterns into deterministic regions,Binh Duong; K. M. George,Contributed Presentations,sac1986.txt
 1,1986,paper,Applying program restructuring to dataflow environments,Sharilyn A. Thoreson; Arlen N. Long,Contributed Presentations,sac1986.txt
-5,1990,paper,"Information technology information resources: the haves, the have nots",D. D. Fisher,,sac1990.txt
+3,1988,session,Keynote,,,sac1988.txt
+3,1988,keynote,Relational Operating Systems,Avi Silberschatz,Keynote,sac1988.txt
+3,1988,session,Mathematics and Statistics,Rex Page,,sac1988.txt
+3,1988,paper,All Subsets Regression and the PRESS Statistic,Franklin Kemp,Mathematics and Statistics,sac1988.txt
+3,1988,paper,A Comparative Study on the Size and Depth Trade-off for Evaluating Polynomials,Chongkye Rhee; Sudarshan K. Dhall; S. Lakshmivarahan,Mathematics and Statistics,sac1988.txt
+3,1988,paper,Fully Vectorizable Nested-Factorization Preconditionings for Nonsymmetric Systems of Equations,J. C. Diaz; C. G. Macedo Jr.,Mathematics and Statistics,sac1988.txt
+3,1988,paper,Fully Parallel Preconditioning for Sparse Systems of Equations,J. D. F. Cosgrove; J. C. Diaz,Mathematics and Statistics,sac1988.txt
+3,1988,paper,On a Parallel Processing Algorithm for the Eigenvalue Problem,Kevin O'Neil,Mathematics and Statistics,sac1988.txt
+3,1988,session,Business Applications,Hal Berghel,,sac1988.txt
+3,1988,paper,An Event-Driven Technique for Specification of an Office Information System,Hossein Saiedian; Elizabeth A. Unger; Rayford B. Vaughn,Business Applications,sac1988.txt
+3,1988,paper,Dynamic Classification and Decision Support,David L. Sallach,Business Applications,sac1988.txt
+3,1988,paper,An Intelligent Simulation System for Business Decision Making,Isaac Kwok Chow,Business Applications,sac1988.txt
+3,1988,paper,Issues Surrounding the Application of Secure Computing Models to Office Information Systems,Rayford B. Vaughn; Elizabeth A. Unger; Hossein Saiedian,Business Applications,sac1988.txt
+3,1988,paper,Expert System Applications in Accounting and Editing,Ann Haycock; Elizabeth A. Unger,Business Applications,sac1988.txt
+3,1988,session,Parallel/Vector,Donald D. Fisher,,sac1988.txt
+3,1988,paper,Message Passing Considerations for Hypercube Multiprocessors,Roger L. Wainwright,Parallel/Vector,sac1988.txt
+3,1988,paper,A New Algorithm for Embedding Complete Binary Trees in Binary Hypercubes,Linda Barasch; S. Lakshmivarahan; Sudarshan K. Dhall,Parallel/Vector,sac1988.txt
+3,1988,paper,Error Analysis in Parallel Computation,Kenneth Dowers; S. Lakshmivarahan; Sudarshan K. Dhall,Parallel/Vector,sac1988.txt
+3,1988,paper,Resource Managers for Multiprocessor Systems,Michael F. Stevens; Tony L. Cox,Parallel/Vector,sac1988.txt
+3,1988,paper,Optimal and Near-Optimal Scheduling of Vector Tasks on Multiple Pipeline Vector Processors,Ali Dalili-Yazdi,Parallel/Vector,sac1988.txt
+3,1988,session,Networks/Distributed Processing,Dale A. Schoenefeld,,sac1988.txt
+3,1988,paper,A Remote User Interface for the ADDS Multidatabase System,Wen F. Lee; Peter L. Olson; George F. Thomas; Glenn R. Thompson,Networks/Distributed Processing,sac1988.txt
+3,1988,paper,Establishing a Baseline to Measure Performance of Large Scale Data Partitioning on a Distributed System,Richard E. Courtney; Bradford Blaker; David A. Gustafson; Maarten van Swaay,Networks/Distributed Processing,sac1988.txt
+3,1988,paper,Watchdog - A Proposed Mechanism for Implementation of Non-Discretionary Access Controls in a Network Environment,Rayford B. Vaughn; Elizabeth A. Unger,Networks/Distributed Processing,sac1988.txt
+3,1988,paper,Intelligent Data Objects: A Model for the Control and Manipulation of Data Objects in a Network Environment,Elizabeth A. Unger; Janice Cox Honeyman; Maarten van Swaay; Rayford B. Vaughn,Networks/Distributed Processing,sac1988.txt
+3,1988,paper,Theory of Types as a Specification Tool for Distributed Systems,Chillakanti Pratap,Networks/Distributed Processing,sac1988.txt
+3,1988,session,Algorithms and Data Structures,Elizabeth A. Unger,,sac1988.txt
+3,1988,paper,Timestamp Server for Concurrent Access to Persistent Structures,Donald D. Fisher,Algorithms and Data Structures,sac1988.txt
+3,1988,paper,Concurrent Search and Insertion in Persistent Search Trees,Hack H. New; Donald D. Fisher,Algorithms and Data Structures,sac1988.txt
+3,1988,paper,A Space Efficient Persistent B-Tree,M. Kazerouni-Zand; Donald D. Fisher,Algorithms and Data Structures,sac1988.txt
+3,1988,paper,Observations on Integrating Interactive Graphics into Large Batch-Oriented Simulations,Jeffrey C. Jackson,Algorithms and Data Structures,sac1988.txt
+3,1988,paper,Application of Modulo-3 Error Detection to the CORDIC Algorithms,Chris N. Hinds,Algorithms and Data Structures,sac1988.txt
+3,1988,session,Miscellaneous,S. Lakshmivarahan,,sac1988.txt
+3,1988,paper,Application of Geometric Techniques to Computational Problems in Knowledge Representation,Arthur Ramer,Miscellaneous,sac1988.txt
+3,1988,paper,A New Method for Space Curve Encoding,Y. H. Lu; Seongwon Lee,Miscellaneous,sac1988.txt
+3,1988,paper,Machine Translation of First Order Logic to Prolog,Hal Berghel; David Roach,Miscellaneous,sac1988.txt
+3,1988,paper,Definition of Metrics to Measure the Usability of ES Shells,K. M. George; Mansur H. Samadzadeh,Miscellaneous,sac1988.txt
+3,1988,paper,Traffic Signal Timing Optimization,Asnam A. Rahim; Samir A. Ahmed,Miscellaneous,sac1988.txt
+4,1989,session,Keynote,,,sac1989.txt
+4,1989,keynote,Opening Keynote of WAC 1989 (title not in the programme),Joseph E. Urban,Keynote,sac1989.txt
+4,1989,session,Software Engineering,Mansur H. Samadzadeh,,sac1989.txt
+4,1989,paper,Design Principles of a Specification Methodology for Office Systems,Hossein Saiedian; Elizabeth A. Unger,Software Engineering,sac1989.txt
+4,1989,paper,A New Software Reliability Model for Estimating Failure Rate Due to Residual Software Defects,Frederick T. Sheldon; Krishna M. Kavi,Software Engineering,sac1989.txt
+4,1989,paper,Learning Lines-of-Code from Similar Development Efforts,Timothy R. Hines; Elizabeth A. Unger,Software Engineering,sac1989.txt
+4,1989,paper,Translating from Formal Specifications to High Level Languages Using PROLOG,Richard Rankin,Software Engineering,sac1989.txt
+4,1989,session,Languages,John R. Talburt,,sac1989.txt
+4,1989,paper,Access Control through Capabilities in a Programming Language,A. S. M. Sajeev; A. J. Hurst,Languages,sac1989.txt
+4,1989,paper,A Directed Graph for Intermediate Code Representation,Jonathan M. Asuru; George E. Hedrick,Languages,sac1989.txt
+4,1989,paper,Implementation of a Multi-Language Query Compiler for a Heterogenous Multi Database System,Tom C. Reyes; George F. Thomas; Glenn R. Thompson,Languages,sac1989.txt
+4,1989,paper,An Implementation of a Procedural Language for Representing Turing Machines,Charles Bradley Slaten,Languages,sac1989.txt
+4,1989,session,Expert Systems I,Hal Berghel,,sac1989.txt
+4,1989,paper,Rule-Based Active Message System,Richard A. McBride; K. W. Wong; J.F. Peters; Elizabeth A. Unger,Expert Systems I,sac1989.txt
+4,1989,paper,PREFER: Small Group Decision Support System Tool,Nancy J. Calhoun; Elizabeth A. Unger,Expert Systems I,sac1989.txt
+4,1989,paper,Computer Application in a Heterogeneous Environment - A Report on the In Vitro Screening System,Rajeev Gopal,Expert Systems I,sac1989.txt
+4,1989,session,Numerical Computation,John P. Chandler,,sac1989.txt
+4,1989,paper,An Application of an Interactive Method for Nonlinear Elliptic Eigenvalue Problems,Shirley B. Pomeranz,Numerical Computation,sac1989.txt
+4,1989,paper,A Note on the Inverse of a Tridiagonal Matrix,Appie van de Liefvoort,Numerical Computation,sac1989.txt
+4,1989,paper,An Equation Solver by Tree Transformation in Pascal,Yan-Guang Zhao,Numerical Computation,sac1989.txt
+4,1989,session,Data Base and Data Structures,Glenn R. Thompson,,sac1989.txt
+4,1989,paper,Object-Oriented Databases: An Overview and a Proposal,Mary Lou A. Hines; Elizabeth A. Unger,Data Base and Data Structures,sac1989.txt
+4,1989,paper,Implementation and Evaluation of Grid and BANG (Balance and Nested Grid) File Structures,Tiong-Hu Lian; Don Fisher; Huizhu Lu,Data Base and Data Structures,sac1989.txt
+4,1989,paper,Managing Concurrent Transactions on Extendible Hashing,Vijay Kumar; Ling Ling Polican,Data Base and Data Structures,sac1989.txt
+4,1989,paper,Deletions on Persistent B-Trees,M. Kazerouni-Zand; Donald D. Fisher,Data Base and Data Structures,sac1989.txt
+4,1989,session,Networks I,Roger L. Wainwright,,sac1989.txt
+4,1989,paper,A Variation on the Rabin Public-Key Encryption Scheme Incorporating Coding Technique,Lein Harn; Thomas Kiesler,Networks I,sac1989.txt
+4,1989,paper,A Key Management Mechanism in OSI Environment,Raju Ramaswamy; Yaw-Ruey Chien,Networks I,sac1989.txt
+4,1989,paper,An Architecture for Active Message Systems,K. W. Wong; Elizabeth A. Unger,Networks I,sac1989.txt
+4,1989,paper,Comparison of Different Algorithms for a Matrix Estimation Problem,Narayan Subramanian,Networks I,sac1989.txt
+4,1989,session,Expert Systems II,Elizabeth A. Unger,,sac1989.txt
+4,1989,paper,A Rule-Based System for Visitation Scheduling Within the Periodic Class of Asynchronous Parallel Systems,Ray Hashemi-Nassab; Morteza Anvari; Gregory Larsen; John R. Talburt,Expert Systems II,sac1989.txt
+4,1989,paper,Classes and Types in Logic for Knowledge Representation,Marcel Gandriau; Christiane Massoutie,Expert Systems II,sac1989.txt
+4,1989,paper,Term Symmetry and the E-Completion Process,Blayne E. Mayfield; Ralph W. Wilkerson,Expert Systems II,sac1989.txt
+4,1989,paper,Application of Expert System for Empirical Modeling of Statistical Data,Mustafa Kamal,Expert Systems II,sac1989.txt
+4,1989,session,Parallel Processing,Samuel P. Uselton,,sac1989.txt
+4,1989,paper,Experiments on Probabilistic Routing for Generalized Hypercube Architectures,M. Grammatikakis; S. Lakshmivarahan; Sudarshan K. Dhall,Parallel Processing,sac1989.txt
+4,1989,paper,Performance Evaluation of Schedule,J. C. Diaz; K. Lee,Parallel Processing,sac1989.txt
+4,1989,paper,A New Class of Parallel Algorithms for Finding Connected Components on Machines with Bit-Vector Operations,Y. Liang; Sudarshan K. Dhall; S. Lakshmivarahan,Parallel Processing,sac1989.txt
+4,1989,paper,A Concurrency Method: Prototype Implementation,Elizabeth A. Unger; Samuel Hsieh; Maarten van Swaay,Parallel Processing,sac1989.txt
+4,1989,session,Potpourri,Raju Ramaswamy,,sac1989.txt
+4,1989,paper,Residual Lifetimes as a Function of Queue Length for M/G/1/N Loops,Aby Tehranipour; Lester Lipsky; Appie van de Liefvoort,Potpourri,sac1989.txt
+4,1989,paper,A Fast Polylog Parallel Algorithm for the Longest Common Subsequence Problem,Yang Cai; Man C. Kong,Potpourri,sac1989.txt
+4,1989,paper,"A Heuristic Model for Hardware Evaluation under Unity, Delay and Workload Constraints",Jerry Stach; Jerry Place,Potpourri,sac1989.txt
+4,1989,paper,Experiences with Cooperative Moderation of a Usenet Newsgroup,Alan D. Wexelblat; Daniel R. Greening,Potpourri,sac1989.txt
+4,1989,session,Image Processing and Graphics,David Miller,,sac1989.txt
+4,1989,paper,Graphics Object Description Language (GODeL),Samuel P. Uselton; Randy A. Brown,Image Processing and Graphics,sac1989.txt
+4,1989,paper,Some Applications of the Parallel Distributed Processing Models,Arun Kulkarni; George M. Whitson; Jim Bolin; Cathy H. Wu,Image Processing and Graphics,sac1989.txt
+4,1989,paper,A Binary Vision System for Printed Circuit Board Missing Parts Inspection,Joseph S. Wrobel; David K. Allen,Image Processing and Graphics,sac1989.txt
+4,1989,session,Expert Systems III,Blayne E. Mayfield,,sac1989.txt
+4,1989,paper,Automating 'Phonumic' Analysis,Hal Berghel; Richard Rankin,Expert Systems III,sac1989.txt
+4,1989,paper,The Abstract Intelligent Entity as a Means of Comparison of Biological Organisms and Computer Processes and Their Respective Systems,Steven C. Hansen; Elizabeth A. Unger,Expert Systems III,sac1989.txt
+4,1989,paper,Determination of Strongly Connected Components in Abstract Thesauri by the Method of Quartets,John R. Talburt; Donna M. Mooney,Expert Systems III,sac1989.txt
+4,1989,session,Networks II,Huizhu Lu,,sac1989.txt
+4,1989,paper,Modeling Database Concurrency Control Mechanisms Using Stochastic Predicate-Event Nets,Vijay Kumar; Alan A. Goerner; Jerry P. Place; Appie van de Liefvoort,Networks II,sac1989.txt
+4,1989,paper,Placement of Data Integrity Security Services in OSI Architecture,Raju Ramaswamy; Chung-I Chiang,Networks II,sac1989.txt
+4,1989,paper,An Efficient Algorithm for Mutual Exclusion in Computer Networks,Jerry Place; Vijay Kumar; Gi-Chul Yang,Networks II,sac1989.txt
+4,1989,paper,An Authenticated Public-Key Distribution Scheme for a Distributed Network,Lein Harn; David Huang,Networks II,sac1989.txt
+4,1989,session,Learning in Neural Networks (special session),George E. Hedrick,,sac1989.txt
+4,1989,invited,Learning in Neural Networks,S. Lakshmivarahan,Learning in Neural Networks (special session),sac1989.txt
 5,1990,paper,A depth-first approach to system integration,Alan T. Yaung,,sac1990.txt
 5,1990,paper,A design approach for a distributed test automation system,Steven Glicker; F. Hosch,,sac1990.txt
 5,1990,paper,Correspondent computing for software implementation fault tolerance,PeiZong Lee; J. Blankenship,,sac1990.txt
@@ -39,7 +136,7 @@ edition,year,kind,title,people,session,programme
 5,1990,paper,Ternary Boolean algebra unification,Ralph W. Wilkerson; D. Murphy; J. Jenness; B. Pinet; D. Brazeal,,sac1990.txt
 5,1990,paper,Denotational semantics-directed compilation using Prolog,A. Pan; Barrett R. Bryant,,sac1990.txt
 5,1990,paper,A logic based approach to the recognition of overlapping 2-D geometrical objects,D. Roach; Hal Berghel; Y. Cheng,,sac1990.txt
-5,1990,paper,Structural properties of the graph of augmented sparse approximate inverses,J.D.F. Cosgrove; J. C. Diaz,,sac1990.txt
+5,1990,paper,Structural properties of the graph of augmented sparse approximate inverses,J. D. F. Cosgrove; J. C. Diaz,,sac1990.txt
 5,1990,paper,Graph processing by which to evacuate a mine,T.M. Hughes,,sac1990.txt
 5,1990,paper,A statistical mechanics approach to the directed Steiner problem on networks,Lawrence J. Osborne,,sac1990.txt
 5,1990,paper,An application algorithm for the via minimization problem in channel routing,H. Kim,,sac1990.txt
@@ -49,9 +146,9 @@ edition,year,kind,title,people,session,programme
 5,1990,paper,A rule based expert system for check routing and cash letter management,J. Chamberlin; D. Mooney; A. Caraway; John R. Talburt,,sac1990.txt
 5,1990,paper,A conceptual view of temporal databases,E.J. Coburn,,sac1990.txt
 5,1990,paper,Reload in a main memory database system: MARS,Le Gruenwald; M.H. Eich,,sac1990.txt
-5,1990,paper,Query optimization in the ADDS multidatabase system,T. Reyes; W. Lee; P. Olson; G. Thomas; G. Thompson; B. Vassaur,,sac1990.txt
+5,1990,paper,Query optimization in the ADDS multidatabase system,T. Reyes; Wen F. Lee; P. Olson; George F. Thomas; G. Thompson; B. Vassaur,,sac1990.txt
 5,1990,paper,Assignment of term descriptors to clusters,Sanjiv K. Bhatia; Jitender S. Deogun; V.V. Raghavan,,sac1990.txt
-5,1990,paper,Using active messages to implement office procedures,D.Y. Liu; K. Wong; Elizabeth A. Unger,,sac1990.txt
+5,1990,paper,Using active messages to implement office procedures,D.Y. Liu; K. W. Wong; Elizabeth A. Unger,,sac1990.txt
 5,1990,paper,Temporal specification of an integrity kernel for multimedia office systems,S. Ramanna; J.F. Peters; Elizabeth A. Unger,,sac1990.txt
 5,1990,paper,A database model for user interface management systems,G.T. Anderson; L. Wang; R. Madabhushi,,sac1990.txt
 5,1990,paper,A semantic interpreter for a transportable command language interface,L.E. Moore; Michael B. O'Neal,,sac1990.txt
@@ -66,7 +163,7 @@ edition,year,kind,title,people,session,programme
 5,1990,paper,IAM: an RDBMS implementation architecture for microcomputers,R. Hashemi-Nassab,,sac1990.txt
 5,1990,paper,A common user software interface for shared microcomputers,P.C. Isaacson; T.A. Scott,,sac1990.txt
 5,1990,paper,Prioritized protocols for multi-bus local area networks,X.J. Ma; N. Subramanian,,sac1990.txt
-5,1990,paper,Decentralized multi-point routing in wide area networks,N. Subramanian; S. Liu,,sac1990.txt
+5,1990,paper,Decentralized multi-point routing in wide area networks,N. Subramanian; Shiwei Liu,,sac1990.txt
 5,1990,paper,Message routing algorithms for static task scheduling,M.-F. Wang,,sac1990.txt
 5,1990,paper,Object-oriented database support for hierarchical performance modeling of real-time distributed software systems,R.A. Ammar; P. Zhang,,sac1990.txt
 5,1990,paper,Description of a new approach to object inheritance,H. M. Al-Haddad; K. M. George; Mansur H. Samadzadeh,,sac1990.txt
@@ -75,7 +172,7 @@ edition,year,kind,title,people,session,programme
 5,1990,paper,The introduction of simulation modeling to wildlife management in Arkansas,C.J. Amlaner; C.C. Barnett; D.J. Stewart,,sac1990.txt
 5,1990,paper,User friendly front end for a MPS PC program,J.-I. Perng; Elizabeth A. Unger,,sac1990.txt
 5,1990,paper,PC based software for real time decoding and partial encoding IFS codes,V.R. Doshi; S.R. McNeill,,sac1990.txt
-5,1990,paper,Automatic vectorization of scanned engineering drawings,A. Manesh; J. Wrobel; J. Gao,,sac1990.txt
+5,1990,paper,Automatic vectorization of scanned engineering drawings,A. Manesh; Joseph S. Wrobel; J. Gao,,sac1990.txt
 5,1990,paper,A distributed group tool for issue analysis,S. Hayne; Titus D. M. Purdin,,sac1990.txt
 5,1990,paper,A fast Pascal program for the product of large sparse matrices on personal computers,A. Agnifili; Paolino Di Felice,,sac1990.txt
 5,1990,paper,Compressing tries for storing dictionaries,Titus D. M. Purdin,,sac1990.txt
@@ -85,12 +182,17 @@ edition,year,kind,title,people,session,programme
 5,1990,paper,A highly reliable pyramid tree network architecture,M. Mohsin; B. Gupta,,sac1990.txt
 5,1990,paper,The conditional and residual waiting time distributions of the M/G/1 queue,Appie van de Liefvoort,,sac1990.txt
 5,1990,paper,Evolution of architectural design representations,R.E. Courtney; D.A. Gustafson,,sac1990.txt
+5,1990,session,Keynotes,,,sac1990.txt
+5,1990,keynote,"Information technology information resources: the haves, the have nots",D. D. Fisher,Keynotes,sac1990.txt
+5,1990,session,Panels,,,sac1990.txt
+5,1990,panel,Non-Standard Logics for Expert Systems,Richard Rankin (moderator),Panels,sac1990.txt
+5,1990,panel,"Software Reliability: Theory, Practice and Controversy",Frederick T. Sheldon (moderator),Panels,sac1990.txt
 6,1991,paper,Construction of a main memory database testbed,C.H. Corti; M.H. Eich,,sac1991.txt
 6,1991,paper,Processor scheduling and concurrency control in real-time main memory databases,Woosaeng Kim; T.-Y.M. Chan; J. Srivastava,,sac1991.txt
 6,1991,paper,Data compression and database performance,G. Graefe; L.D. Shapiro,,sac1991.txt
 6,1991,paper,Network dimensioning for a multi-service integrated digital network with dynamic routing,D. Medhi,,sac1991.txt
 6,1991,paper,Heuristic routing algorithms for the switch box routing problems,Ming-fang Wang,,sac1991.txt
-6,1991,paper,Centralized multi-point routing in wide area networks,N. Subramanian; S. Liu,,sac1991.txt
+6,1991,paper,Centralized multi-point routing in wide area networks,N. Subramanian; Shiwei Liu,,sac1991.txt
 6,1991,paper,Estimating marginal costs for increased capacity in a local area network,J.R. Calhoun; Thomas J. Scott,,sac1991.txt
 6,1991,paper,A parallel algorithm for the independent set problem,O. Murphy; Aby Tehranipour,,sac1991.txt
 6,1991,paper,An efficient simulated annealing algorithm for graph bisectioning,Y.C. Zhao; L. Tao; K. Thulasiraman; M.N.S. Swamy,,sac1991.txt
@@ -106,7 +208,7 @@ edition,year,kind,title,people,session,programme
 6,1991,paper,A projects-oriented data communications course using Turbo Pascal units,Thomas J. Scott,,sac1991.txt
 6,1991,paper,Control flow extensions to the dataflow language SISAL,V. Vijayaraghavan; Krishna M. Kavi; B. Shirazi,,sac1991.txt
 6,1991,paper,Parallel processing laboratory for optimal clustering methods,R.S. King,,sac1991.txt
-6,1991,paper,An extended memoryless inference control model: partial-table level suppression,S.C. Hansen; Elizabeth A. Unger,,sac1991.txt
+6,1991,paper,An extended memoryless inference control model: partial-table level suppression,Steven C. Hansen; Elizabeth A. Unger,,sac1991.txt
 6,1991,paper,On flow control mechanisms and their impacts upon statistical databases,Yiping Ding; T.C. Ting,,sac1991.txt
 6,1991,paper,A categorical entity-relationship model of databases,M.Z. Bleyberg,,sac1991.txt
 6,1991,paper,Modularization in an object-oriented knowledge base system,G. Steinke,,sac1991.txt
@@ -554,7 +656,6 @@ edition,year,kind,title,people,session,programme
 9,1994,panel,Future trends in fuzzy logic application (panel session),Bernd Reusch; Lotfi A. Zadeh; Mohammad Jamshidi; Rudolf Kruse; Enrique H. Ruspini,,sac1994.txt
 9,1994,panel,Software reuse - issues and prospectives (panel session),Guillermo Arango; Martin L. Griss; Will Tracz; Mansour Zand,,sac1994.txt
 10,1995,session,Keynote Address,,,sac1995.txt
-10,1995,keynote,CYBER-SURFING: the state-of-the-art in client server browsing and navigation,Hal Berghel,Keynote Address,sac1995.txt
 10,1995,session,Education Applications,,,sac1995.txt
 10,1995,paper,Collaborative and multimedia interactive learning environment for engineering education,Mark Guzdial; Noel Rappin; David Carlson,Education Applications,sac1995.txt
 10,1995,paper,:-) When you grade that: using e-mail and the network in programming courses,David M. Arnow,Education Applications,sac1995.txt
@@ -687,6 +788,16 @@ edition,year,kind,title,people,session,programme
 10,1995,paper,Automatic thesaurus construction supporting fuzzy retrieval of reusable components,Ernesto Damiani; Maria Grazia Fugini,Fuzzy Controllers,sac1995.txt
 10,1995,paper,Fuzzy routing control of service request messages in an individual computing environment,Ka-Wing Wong,Fuzzy Controllers,sac1995.txt
 10,1995,paper,Fuzzy hierarchical control of distributed parameter systems: a case study on a heating slab,Mohammad R. Akbarzadeh-Totonchi; Mohammad Jamshidi; Peter Dorato,Fuzzy Controllers,sac1995.txt
+10,1995,session,Keynotes,,,sac1995.txt
+10,1995,keynote,CYBER-SURFING: the state-of-the-art in client server browsing and navigation,Hal Berghel,Keynotes,sac1995.txt
+10,1995,keynote,The Prospects for Architecture Independent Parallel Programming,Ken Kennedy,Keynotes,sac1995.txt
+10,1995,session,Panels,,,sac1995.txt
+10,1995,panel,The Theory as the Pace Maker for the Applications: Too Far Ahead?,Bernd Reusch (moderator); Patrick Bosc; Rainer Palm; Manfred Glesner; Massimo Masetti; Madjid Fathi,Panels,sac1995.txt
+10,1995,session,Tutorials,,,sac1995.txt
+10,1995,talk,Computational Intelligence in Medical and Technical Applications - Conditions and Methods,Madjid Fathi; Christopher Tresp,Tutorials,sac1995.txt
+10,1995,talk,Parallel Database Systems Engineering,Kam-Fai Wong,Tutorials,sac1995.txt
+10,1995,talk,The World Wide Web,Robert Inder,Tutorials,sac1995.txt
+10,1995,talk,Object Oriented Programming Using Ada 9X,Brad Balfour,Tutorials,sac1995.txt
 11,1996,paper,Workshop on multimedia applications (abstract only),Borko Furht; Dragutin Petkovic; Arturo Pizano,,sac1996.txt
 11,1996,paper,Recent applications of IBM's query by image content (QBIC),Dragutin Petkovic; Wayne Niblack; Myron Flickner; David Steele; Denis Lee; John Yin; Jim Hafner; Frank Tung; Harold Treat; Richard Dow; May Gee; Mimi Vo; Peter Vo; Bonnie J. Holt; Janet Hethorn; Kenneth Weiss; Peter Elliott; Colin Bird,,sac1996.txt
 11,1996,paper,Interactive television systems,Borko Furht,,sac1996.txt
@@ -791,8 +902,12 @@ edition,year,kind,title,people,session,programme
 11,1996,paper,Fuzzy conceptual knowledge processing,Christoph S. Herrmann; Steffen Hölldobler; Antje Strohmaier,,sac1996.txt
 11,1996,paper,A reusable software adaptative fuzzy controller architecture,David C. Rine; Moataz A. Ahmed; Junda Chen,,sac1996.txt
 11,1996,panel,Fuzzy applications (panel session - title only),Madjid Fathi; Ernesto Damiani; David C. Rine; Giancarlo Succi; Georg Trausmuth; Roy George,,sac1996.txt
-12,1997,paper,Virtual teams virtual projects = real learning (abstract only),Adele Goldberg,,sac1997.txt
-12,1997,paper,The future of computers in education: learning 10 lessons from the past (abstract only),Elliot Soloway; Cathleen A. Norris,,sac1997.txt
+11,1996,session,Keynotes,,,sac1996.txt
+11,1996,keynote,Ada 95 and Open Systems: A Recipe for Success,Robert Dewar,Keynotes,sac1996.txt
+11,1996,session,Invited talks,,,sac1996.txt
+11,1996,invited,"Fuzzy Logic in ""Non-Fuzzy"" Textbooks Today and Yesterday",Bernd Reusch,Invited talks,sac1996.txt
+11,1996,session,Panels,,,sac1996.txt
+11,1996,panel,The Future of Soft Computing and Intelligent Systems,Bernd Reusch (moderator); Ernesto Damiani; Patrick Bosc; David C. Rine; Giancarlo Succi; Georg Trausmuth; Reza Langari,Panels,sac1996.txt
 12,1997,paper,Knowledge assessment using fuzzy conceptual representation,Perry Cheng; Danny Kilis; Graeme Knight,,sac1997.txt
 12,1997,paper,Scaling of neural network inferencing by efficient storage and retrieval of outputs,Bryn Lewis; Andrew Stranieri; John Zeleznikow,,sac1997.txt
 12,1997,paper,Support to the management of clinical activities in the context of protocol-based care,Domenico M. Pisanelli; Fabrizio Consorti,,sac1997.txt
@@ -886,9 +1001,21 @@ edition,year,kind,title,people,session,programme
 12,1997,paper,Randomness of finite strings: a reconstructive approach,Sami Khuri; Frederick Stern; Teresa Chiu,,sac1997.txt
 12,1997,paper,Design concepts for matrices and lattices in LiDIA,Patrick Theobald; Susanne Wetzel; Werner Backes,,sac1997.txt
 12,1997,paper,On the computation of polynomial representations of nilpotent Lie groups: a symbolic mathematical approach,Philip Feinsilver; Uwe Granz; René Schott,,sac1997.txt
-12,1997,panel,Copyright and the net: is legislation the answer? (panel session),Barbara Simons; Pamela Samuelson; Mark Stefik; Gio Wiederhold,,sac1997.txt
-12,1997,panel,Human computer interaction models and application development (panel session),Pradip Peter Dey; David Benyon; Gene Golovchinsky; Santosh Mathan; Dewey Rundus; Arnold Smith; Robert C. Williges,,sac1997.txt
-13,1998,keynote,Beowulf PC clusters: breaking the cost barrier to high end application computing (keynote address - abstract),Thomas L. Sterling,,sac1998.txt
+12,1997,session,Keynotes,,,sac1997.txt
+12,1997,keynote,Virtual teams virtual projects = real learning (abstract only),Adele Goldberg,Keynotes,sac1997.txt
+12,1997,keynote,The future of computers in education: learning 10 lessons from the past (abstract only),Elliot Soloway; Cathleen A. Norris,Keynotes,sac1997.txt
+12,1997,session,Invited talks,,,sac1997.txt
+12,1997,invited,Data Mining: Developments and Challenges,Bhavani Thuraisingham,Invited talks,sac1997.txt
+12,1997,session,Panels,,,sac1997.txt
+12,1997,panel,Human computer interaction models and application development (panel session),Pradip Peter Dey (moderator); David Benyon; Gene Golovchinsky; Santosh Mathan; Dewey Rundus; Arnold Smith; Robert C. Williges,Panels,sac1997.txt
+12,1997,panel,Copyright and the net: is legislation the answer? (panel session),Barbara Simons (moderator); Hank Barry; Pamela Samuelson; Mark Stefik; Gio Wiederhold,Panels,sac1997.txt
+12,1997,session,Tutorials,,,sac1997.txt
+12,1997,talk,Research Issues on Very Large Workflow Management Systems,Gustavo Alonso,Tutorials,sac1997.txt
+12,1997,talk,Fuzzy Neural Networks,Hans-Heinrich Bothe,Tutorials,sac1997.txt
+12,1997,talk,Disconnected Browsing: WWW & Mobile Computing,Anupam Joshi,Tutorials,sac1997.txt
+12,1997,talk,Principles of Computer Systems and Network Performance Evaluation,Mohammad S. Obaidat,Tutorials,sac1997.txt
+12,1997,talk,"Coordination Models, Languages and Applications",George A. Papadopoulos,Tutorials,sac1997.txt
+12,1997,talk,Middleware for Distributed Object Management,Markus Tresch,Tutorials,sac1997.txt
 13,1998,paper,Synchronizing group transaction with rendezvous in a distributed Ada environment,Marta Patiño-Martínez; Ricardo Jiménez-Peris; Sergio Arévalo,,sac1998.txt
 13,1998,paper,Strategies for developing reusable software components in Ada-95,Shan Barkataki; Stuart Harte; Patricia J. Dousette; Gary Johnson,,sac1998.txt
 13,1998,paper,Light analysis of complex systems,Massimo Marchiori,,sac1998.txt
@@ -928,7 +1055,6 @@ edition,year,kind,title,people,session,programme
 13,1998,paper,Support to content-based image query in object-oriented databases,Caetano Traina Jr.; Agma J. M. Traina; Rildo R. dos Santos; Edna Y. Senzako,,sac1998.txt
 13,1998,paper,Querying virtual videos using path and temporal expressions,Rafael Lozano; Hervé Martin,,sac1998.txt
 13,1998,paper,An overview of post information warfare data recovery,Brajendra Panda; Joseph Giordano,,sac1998.txt
-13,1998,invited,Algebraic aspects of fuzzy logic (invited talk),Antonio Di Nola,,sac1998.txt
 13,1998,paper,Families of fuzzy implication operators within measure M1 and their pseudo-strict,Nasreddine Hallam; Kok Meng Yew,,sac1998.txt
 13,1998,paper,Object oriented process modeling with fuzzy logic,Luigi Benedicenti; Giancarlo Succi; Tullio Vernazza; Andrea Valerio,,sac1998.txt
 13,1998,paper,Fast recall of reusable fuzzy plans using acyclic directed graph memory,Moataz A. Ahmed; Ernesto Damiani; David C. Rine,,sac1998.txt
@@ -1010,6 +1136,10 @@ edition,year,kind,title,people,session,programme
 13,1998,paper,A new tool for SGML with applications for the World Wide Web,R. W. Matzen; George E. Hedrick,,sac1998.txt
 13,1998,paper,Integrating information retrieval techniques with traditional DB methods in a Web-based database browser,Roberta Evans Sabin; Tieng K. Yap,,sac1998.txt
 13,1998,paper,Maintaining page coherence for dynamic HTML pages,Antonio Si; Hong Va Leong; Stanley M. T. Yau,,sac1998.txt
+13,1998,session,Keynotes,,,sac1998.txt
+13,1998,keynote,Beowulf PC clusters: breaking the cost barrier to high end application computing (keynote address - abstract),Thomas L. Sterling,Keynotes,sac1998.txt
+13,1998,session,Invited talks,,,sac1998.txt
+13,1998,invited,Algebraic aspects of fuzzy logic (invited talk),Antonio Di Nola,Invited talks,sac1998.txt
 14,1999,paper,Toward a Computational Model of Collective Intelligence and its IQ Measure,Mohammed Almulla; Tadeusz Szuba,,sac1999.txt
 14,1999,paper,KAT: A Knowledge Acquisition Tool for Acquiring Functional Knowledge Based Upon the No-Causality-In-Functional Principle,Congxiao Lu; David J. Russomanno,,sac1999.txt
 14,1999,paper,A Knowledge Based Model of Traffic Behavior in Freeways,Sanjoy Das; Betty A. Bowles; Chris R. Houghland; Steven J. Hunn; YunLong Zhang,,sac1999.txt
@@ -1114,6 +1244,13 @@ edition,year,kind,title,people,session,programme
 14,1999,paper,The Express Web Server: A User Interface for Standards Development,David A. Sauder; Joshua Lubell,,sac1999.txt
 14,1999,paper,Implementing Catalog Clearinghouses with XML and XSL,Andrew V. Royappa,,sac1999.txt
 14,1999,paper,Design and Execution of Adaptive Multimedia Applications in the Internet,Ana Carolina Hermann; Luciano Paschoal Gaspary; Maria Janilce Bosquiroli Almeida,,sac1999.txt
+14,1999,session,Keynotes,,,sac1999.txt
+14,1999,keynote,Computer Science: Its Achievements and Its Challenges,Edsger W. Dijkstra,Keynotes,sac1999.txt
+14,1999,session,Tutorials,,,sac1999.txt
+14,1999,talk,Intelligent Pattern Recognition and Applications,Patrick S. P. Wang,Tutorials,sac1999.txt
+14,1999,talk,Using a Functional Language for Industrial Applications,Torbjörn Keisu,Tutorials,sac1999.txt
+14,1999,talk,Analysis and Verification of Real-Time Software and Systems,Albert M. K. Cheng,Tutorials,sac1999.txt
+14,1999,talk,An Introduction to Genetic Programming (GP),Thomas Haynes,Tutorials,sac1999.txt
 15,2000,session,AI and Computational Logic,,,sac2000.txt
 15,2000,paper,Form Classification Using DP Matching,Yungcheol Byun; Yillbyung Lee,AI and Computational Logic,sac2000.txt
 15,2000,paper,Using Pads Instead of Fiducial Marks in Vision Assisted Assembly of PCB's,Khalil Khalili,AI and Computational Logic,sac2000.txt
@@ -1297,8 +1434,16 @@ edition,year,kind,title,people,session,programme
 15,2000,paper,Cooperative Planning: Using the Web for Cooperation in Architectural Planning,Hilda Tellioglu,World Wide Web Applications,sac2000.txt
 15,2000,paper,The Mobile Agent Technology to Support and to Access Museum Information,Paolo Bellavista; Antonio Corradi; Andrea Tomasi,World Wide Web Applications,sac2000.txt
 15,2000,paper,WWW-Based Cooperative Learning,Teresa Roselli; C. Catanese; Stefania Loverro; Mary Victoria Pragnell; G. Sammitto,World Wide Web Applications,sac2000.txt
+15,2000,session,Keynotes,,,sac2000.txt
+15,2000,keynote,Rethinking the Software Process,Carlo Ghezzi,Keynotes,sac2000.txt
+15,2000,session,Panels,,,sac2000.txt
+15,2000,panel,ACM/IEEE CS Computing Curriculum CC-2001,Pradip K. Srimani (moderator),Panels,sac2000.txt
+15,2000,session,Tutorials,,,sac2000.txt
+15,2000,talk,Design and Analysis of Real-Time and Multimedia Communication Systems,Albert M. K. Cheng,Tutorials,sac2000.txt
+15,2000,talk,Bulk Synchronous Parallelism in Practice,David B. Skillicorn,Tutorials,sac2000.txt
+15,2000,talk,Human-Centered Electronic Commerce,Rajiv Khosla; Ernesto Damiani,Tutorials,sac2000.txt
+15,2000,talk,Self-Stabilization: A New Paradigm for Fault Tolerance in Distributed Systems and Algorithms,Pradip K. Srimani,Tutorials,sac2000.txt
 16,2001,session,Keynote,,,sac2001.txt
-16,2001,keynote,A decade of applied computing,Hal Berghel,Keynote,sac2001.txt
 16,2001,session,AI and Computational Logic - 1,,,sac2001.txt
 16,2001,paper,On verifying game designs and playing strategies using reinforcement learning,Dimitrios Kalles; Panagiotis Kanellopoulos,AI and Computational Logic - 1,sac2001.txt
 16,2001,paper,A new decomposition technique for solving Markov decision processes,Pierre Laroche; Yann Boniface; René Schott,AI and Computational Logic - 1,sac2001.txt
@@ -1455,6 +1600,18 @@ edition,year,kind,title,people,session,programme
 16,2001,paper,A software reuse reference model approach in developing an automated educational system for patients health care management,Anil Khatri; David C. Rine,Software Engineering and Management - 2,sac2001.txt
 16,2001,paper,Algorithms to detect chained-inference faults in information distribution systems,Yih-Peng Hwang; David C. Rine,Software Engineering and Management - 2,sac2001.txt
 16,2001,paper,A debugging calculus for mobile ambients,Gian-Luigi Ferrari; Emilio Tuosto,Software Engineering and Management - 2,sac2001.txt
+16,2001,session,Keynotes,,,sac2001.txt
+16,2001,keynote,Whole Genome Assemblies of the Drosophila and Human Genomes,Gene Myers,Keynotes,sac2001.txt
+16,2001,keynote,A decade of applied computing,Hal Berghel,Keynotes,sac2001.txt
+16,2001,session,Panels,,,sac2001.txt
+16,2001,panel,Bioinformatics Curricula Panel,Michael Recce (moderator); Paul E. Kearney; Daniel B. Davison; Peter Tolias; John Salerno; Warren T. Jones,Panels,sac2001.txt
+16,2001,session,Tutorials,,,sac2001.txt
+16,2001,talk,Building Infrastructures for Training and Research in Computational Science,Donald J. Morton; Guy Robinson,Tutorials,sac2001.txt
+16,2001,talk,Engineering Internet Agents Applications via Coordination,Andrea Omicini; Franco Zambonelli,Tutorials,sac2001.txt
+16,2001,talk,A Survey of Parallel Programming Models,Claudia Leopold,Tutorials,sac2001.txt
+16,2001,talk,Digital Video and Audio,Evangelos A. Yfantis,Tutorials,sac2001.txt
+16,2001,talk,Introduction to Bioinformatics,Michael T. Hallett,Tutorials,sac2001.txt
+16,2001,talk,Relationship Analysis: A Systematic Approach to Linking on the Web,Michael Bieber,Tutorials,sac2001.txt
 17,2002,session,A.I. and computational logic,Chih-Cheng Hung; Agostinho Rosa; Stefano Bistarelli,,sac2002.txt
 17,2002,paper,Soft constraint propagation and solving in CHRs,Stefano Bistarelli; Thom W. Frühwirth; Michael Marte,A.I. and computational logic,sac2002.txt
 17,2002,paper,Executable declarative business rules and their use in electronic commerce,Grigoris Antoniou; M. Arief,A.I. and computational logic,sac2002.txt
@@ -1667,6 +1824,9 @@ edition,year,kind,title,people,session,programme
 17,2002,paper,Optimizing relational store for e-catalog queries: a data mining approach,Min Wang; Xiaoyang Sean Wang,Web and e-business application,sac2002.txt
 17,2002,paper,Application run time estimation: a quality of service metric for web-based data mining services,Shonali Krishnaswamy; Seng Wai Loke; Arkady B. Zaslavsky,Web and e-business application,sac2002.txt
 17,2002,paper,An agreement centric access control mechanism for business to business e-commerce,Victoria Ungureanu,Web and e-business application,sac2002.txt
+17,2002,session,Keynotes,,,sac2002.txt
+17,2002,keynote,Computational Functional Genomics,Alvis Brazma,Keynotes,sac2002.txt
+17,2002,keynote,How Applied Technology Allows Decrease Energy Consumption through TOU (Time of Use) Management: A Practical Case,Diego Pavia,Keynotes,sac2002.txt
 18,2003,session,Track on AI and Computational Science,Chih-Cheng Hung; Agostinho C. Rosa; Stefano Bistarelli,,sac2003.txt
 18,2003,paper,A Coarse-Grain Parallel Genetic Algorithm for Finding Ramsey Numbers,Iker Gondra; Mansur H. Samadzadeh,Track on AI and Computational Science,sac2003.txt
 18,2003,paper,Implementing Fuzzy Expert System for Intelligent Buildings,Carlos A. Reyes-García; Elva Corona-Xelhuantzi,Track on AI and Computational Science,sac2003.txt
@@ -1883,8 +2043,17 @@ edition,year,kind,title,people,session,programme
 18,2003,paper,Similarity-Based Clustering of Web Transactions,Giuseppe Manco; Riccardo Ortale; Domenico Saccà,Track on Web Technologies and Applications,sac2003.txt
 18,2003,paper,Recognizing the Relations between Web Pages Using Artificial Neural Network,Xing Zhu; Shen Huang; Yong Yu,Track on Web Technologies and Applications,sac2003.txt
 18,2003,paper,Design Time Support for Adaptive Behavior in Web Sites,Sven Casteleyn; Olga De Troyer; Saar Brockmans,Track on Web Technologies and Applications,sac2003.txt
+18,2003,session,Keynotes,,,sac2003.txt
+18,2003,keynote,The Era of Biognostic Machinery,Lawrence Hunter,Keynotes,sac2003.txt
+18,2003,keynote,The Software Engineering of Applications - Deploying Mission Critical Applications in an Era of Pervasive Computing,Richard Simonian,Keynotes,sac2003.txt
+18,2003,session,Invited talks,,,sac2003.txt
+18,2003,invited,Computational Biology: An Industrial Perspective,Lee Weng,Invited talks,sac2003.txt
+18,2003,session,Tutorials,,,sac2003.txt
+18,2003,talk,Wireless/Mobile Network Security,S. R. Subramanya,Tutorials,sac2003.txt
+18,2003,talk,Resource and Mobility Management in Next Generation Wireless Systems,Sajal K. Das,Tutorials,sac2003.txt
+18,2003,talk,Semantic Web and Ontologies,Raphael Volz,Tutorials,sac2003.txt
+18,2003,talk,Complex Event Processing in Distributed Enterprise Systems,David C. Luckham,Tutorials,sac2003.txt
 19,2004,session,Keynote Address,,,sac2004.txt
-19,2004,keynote,Keynote address: towards secure systems programming languages,Gilad Bracha,Keynote Address,sac2004.txt
 19,2004,session,AI and Computational Logic and Image Analysis,Chih-Cheng Hung; Agostinho C. Rosa; Stefano Bistarelli; C. C. Hung; Agostinho Rosa,,sac2004.txt
 19,2004,paper,Person identification from heavily occluded face images,Andreas Lanitis,AI and Computational Logic and Image Analysis,sac2004.txt
 19,2004,paper,Morphing of image represented objects using a physical methodology,Raquel Ramos Pinho; João Manuel R. S. Tavares,AI and Computational Logic and Image Analysis,sac2004.txt
@@ -2201,9 +2370,14 @@ edition,year,kind,title,people,session,programme
 19,2004,paper,A learning-based approach for fetching pages in WebVigiL,Sharma Chakravarthy; Anoop Sanka; Jyoti Jacob; Naveen Pandrangi,Web Technologies and Applications,sac2004.txt
 19,2004,paper,A service-oriented customizable Digital Library,Claudia Di Napoli; Maurizio Giordano,Web Technologies and Applications,sac2004.txt
 19,2004,paper,XVM: XML Virtual Machine,Quanzhong Li; Michelle Y. Kim; Edward So; Steve Wood,Web Technologies and Applications,sac2004.txt
+19,2004,session,Keynotes,,,sac2004.txt
+19,2004,keynote,Keynote address: towards secure systems programming languages,Gilad Bracha,Keynotes,sac2004.txt
+19,2004,keynote,On Demand Business (eBOD),Maurizio Benassi,Keynotes,sac2004.txt
+19,2004,session,Tutorials,,,sac2004.txt
+19,2004,talk,Developing Enterprise Web Services and Applications,Sandeep Chatterjee,Tutorials,sac2004.txt
+19,2004,talk,Bioinformatics and Machine Learning Methods,Chris H. Q. Ding,Tutorials,sac2004.txt
+19,2004,talk,Data Mining and Agent Technology: Tools and Techniques for Dynamic Infusion of Intelligence,Andreas L. Symeonidis; Pericles A. Mitkas,Tutorials,sac2004.txt
 20,2005,session,Keynote Address,,,sac2005.txt
-20,2005,keynote,The future of systematic information protection,Bob Hutchinson,Keynote Address,sac2005.txt
-20,2005,keynote,Order relations and rigor in computing,Ramon E. Moore,Keynote Address,sac2005.txt
 20,2005,session,AI and Computational Logic and Image Analysis (AI),Chih-Cheng Hung; C. C. Hung; Agostinho Rosa,,sac2005.txt
 20,2005,paper,Experimenting with a real-size man-hill to optimize pedagogical paths,Grégory Valigiani; Raphael Biojout; Yannick Jamont; Evelyne Lutton; Claire Bourgeois-République; Pierre Collet,AI and Computational Logic and Image Analysis (AI),sac2005.txt
 20,2005,paper,An hybridization of an ant-based clustering algorithm with growing neural gas networks for classification tasks,Marco Antonio Montes de Oca; Leonardo Garrido; José-Luis Aguirre,AI and Computational Logic and Image Analysis (AI),sac2005.txt
@@ -2569,6 +2743,13 @@ edition,year,kind,title,people,session,programme
 20,2005,session,Web Technologies and Applications (WTA): Poster Papers,,,sac2005.txt
 20,2005,poster,Learning system to introduce GIS to civil engineers,Ronaldo Luna; William T. Lawrence; John M. Sullivan; Richard H. Hall; Michael G. Hilgers; Matt Buechler,Web Technologies and Applications (WTA): Poster Papers,sac2005.txt
 20,2005,poster,wsBus: a framework for reliable web services interactions,Abdelkarim Erradi; Piyush Maheshwari,Web Technologies and Applications (WTA): Poster Papers,sac2005.txt
+20,2005,session,Keynotes,,,sac2005.txt
+20,2005,keynote,The future of systematic information protection,Bob Hutchinson,Keynotes,sac2005.txt
+20,2005,keynote,Order relations and rigor in computing,Ramon E. Moore,Keynotes,sac2005.txt
+20,2005,session,Tutorials,,,sac2005.txt
+20,2005,talk,Building Intelligent Applications Using Ontologies and the Semantic Web,Tim Finin; Harry Chen,Tutorials,sac2005.txt
+20,2005,talk,Constraint Processing,Roman Barták,Tutorials,sac2005.txt
+20,2005,talk,Designing Software Product Lines with UML,Hassan Gomaa,Tutorials,sac2005.txt
 21,2006,session,AI and computational logic and image analysis (AI),C. C. Hung; Agostinho Rosa,,sac2006.txt
 21,2006,paper,An evidential approach in ensembles,Yaxin Bi; Werner Dubitzky,AI and computational logic and image analysis (AI),sac2006.txt
 21,2006,paper,Solving first-order constraints in the theory of finite or infinite trees: introduction to the decomposable theories,Khalil Djelloul; Thi-Bich-Hanh Dao,AI and computational logic and image analysis (AI),sac2006.txt
@@ -2968,6 +3149,16 @@ edition,year,kind,title,people,session,programme
 21,2006,paper,BBQ: group-based querying in a ubiquitous environment,Gary Hoi Kit Lam; Hong Va Leong; Stephen Chi-fai Chan,Ubiquitous computing (UC),sac2006.txt
 21,2006,paper,Domotic house gateway,Paolo Pellegrino; Dario Bonino; Fulvio Corno,Ubiquitous computing (UC),sac2006.txt
 21,2006,paper,Hiding complexity and heterogeneity of the physical world in smart living environments,Thierry Bodhuin; Gerardo Canfora; Rosa Preziosi; Maria Tortorella,Ubiquitous computing (UC),sac2006.txt
+21,2006,session,Keynotes,,,sac2006.txt
+21,2006,keynote,Intelligent Agent Technology: Human-Machine Natural Dialogue and Inter-Agent Communication,David Sadek,Keynotes,sac2006.txt
+21,2006,keynote,Advanced Program Development using Abstract Interpretation,Manuel Hermenegildo,Keynotes,sac2006.txt
+21,2006,session,Tutorials,,,sac2006.txt
+21,2006,talk,"Stream Processing: Issues, Techniques, and Solutions",Sharma Chakravarthy,Tutorials,sac2006.txt
+21,2006,talk,Semantic Web Services,Jorge Cardoso,Tutorials,sac2006.txt
+21,2006,talk,An Introduction to Data Grid Management Systems (DGMS),Arun Swaran Jagatheesan,Tutorials,sac2006.txt
+21,2006,talk,Model-Based Testing - From Theory to Industrial Applications,Bruno Legeard,Tutorials,sac2006.txt
+21,2006,talk,SQL/XML: Closing the Gap between the Relational World and XML,Wolfgang Lehner; Harald Schöning,Tutorials,sac2006.txt
+21,2006,talk,Designing Software Product Lines with UML 2.0: From Use Cases to Pattern-Based Software Architectures,Hassan Gomaa,Tutorials,sac2006.txt
 22,2007,session,Advances in spatial and image-based information systems,,,sac2007.txt
 22,2007,paper,Reporting leadership patterns among trajectories,Mattias Andersson; Joachim Gudmundsson; Patrick Laube; Thomas Wolle,Advances in spatial and image-based information systems,sac2007.txt
 22,2007,paper,Distortion-constrained compression of vector maps,Alexander Kolesnikov; Alexander Akimov,Advances in spatial and image-based information systems,sac2007.txt
@@ -3327,6 +3518,15 @@ edition,year,kind,title,people,session,programme
 22,2007,paper,A petri net semantics for web service choreography,Yu Huang; Hanpin Wang,Web technologies,sac2007.txt
 22,2007,paper,Towards supporting user interface agility in developing heterogeneous device enabled business processes,Yaojin Yang; Lasse Pajunen,Web technologies,sac2007.txt
 22,2007,paper,Web service orchestration and verification using MSC and CP nets,Aabhas V. Paliwal; Nabil R. Adam; Christof Bornhövd,Web technologies,sac2007.txt
+22,2007,session,Keynotes,,,sac2007.txt
+22,2007,keynote,A New DBMS Architecture for DB-IR Integration,Kyu-Young Whang,Keynotes,sac2007.txt
+22,2007,keynote,The Evolution of Digital Evidence as a Forensic Science,Marc Rogers,Keynotes,sac2007.txt
+22,2007,session,Invited talks,,,sac2007.txt
+22,2007,invited,Korean IT Policy - IT839,Jung-hee Song,Invited talks,sac2007.txt
+22,2007,session,Tutorials,,,sac2007.txt
+22,2007,talk,Introduction to Security-enhanced Linux (SELinux),Haklin Kimm,Tutorials,sac2007.txt
+22,2007,talk,Introduction to OWL Ontology Development and OWL Reasoning,Young-Tack Park,Tutorials,sac2007.txt
+22,2007,talk,Similarity Search - The Metric Space Approach,Pavel Zezula; Giuseppe Amato; Vlastislav Dohnal,Tutorials,sac2007.txt
 23,2008,session,Advances in computer simulation,Ana L. C. Bazzan; Giuseppe Vizzari,,sac2008.txt
 23,2008,paper,Agent-based simulation of electronic marketplaces with decision support,Isabel Praça; Maria João Viamonte; Zita A. Vale; Carlos Ramos,Advances in computer simulation,sac2008.txt
 23,2008,paper,Emerging cooperation in a public goods game with competition,Ana L. C. Bazzan; Roberto da Silva; Silvio R. Dahmen; Alexandre Tavares Baraviera,Advances in computer simulation,sac2008.txt
@@ -3864,6 +4064,14 @@ edition,year,kind,title,people,session,programme
 23,2008,paper,An approach based on metrics for monitoring web accessibility in Brazilian municipalities web sites,André Pimenta Freire; Thiago J. Bittar; Renata Pontin de Mattos Fortes,Web technologies,sac2008.txt
 23,2008,paper,Enhancing web service selection by QoS-based ontology and WS-policy,Sodki Chaari; Youakim Badr; Frédérique Biennier,Web technologies,sac2008.txt
 23,2008,paper,Ranking with tagging as quality indicators,Jongwuk Lee; Seung-won Hwang,Web technologies,sac2008.txt
+23,2008,session,Keynotes,,,sac2008.txt
+23,2008,keynote,"Cognitive, Robotic, and Social Prostheses: New Approaches for Augmenting Human Capabilities",Jeffrey M. Bradshaw,Keynotes,sac2008.txt
+23,2008,keynote,Near Space-Optimal Perfect Hashing Algorithms,Nivio Ziviani,Keynotes,sac2008.txt
+23,2008,session,Tutorials,,,sac2008.txt
+23,2008,talk,The Energy Role in the Design of Applications for Wireless Sensor Networks,Raquel A. F. Mini; Antonio Alfredo Ferreira Loureiro,Tutorials,sac2008.txt
+23,2008,talk,Virtual Instructors in Mixed Reality Environments,Jayfus T. Doswell,Tutorials,sac2008.txt
+23,2008,talk,"Model-Driven Architecture: Core Technologies, Models and Application",Luís Ferreira Pires; Marten van Sinderen; João Paulo A. Almeida,Tutorials,sac2008.txt
+23,2008,talk,Database Replication and Clustering,Rui Oliveira; Luís E. T. Rodrigues; José Pereira,Tutorials,sac2008.txt
 24,2009,session,Computer networks track,Mario M. Freire; Edmundo Monteiro; Manuela Pereira; Teresa Vazão Vasques,,sac2009.txt
 24,2009,paper,Network protocol interoperability testing based on contextual signatures and passive testing,Fatiha Zaïdi; Emmanuel Bayse; Ana R. Cavalli,Computer networks track,sac2009.txt
 24,2009,paper,Cross-layer cooperation between membership estimation and routing,Juan Carlos García; Stefan Beyer; Pablo Galdámez,Computer networks track,sac2009.txt
@@ -4317,6 +4525,9 @@ edition,year,kind,title,people,session,programme
 24,2009,paper,Jointly optimizing data acquisition and delivery in traffic monitoring VANETs,Antonios Skordylis; Niki Trigoni,Wireless sensor networks track,sac2009.txt
 24,2009,paper,Real-time multi-view vision systems using WSNs,Paolo Pagano; Francesco Piga; Yao Liang,Wireless sensor networks track,sac2009.txt
 24,2009,paper,Opportunistic real-time routing in multi-hop wireless sensor networks,Junwhan Kim; Binoy Ravindran,Wireless sensor networks track,sac2009.txt
+24,2009,session,Keynotes,,,sac2009.txt
+24,2009,keynote,Computational Aspects and Algorithms for Dynamic Spectrum Allocation,Vahid Tarokh,Keynotes,sac2009.txt
+24,2009,keynote,Astronomy in Hawaii: Exploring Our Universe with the Largest Telescopes in the World,Rolf-Peter Kudritzki,Keynotes,sac2009.txt
 25,2010,session,Document engineering track,Rafael Dueire Lins,,sac2010.txt
 25,2010,paper,Text versus non-text distinction in online handwritten documents,Emanuel Indermühle; Horst Bunke; Faisal Shafait; Thomas M. Breuel,Document engineering track,sac2010.txt
 25,2010,paper,Enhancing document structure analysis using visual analytics,Andreas Stoffel; David Spretke; Henrik Kinnemann; Daniel A. Keim,Document engineering track,sac2010.txt
@@ -4810,6 +5021,18 @@ edition,year,kind,title,people,session,programme
 25,2010,paper,Design-level metrics estimation based on code metrics,Ashkan Sami; Seyed Mostafa Fakhrahmad,Software verification and testing track,sac2010.txt
 25,2010,paper,Formal analysis of policy-based self-adaptive systems,Narges Khakpour; Ramtin Khosravi; Marjan Sirjani; Saeed Jalili,Software verification and testing track,sac2010.txt
 25,2010,paper,Programming assistance based on contracts and modular verification in the automation domain,Dominik Hurnaus; Herbert Prähofer,Software verification and testing track,sac2010.txt
+25,2010,session,Keynotes,,,sac2010.txt
+25,2010,keynote,What Programming Will Be,Bertrand Meyer,Keynotes,sac2010.txt
+25,2010,keynote,"P2P, DSM, and Other Products of the Complexity Factory",Willy Zwaenepoel,Keynotes,sac2010.txt
+25,2010,session,Tutorials,,,sac2010.txt
+25,2010,talk,Engineering Safety- and Security-Related Requirements for Software-Intensive Systems,Donald G. Firesmith; Richard Librizzi,Tutorials,sac2010.txt
+25,2010,talk,Data Stream Mining: From Theory to Applications and From Stationary to Mobile,João Gama; Shonali Krishnaswamy; Mohamed Medhat Gaber,Tutorials,sac2010.txt
+25,2010,talk,"Satisfiability: Algorithms, Applications and Extensions",Javier Larrosa; Inês Lynce; João Marques-Silva,Tutorials,sac2010.txt
+25,2010,talk,Uncertainty Quantification and Uncertainty Reduction Techniques for Scientific Simulations,Haiyan Cheng,Tutorials,sac2010.txt
+25,2010,talk,Scala - How to Make Best Use of Functions and Objects,Martin Odersky,Tutorials,sac2010.txt
+25,2010,talk,Reliable and Failure Type-Aware Component-Based Software Systems,Mohammad Zulkernine; Atef Mohamed,Tutorials,sac2010.txt
+25,2010,talk,Introduction to Recommender Systems,Dietmar Jannach; Markus Zanker,Tutorials,sac2010.txt
+25,2010,talk,Crowds and Pedestrian Dynamics: Modeling and Computational Approaches,Sara Manzoni; Alexander Makarenko,Tutorials,sac2010.txt
 26,2011,session,"Applications, distributed systems, and engineering: applied biometrics track",Jean Hennebert; Andreas Humm,,sac2011.txt
 26,2011,paper,Shifting score fusion: on exploiting shifting variation in iris recognition,Christian Rathgeb; Andreas Uhl; Peter Wild,"Applications, distributed systems, and engineering: applied biometrics track",sac2011.txt
 26,2011,paper,Raster image representation of fingerprint minutiae,Bian Yang; Zhibo Chen; Christoph Busch,"Applications, distributed systems, and engineering: applied biometrics track",sac2011.txt
@@ -5145,6 +5368,14 @@ edition,year,kind,title,people,session,programme
 26,2011,paper,ImageAlert: credibility analysis of text-image pairs on the web,Yusuke Yamamoto; Katsumi Tanaka,"Artificial intelligence & agents, information systems, and software development: Trust, reputation, evidence and other collaboration know-how track",sac2011.txt
 26,2011,paper,Hierarchical trust management for wireless sensor networks and its application to trust-based routing,Fenye Bao; Ing-Ray Chen; Moonjeong Chang; Jin-Hee Cho,"Artificial intelligence & agents, information systems, and software development: Trust, reputation, evidence and other collaboration know-how track",sac2011.txt
 26,2011,paper,A formal approach towards measuring trust in distributed systems,Guido Schryen; Melanie Volkamer; Sebastian Ries; Sheikh Mahbub Habib,"Artificial intelligence & agents, information systems, and software development: Trust, reputation, evidence and other collaboration know-how track",sac2011.txt
+26,2011,session,Keynotes,,,sac2011.txt
+26,2011,keynote,Mining Information Networks,Philip S. Yu,Keynotes,sac2011.txt
+26,2011,session,Tutorials,,,sac2011.txt
+26,2011,talk,Mitigation of Program Security Vulnerabilities: Approaches and Challenges,Mohammad Zulkernine; Hossain Shahriar,Tutorials,sac2011.txt
+26,2011,talk,Scenario-Based Requirements Engineering Facilitating Interaction Design,Hermann Kaindl,Tutorials,sac2011.txt
+26,2011,talk,Constraint Programming: From Algorithms to Applications,Roman Barták,Tutorials,sac2011.txt
+26,2011,talk,Cloud Computing Security: From Fundamentals to Advanced Access Control,Dongwan Shin; William R. Claycomb,Tutorials,sac2011.txt
+26,2011,talk,Transition from Requirements to High-Level Software Design,Hermann Kaindl,Tutorials,sac2011.txt
 27,2012,session,Advances in spatial and image-based information systems track,Richard Chbeir; Christophe Claramunt; Ki-Joune Li; Kokou Yetongnon,,sac2012.txt
 27,2012,paper,A method for identification of moving objects by integrative use of a camera and accelerometers,Naoka Maruhashi; Tsutomu Terada; Masahiko Tsukamoto,Advances in spatial and image-based information systems track,sac2012.txt
 27,2012,paper,History-independence: a fresh look at the case of R-trees,Theodoros Tzouramanis,Advances in spatial and image-based information systems track,sac2012.txt
@@ -5524,6 +5755,14 @@ edition,year,kind,title,people,session,programme
 27,2012,paper,"Analyzing weighting schemes in collaborative filtering: cold start, post cold start and power users",Alan Said; Brijnesh Johannes Jain; Sahin Albayrak,"Trust, reputation, evidence and other collaboration know-how track",sac2012.txt
 27,2012,paper,Area diversity in computer science collaborations,Pramod Divakarmurthy; Ronaldo Menezes,"Trust, reputation, evidence and other collaboration know-how track",sac2012.txt
 27,2012,paper,A provenance approach to assess the quality of geospatial data,Joana E. Gonzales Malaverri; Claudia Bauzer Medeiros; Rubens Augusto Camargo Lamparelli,"Trust, reputation, evidence and other collaboration know-how track",sac2012.txt
+27,2012,session,Keynotes,,,sac2012.txt
+27,2012,keynote,Context-Aware System Design: A Data-Oriented Perspective,Letizia Tanca,Keynotes,sac2012.txt
+27,2012,keynote,Advice to a Friend,Anthony Finkelstein,Keynotes,sac2012.txt
+27,2012,session,Tutorials,,,sac2012.txt
+27,2012,talk,Requirements Meet Interaction Design,Hermann Kaindl,Tutorials,sac2012.txt
+27,2012,talk,Evaluation of Recommender Systems,Dietmar Jannach; Markus Zanker,Tutorials,sac2012.txt
+27,2012,talk,Metaheuristic Algorithms: Theory and Applications,Luca Maria Gambardella; Roberto Montemanni,Tutorials,sac2012.txt
+27,2012,talk,Web Crawling,Denis Shestakov,Tutorials,sac2012.txt
 28,2013,session,"Artificial intelligence & agents, distributed systems, and information systems: advances in spatial and image-based information systems track",Richard Chbeir; Mir Abolfazl Mostafavi; Ki-Joune Li; Kokou Yetongnon,,sac2013.txt
 28,2013,paper,Spatial interpolation: an analytical comparison between kriging and RBF networks,Vinicius Sousa Fazio; Mauro Roisenberg,"Artificial intelligence & agents, distributed systems, and information systems: advances in spatial and image-based information systems track",sac2013.txt
 28,2013,paper,Faster construction of ball-partitioning-based metric access methods,Jéssica Andressa de Souza; Humberto Luiz Razente; Maria Camila Nardini Barioni,"Artificial intelligence & agents, distributed systems, and information systems: advances in spatial and image-based information systems track",sac2013.txt
@@ -5889,6 +6128,16 @@ edition,year,kind,title,people,session,programme
 28,2013,paper,A framework for evaluating trust of service providers in cloud marketplaces,Sheikh Mahbub Habib; Vijay Varadharajan; Max Mühlhäuser,"Software development and system software & security: trust, reputation, evidence and other collaboration know-how track",sac2013.txt
 28,2013,session,Software development and system software & security: computer forensics track,Lorie M. Liebrock; Brajendra Panda; Robert L. Hutchinson,,sac2013.txt
 28,2013,paper,A framework for semantic annotation of digital evidence,Bruno W. P. Hoelz; Célia Ghedini Ralha,Software development and system software & security: computer forensics track,sac2013.txt
+28,2013,session,Keynotes,,,sac2013.txt
+28,2013,keynote,Taming Big Data with Live Analytics,Malu Castellanos,Keynotes,sac2013.txt
+28,2013,keynote,"Fractional Calculus: Fundamentals, Computational Implementation and Applications",J. A. Tenreiro Machado,Keynotes,sac2013.txt
+28,2013,session,Tutorials,,,sac2013.txt
+28,2013,talk,Data Mining from Social and Knowledge Networks,Veljko Milutinovic,Tutorials,sac2013.txt
+28,2013,talk,ZigBee Wireless Sensor and Control Network,Ataollah Elahi,Tutorials,sac2013.txt
+28,2013,talk,Generating Web Pages Automatically Optimized for Your Smartphone,Hermann Kaindl,Tutorials,sac2013.txt
+28,2013,talk,Specification and Proof of Programs with Frama-C,Nikolai Kosmatov; Virgile Prevosto; Julien Signoles,Tutorials,sac2013.txt
+28,2013,talk,Virtualized Networks for Cloud Computing: State-of-the-art and Open Challenges,Marinho P. Barcellos,Tutorials,sac2013.txt
+28,2013,talk,Model-Based Transition from Requirements to High-Level Software Design,Hermann Kaindl,Tutorials,sac2013.txt
 29,2014,session,"Artificial intelligence & agents, distributed systems, and information systems: BioHealth informatics track",Paola Lecca; Josette Jones; Dan Tulpan; Mathew J. Palakal,,sac2014.txt
 29,2014,paper,Parameter estimation and simulation for one-choice Ratcliff diffusion model,Amiya Patanaik; Vitali Zagorodnov; Chee-Keong Kwoh,"Artificial intelligence & agents, distributed systems, and information systems: BioHealth informatics track",sac2014.txt
 29,2014,paper,Improved heart rate detection using smart phone,Arpan Pal; Aishwarya Visvanathan; Anirban Dutta Choudhury; Aniruddha Sinha,"Artificial intelligence & agents, distributed systems, and information systems: BioHealth informatics track",sac2014.txt
@@ -6251,6 +6500,16 @@ edition,year,kind,title,people,session,programme
 29,2014,paper,The effect of IMPORT change in software change history,Jungil Kim; Eunjoo Lee,"Software development, system software & security: advanced and convergent IT track",sac2014.txt
 29,2014,paper,Virtual prototype generation by shockwave flash for simulating HW components of embedded system,Soo Young Jang; Ajay Kumar Jha; Woo Jin Lee,"Software development, system software & security: advanced and convergent IT track",sac2014.txt
 29,2014,paper,Impacts of delayed replication on the key-value store,Minwoo Jang; Woochur Kim; Yookun Cho; Jiman Hong,"Software development, system software & security: advanced and convergent IT track",sac2014.txt
+29,2014,session,Keynotes,,,sac2014.txt
+29,2014,keynote,Distributed Connectivity Assessment of Underwater Sensors Network,Amir G. Aghdam,Keynotes,sac2014.txt
+29,2014,keynote,Computing for the Smart New World,Sang Hyuk Son,Keynotes,sac2014.txt
+29,2014,session,Tutorials,,,sac2014.txt
+29,2014,talk,Mitigation of Program Security Vulnerabilities: Approaches and Challenges,Hossain Shahriar,Tutorials,sac2014.txt
+29,2014,talk,Evolution Strategies and Applications,Thomas Bäck,Tutorials,sac2014.txt
+29,2014,talk,Intelligent Middleware for Large Scale Cyber-Physical Systems,Chi-Sheng Shih,Tutorials,sac2014.txt
+29,2014,talk,Malware Analysis and Similarity Analysis,Eul Gyu Im,Tutorials,sac2014.txt
+29,2014,talk,Product Line Requirements Reuse Based on Variability Management,Mike Mannion; Hermann Kaindl,Tutorials,sac2014.txt
+29,2014,talk,Organizing Smart Space for Indoor Location-Based Services,Soon Ju Kang,Tutorials,sac2014.txt
 30,2015,session,"Artificial intelligence and agents, distributed systems, and information systems: Computational biology and bioinformatics track",Juan Manuel Corchado; Paola Lecca; Dan Tulpan,,sac2015.txt
 30,2015,paper,Transcript-based reannotation for microarray probesets,Eduardo Valente; Miguel Rocha,"Artificial intelligence and agents, distributed systems, and information systems: Computational biology and bioinformatics track",sac2015.txt
 30,2015,paper,Discovering weighted motifs in gene co-expression networks,Sarvenaz Choobdar; Pedro Manuel Pinto Ribeiro; Fernando M. A. Silva,"Artificial intelligence and agents, distributed systems, and information systems: Computational biology and bioinformatics track",sac2015.txt
@@ -6658,6 +6917,16 @@ edition,year,kind,title,people,session,programme
 30,2015,paper,A modeling approach for credit card fraud detection in electronic payment services,Gabriel Preti Santiago; Adriano C. M. Pereira; Roberto Hirata Jr.,"Software development, system software and security: Trust, reputation, evidence and other collaboration know-how track",sac2015.txt
 30,2015,paper,An Experimental Evaluation of Machine-to-Machine Coordination Middleware,Filipe Campos; José Pereira,"Software development, system software and security: Trust, reputation, evidence and other collaboration know-how track",sac2015.txt
 30,2015,paper,Database engines on multicores scale,João Soares; Nuno M. Preguiça,"Software development, system software and security: Trust, reputation, evidence and other collaboration know-how track",sac2015.txt
+30,2015,session,Keynotes,,,sac2015.txt
+30,2015,keynote,"Big Data Technologies, Use Cases, and Research Issues",Il-Yeol Song,Keynotes,sac2015.txt
+30,2015,keynote,Agents and Semantics for Future Internet Applications: Perspectives and Challenges,Matthias Klusch,Keynotes,sac2015.txt
+30,2015,session,Tutorials,,,sac2015.txt
+30,2015,talk,Interaction Design for Specifying Requirements,Hermann Kaindl,Tutorials,sac2015.txt
+30,2015,talk,Security of Web Applications and Browsers: Challenges and Solutions,Hossain Shahriar,Tutorials,sac2015.txt
+30,2015,talk,Middleware and Healthcare Apps for Internet-of-Things (IoT),José Cecílio; Karen Duarte; Pedro Furtado,Tutorials,sac2015.txt
+30,2015,talk,"Synchronization Is Coming Back, but Is It the Same?",Michel Raynal,Tutorials,sac2015.txt
+30,2015,talk,"Software Reuse and Reusability Involving Requirements, Product Lines, and Semantic Service Specifications",Hermann Kaindl,Tutorials,sac2015.txt
+30,2015,talk,"Prevalence Estimation in Information Retrieval, Machine Learning, and Data Mining",Fabrizio Sebastiani,Tutorials,sac2015.txt
 31,2016,session,"Artificial intelligence and agents, distributed systems, and information systems: Computational biology and bioinformatics track",Paola Lecca; Dan Tulpan; Juan Manuel Corchado Rodriguez,,sac2016.txt
 31,2016,paper,Parallel approximate steady-state analysis of large probabilistic Boolean networks,Andrzej Mizera; Jun Pang; Qixia Yuan,"Artificial intelligence and agents, distributed systems, and information systems: Computational biology and bioinformatics track",sac2016.txt
 31,2016,paper,Discovering disease-associated drugs using web crawl data,Hyunjin Kim; Sanghyun Park,"Artificial intelligence and agents, distributed systems, and information systems: Computational biology and bioinformatics track",sac2016.txt
@@ -7083,6 +7352,16 @@ edition,year,kind,title,people,session,programme
 31,2016,paper,Defining measurements for analyzing information security risk reports in the telecommunications sector,Yves Le Bray; Nicolas Mayer; Jocelyn Aubert,"Software design and development, and system software and security: Trust, reputation, evidence and other collaboration know-how track",sac2016.txt
 31,2016,paper,Solving sybil attacks using evolutionary game theory,Farah Saab; Ayman I. Kayssi; Imad H. Elhajj; Ali Chehab,"Software design and development, and system software and security: Trust, reputation, evidence and other collaboration know-how track",sac2016.txt
 31,2016,paper,Feasibility study of context-awareness device comfort calculation methods and their application to comfort-based access control,Jingjing Guo; Christian Damsgaard Jensen; Jianfeng Ma,"Software design and development, and system software and security: Trust, reputation, evidence and other collaboration know-how track",sac2016.txt
+31,2016,session,Keynotes,,,sac2016.txt
+31,2016,keynote,The Requirements Problem in Software Engineering,John Mylopoulos,Keynotes,sac2016.txt
+31,2016,keynote,From MANET to People-Centric Computing and Communications,Marco Conti,Keynotes,sac2016.txt
+31,2016,session,Tutorials,,,sac2016.txt
+31,2016,talk,Multimedia Information Retrieval on Very Large Scale,Giuseppe Amato; Fabrizio Falchi; Claudio Gennaro,Tutorials,sac2016.txt
+31,2016,talk,Mining (Streams of) Networked Data,Michelangelo Ceci; João Gama,Tutorials,sac2016.txt
+31,2016,talk,Secure and Reliable Mobile Applications: Challenges and Approaches,Hossain Shahriar,Tutorials,sac2016.txt
+31,2016,talk,Development of Correct-by-Construction Functional Parallel Programs,Frédéric Loulergue,Tutorials,sac2016.txt
+31,2016,talk,Context in Recommender Systems,Yong Zheng,Tutorials,sac2016.txt
+31,2016,talk,Towards the Internet of Relevant Things,Giuseppe Anastasi; Simone Brienza; Domenico De Guglielmo,Tutorials,sac2016.txt
 32,2017,session,BIO - computational biology and bioinformatics track,,,sac2017.txt
 32,2017,paper,LIF: a method to infer disease-gene relationships using literature data and impact factor,Jeongwoo Kim; Chunghun Kim; Jinyoung Lee; Sanghyun Park; Heechul Kang,BIO - computational biology and bioinformatics track,sac2017.txt
 32,2017,paper,A profile-based probabilistic approach for the detection of anomalies in the cytochrome C oxidase I amplicon sequences,Mahdi Belcaid; Guylaine Poisson,BIO - computational biology and bioinformatics track,sac2017.txt
@@ -7466,6 +7745,8 @@ edition,year,kind,title,people,session,programme
 32,2017,paper,Learning nuanced cross-disciplinary citation metric normalization using the hierarchical dirichlet process on big scholarly data,Hafsah Umar; Ognjen Arandjelovic,"TRECK - trust, reputation, evidence and other collaboration know-how track",sac2017.txt
 32,2017,session,"TRECK - trust, reputation, evidence and other collaboration know-how track: Competition paper",,,sac2017.txt
 32,2017,poster,On enhancing trust in cryptographic solutions: student research abstract,Nikolaos Alexopoulos,"TRECK - trust, reputation, evidence and other collaboration know-how track: Competition paper",sac2017.txt
+32,2017,session,Keynotes,,,sac2017.txt
+32,2017,keynote,RE-PLAN: A Computational Framework for Response Plan Design and Analysis,Armin R. Mikler,Keynotes,sac2017.txt
 33,2018,session,Artificial intelligence and agents: ACMCMPH - advanced computational methods in biomedical imaging and population health track,,,sac2018.txt
 33,2018,paper,Mining string patterns for individuating reading pathologies,Fabio Fassetti; Ilaria Fassetti,Artificial intelligence and agents: ACMCMPH - advanced computational methods in biomedical imaging and population health track,sac2018.txt
 33,2018,paper,"Discovering, selecting and exploiting feature sequence records of study participants for the classification of epidemiological data on hepatic steatosis",Tommy Hielscher; Henry Völzke; Panagiotis Papapetrou; Myra Spiliopoulou,Artificial intelligence and agents: ACMCMPH - advanced computational methods in biomedical imaging and population health track,sac2018.txt
@@ -7863,6 +8144,14 @@ edition,year,kind,title,people,session,programme
 33,2018,poster,Hiphop.js: a language to orchestrate web applications,Colin Vidal; Gérard Berry; Manuel Serrano,Distributed systems: WT - web technologies track: poster papers,sac2018.txt
 33,2018,session,Distributed systems: WT - web technologies track: student research abstract,,,sac2018.txt
 33,2018,poster,Classification pipeline for automatic identification of widgets and its parts,Eduardo Henrique Rizo,Distributed systems: WT - web technologies track: student research abstract,sac2018.txt
+33,2018,session,Keynotes,,,sac2018.txt
+33,2018,keynote,Non-Standard Supervised Classification Problems,Jose A. Lozano,Keynotes,sac2018.txt
+33,2018,keynote,From Smart Data Systems To Smart Industrial-Purpose Applications,Michael P. Papazoglou,Keynotes,sac2018.txt
+33,2018,session,Tutorials,,,sac2018.txt
+33,2018,talk,Developing Fashion Personalized Applications using Recommendation Systems and Data Mining Techniques,Evandro Costa; Hemilis Rocha; Emanuele Tuane; Artur Maia,Tutorials,sac2018.txt
+33,2018,talk,BigData Platform - Real-Time Recommendation Models Design and Development,Vincent Moreno; Romain Roquefere,Tutorials,sac2018.txt
+33,2018,talk,Standard-Based IoT Platform for Cross-Domain Interoperability,Mahdi Ben Alaya; Khalil Drira; Ghada Gharbi,Tutorials,sac2018.txt
+33,2018,talk,IBM Cloud Platform: IoT and Watson,Yves Holvoet,Tutorials,sac2018.txt
 34,2019,session,AI and agents: BIO - Bioinformatics track,,,sac2019.txt
 34,2019,paper,An insight into biological datamining based on rarity and correlation as constraints,Souad Bouasker; Sadok Ben Yahia; Gayo Diallo,AI and agents: BIO - Bioinformatics track,sac2019.txt
 34,2019,paper,Drug target discovery using knowledge graph embeddings,Sameh K. Mohamed; Aayah Nounu; Vít Novácek,AI and agents: BIO - Bioinformatics track,sac2019.txt
@@ -8306,6 +8595,14 @@ edition,year,kind,title,people,session,programme
 34,2019,poster,Context-aware recommendations via sequential predictions,Yong Zheng; Alisha Anna Jose,Distributed systems: WT - Web technologies track: Poster papers,sac2019.txt
 34,2019,poster,Utility-based multi-criteria recommender systems,Yong Zheng,Distributed systems: WT - Web technologies track: Poster papers,sac2019.txt
 34,2019,poster,Computational thinking with the web crowd using CodeMapper,Patrick Vanvorce; Hasan M. Jamil,Distributed systems: WT - Web technologies track: Poster papers,sac2019.txt
+34,2019,session,Keynotes,,,sac2019.txt
+34,2019,keynote,Deep Learning for the Processing of Hyperspectral Data: Over a Decade of History,Jocelyn Chanussot,Keynotes,sac2019.txt
+34,2019,keynote,Data Driven Character Simulation,Yiorgos L. Chrysanthou,Keynotes,sac2019.txt
+34,2019,session,Tutorials,,,sac2019.txt
+34,2019,talk,Verification of Business Process Models using Semantic Specifications,Hermann Kaindl,Tutorials,sac2019.txt
+34,2019,talk,Architecting Software-Intensive Systems on the Internet-of-Things with SysADL,Flávio Oquendo,Tutorials,sac2019.txt
+34,2019,talk,Formal Verification for an Internet of Secured Things,Allan Blanchard; Nikolai Kosmatov; Frédéric Loulergue,Tutorials,sac2019.txt
+34,2019,talk,Specifying Requirements through Interaction Design,Hermann Kaindl,Tutorials,sac2019.txt
 35,2020,session,AI and agents: BIO - Bioinformatics track,Paola Lecca; Dan Tulpan; Juan Manuel Corchado,,sac2020.txt
 35,2020,paper,Formal analysis of the biological circuits using higher-order-logic theorem proving,Sa'ed Abed; Adnan Rashid; Osman Hasan,AI and agents: BIO - Bioinformatics track,sac2020.txt
 35,2020,paper,De novo drug design using self attention mechanism,Vedang Mandhana; Rutuja Taware,AI and agents: BIO - Bioinformatics track,sac2020.txt
@@ -8691,6 +8988,12 @@ edition,year,kind,title,people,session,programme
 35,2020,session,Distributed systems: WT - Web technologies track: Poster papers,,,sac2020.txt
 35,2020,poster,Censorship-resistant web annotations based on ethereum and IPFS,João Santos; Nuno Santos; David Dias,Distributed systems: WT - Web technologies track: Poster papers,sac2020.txt
 35,2020,poster,RAMLFlask: managing artifact coupling for web APIs,Stefan Sobernig; Michael Maurer; Mark Strembeck,Distributed systems: WT - Web technologies track: Poster papers,sac2020.txt
+35,2020,session,Keynotes,,,sac2020.txt
+35,2020,keynote,Graph Embedding from Theory to Applications,Irwin King,Keynotes,sac2020.txt
+35,2020,keynote,Terrain Learning with Multi-legged Walking Robots in Autonomous Exploration Missions,Jan Faigl,Keynotes,sac2020.txt
+35,2020,session,Tutorials,,,sac2020.txt
+35,2020,talk,Introduction to Bioinformatics,Sami Khuri,Tutorials,sac2020.txt
+35,2020,talk,"Emerging Low Power Wireless Technologies for IoT (ZigBee, 6LoWPAN and LoRa)",Ataollah Elahi,Tutorials,sac2020.txt
 36,2021,session,Artificial intelligence and agents: BIO - Bioinformatics track,Juan Manuel Corchado; Paola Lecca; Dan Tulpan,,sac2021.txt
 36,2021,paper,Efficient DNA sequence partitioning using probabilistic subsets and hypergraphs,Mahdi Belcaid; Cédric Arisdakessian; Yuliia Kravchenko,Artificial intelligence and agents: BIO - Bioinformatics track,sac2021.txt
 36,2021,paper,CoRoNNa: a deep sequential framework to predict epidemic spread,Dario Aragona; Luca Podo; Bardh Prenkaj; Paola Velardi,Artificial intelligence and agents: BIO - Bioinformatics track,sac2021.txt
@@ -9010,6 +9313,9 @@ edition,year,kind,title,people,session,programme
 36,2021,paper,Semantic table-of-contents for efficient web screen reading,Javedul Ferdous; Sami Uddin; Vikas Ashok,Distributed systems: WT - Web technologies track,sac2021.txt
 36,2021,session,Distributed systems: WT - Web technologies track: Poster papers,,,sac2021.txt
 36,2021,poster,WAIT: protecting the integrity of web applications with binary-equivalent transparency,Echo Meißner; Frank Kargl; Benjamin Erb,Distributed systems: WT - Web technologies track: Poster papers,sac2021.txt
+36,2021,session,Keynotes,,,sac2021.txt
+36,2021,keynote,"Recommendation Systems: Concepts, Techniques, and Applications",Sang-Wook Kim,Keynotes,sac2021.txt
+36,2021,keynote,Computer Scientist Goes Outdoor: Research Problems in Location-Based Services,Pasi Fränti,Keynotes,sac2021.txt
 37,2022,session,Distributed systems: CC - cloud computing and interoperability track,Priya Chandran; SD Madhu Kumar; Young-Gab Kim,,sac2022.txt
 37,2022,paper,Transpose-xen: virtualized mixed-criticality through dynamic allocation,John McFarland; Amro Awad,Distributed systems: CC - cloud computing and interoperability track,sac2022.txt
 37,2022,paper,"Domain name service trust delegation in cloud computing: exploitation, risks, and defense",Craig Laprade; H. Howie Huang,Distributed systems: CC - cloud computing and interoperability track,sac2022.txt
@@ -9343,6 +9649,10 @@ edition,year,kind,title,people,session,programme
 37,2022,poster,Lightweight VANET authentication protocols,Otto Benjamin Piramuthu; Matthew C. Caesar,Distributed systems: WCN - Wireless communications and networking track: poster papers,sac2022.txt
 37,2022,poster,GPGPU wide-area calculations for estimation of electromagnetic field human exposure levels,Dariusz P. Wiecek; Jacek W. Wronski,Distributed systems: WCN - Wireless communications and networking track: poster papers,sac2022.txt
 37,2022,poster,An intelligent blockchain application for emergency medical services,Thomas Lavigne; Bacem Mbarek; Tomás Pitner,Distributed systems: WCN - Wireless communications and networking track: poster papers,sac2022.txt
+37,2022,session,Keynotes,,,sac2022.txt
+37,2022,keynote,Spatiotemporal Event Forecasting in Social Media,Chang-Tien Lu,Keynotes,sac2022.txt
+37,2022,session,Tutorials,,,sac2022.txt
+37,2022,talk,Evolutionary Algorithms and Hyper-Heuristics,Nelishia Pillay,Tutorials,sac2022.txt
 38,2023,session,Artificial Intelligence and Agents: AIED - Artificial Intelligence for Education Track,,,sac2023.txt
 38,2023,paper,EdGCon: Auto-assigner of Iconicity Ratings Grounded by Lexical Properties to Aid in Generation of Technical Gestures,Sameena Hossain; Payal Kamboj; Aranyak Maity; Tamiko Azuma; Ayan Banerjee; Sandeep K. S. Gupta,Artificial Intelligence and Agents: AIED - Artificial Intelligence for Education Track,sac2023.txt
 38,2023,paper,Image4Assess: Automatic learning processes recognition using image processing,Hsin-Yu Lee; Maral Hooshyar; Chia-Ju Lin; Wei-Sheng Wang; Yueh-Min Huang,Artificial Intelligence and Agents: AIED - Artificial Intelligence for Education Track,sac2023.txt
@@ -9637,6 +9947,14 @@ edition,year,kind,title,people,session,programme
 38,2023,paper,Million.js: A Fast Compiler-Augmented Virtual DOM for the Web,Aiden Bai,Software Design and Development: WE - Web Engineering Track,sac2023.txt
 38,2023,paper,Semantic-based Adaptation of Quality of Experience in Web Multimedia Streams,Giuseppe Loseto; Floriano Scioscia; Michele Ruta; Filippo Gramegna; Ivano Bilenchi,Software Design and Development: WE - Web Engineering Track,sac2023.txt
 38,2023,poster,Proxy-based Web Prefetching Exploiting Long Short-Term Memory,Jiwoong Won; Wenbo Zou; Jemin Ahn; Jiseoup Lim; Gun-Woo Kim; Kyungtae Kang,Software Design and Development: WE - Web Engineering Track,sac2023.txt
+38,2023,session,Keynotes,,,sac2023.txt
+38,2023,keynote,Metaverse that Matters,Ted Chang,Keynotes,sac2023.txt
+38,2023,keynote,AI-assisted Coding Changes Software Development Profoundly,Pekka Abrahamsson,Keynotes,sac2023.txt
+38,2023,session,Tutorials,,,sac2023.txt
+38,2023,talk,Interaction Design for Behaviour Change,Farhat-ul-Ain,Tutorials,sac2023.txt
+38,2023,talk,Microservice API Pattern Detection with Call Graphs,Alexander Bakhtin; Davide Taibi,Tutorials,sac2023.txt
+38,2023,talk,Safe and Certifiable Software Design for Trustworthy AI Enabled Cyber-Physical Systems,Sandeep K. S. Gupta; Ayan Banerjee; Imane Lamrani,Tutorials,sac2023.txt
+38,2023,talk,Microservice-Based System Visualization Methodology,Tomas Cerny; Patrick Harris; Mia Gortney; Amr S. Abdelfattah,Tutorials,sac2023.txt
 39,2024,session,Artificial Intelligence and Agents: AIED - Artificial Intelligence for Education Track,,,sac2024.txt
 39,2024,paper,"Toward Scalable and Transparent Multimodal Analytics to Study Standard Medical Procedures: Linking Hand Movement, Proximity, and Gaze Data",Ville Heilala; Sami Lehesvuori; Raija Hämäläinen; Tommi Kärkkäinen,Artificial Intelligence and Agents: AIED - Artificial Intelligence for Education Track,sac2024.txt
 39,2024,paper,The effectiveness of lightweight automated support for learning about dynamic systems with qualitative representations,Marco Kragten; Bert Bredeweg,Artificial Intelligence and Agents: AIED - Artificial Intelligence for Education Track,sac2024.txt
@@ -9924,6 +10242,12 @@ edition,year,kind,title,people,session,programme
 39,2024,paper,AsyncSLA: Towards a Service Level Agreement for Asynchronous Services,Marc Oriol; Abel Gómez; Jordi Cabot,Software Design and Development: WE - Web Engineering Track,sac2024.txt
 39,2024,paper,Elysia: Optimizing JavaScript Web Framework,Chayapatr Archiwaranguprok; Kongkeit Khunpanitchot; Phoomparin Mano; Manachai Toahchoodee,Software Design and Development: WE - Web Engineering Track,sac2024.txt
 39,2024,poster,Student Research Abstract: Least Privilege Persistent-Storage Access in Web Browsers,Gayatri Priyadarsini Kancherla,Software Design and Development: WE - Web Engineering Track,sac2024.txt
+39,2024,session,Keynotes,,,sac2024.txt
+39,2024,keynote,Bridging the Gap: My Experiences in Academia and Industry as an Applied Computing Researcher,Xue Liu,Keynotes,sac2024.txt
+39,2024,keynote,"Empowering Human Intelligence with AI Integration: Creating More Intelligent, Intuitive, and Understandable Systems",Paulo Novais,Keynotes,sac2024.txt
+39,2024,session,Tutorials,,,sac2024.txt
+39,2024,talk,Smart Contract Analysis,Sangharatna Godboley,Tutorials,sac2024.txt
+39,2024,talk,Specifying Requirements through Interaction Design,Hermann Kaindl,Tutorials,sac2024.txt
 40,2025,session,Information Systems: ADT - Accessible Devices and Technologies Track,,,sac2025.txt
 40,2025,paper,Feel the Wave: Using Waveguides as a Tactile Communication Interface for Deafblind People,Lucie Pantera; Thomas Hebert; Ayoub Ben Dhiab; Charles Hudin; Sabrina A. Panëels,Information Systems: ADT - Accessible Devices and Technologies Track,sac2025.txt
 40,2025,paper,Road Accessibility Mapping through Smartphone-Based Sensing,Marija Nenadic; Claudio Enrico Palazzi; Andrea Zanella,Information Systems: ADT - Accessible Devices and Technologies Track,sac2025.txt
@@ -10237,6 +10561,14 @@ edition,year,kind,title,people,session,programme
 40,2025,session,Software Design and Development: WE - Web Engineering Track,,,sac2025.txt
 40,2025,paper,An Adversarial Model with Diffusion for Robust Recommendation against Shilling Attack,Thi-Hanh Le; Padipat Sitkrongwong; Panagiotis Andriotis; Quang-Thuy Ha; Atsuhiro Takasu,Software Design and Development: WE - Web Engineering Track,sac2025.txt
 40,2025,paper,An Unsupervised Approach for Aspect-Based Sentiment Classification Using Attentional Neural Models,Luca Zampierin; Flavius Frasincar,Software Design and Development: WE - Web Engineering Track,sac2025.txt
+40,2025,session,Keynotes,,,sac2025.txt
+40,2025,keynote,Resilient AI in the Medical Domain,Carlo Sansone,Keynotes,sac2025.txt
+40,2025,keynote,The Pursuit of Privacy in the AI Age,Andrea Cavallaro,Keynotes,sac2025.txt
+40,2025,session,Tutorials,,,sac2025.txt
+40,2025,talk,Quantum Secure 6G: The Framework and Proof-of-Concept,Engin Zeydan,Tutorials,sac2025.txt
+40,2025,talk,Engineering Greener Software,Juan Julián Merelo Guervós,Tutorials,sac2025.txt
+40,2025,talk,Model Compression and Sparsity in Large Language Models,Shiwei Liu,Tutorials,sac2025.txt
+40,2025,talk,Similarity Matching for Comparing Products in Feature Models,Mike Mannion,Tutorials,sac2025.txt
 41,2026,session,Information Systems: ADT - Accessible Devices and Technologies Track,,,sac2026.txt
 41,2026,paper,Intervention Design at the Intersection of Accessibility and Digital Wellbeing,R. X. Schwartz; Alberto Monge Roffarello,Information Systems: ADT - Accessible Devices and Technologies Track,sac2026.txt
 41,2026,poster,Crowdsensing Wayfinding for Urban Mobility Accessibility,Mirko Franco; Salvatore Gatto; Matteo Noro; Lorenzo Perinello; Claudio Enrico Palazzi,Information Systems: ADT - Accessible Devices and Technologies Track,sac2026.txt
@@ -10577,3 +10909,11 @@ edition,year,kind,title,people,session,programme
 41,2026,paper,Feasibility of Zero-Shot Language Models on Answer Selection Task,Chang Nian Chuy; Chen Ding; Qinmin Vivian Hu,Software Design & Development: WE - Web Engineering Track,sac2026.txt
 41,2026,poster,Data Augmentation for Aspect Sentiment Classification,Tijs te Duits; Flavius Frasincar; Tarmo Robal,Software Design & Development: WE - Web Engineering Track,sac2026.txt
 41,2026,poster,PSolid: A Web-Native Framework for Privacy-Preserving and Sovereign Data Verification,Francisco Javier Becerra Sanchez; Antonio Ken Iannillo; Enriqueta Patricia Becerra Sanchez; Radu State,Software Design & Development: WE - Web Engineering Track,sac2026.txt
+41,2026,session,Keynotes,,,sac2026.txt
+41,2026,keynote,Decentralized DNN Architectures for Visual Data Analysis,Ioannis Pitas,Keynotes,sac2026.txt
+41,2026,keynote,Artificial Intelligence Applications in Environmental Health: Insights from the MOUNTADAPT Project,Begoña García-Zapirain,Keynotes,sac2026.txt
+41,2026,session,Tutorials,,,sac2026.txt
+41,2026,talk,"Digital Sovereignty for Smart Societies: Engineering Paradigms, Case Studies, and Research Directions",Sanjay Misra,Tutorials,sac2026.txt
+41,2026,talk,Open RAN Security and Privacy Foundations in the Post-Quantum Era,Madhusanka Liyanage,Tutorials,sac2026.txt
+41,2026,talk,Product Comparison using Feature Similarity Matching,Mike Mannion,Tutorials,sac2026.txt
+41,2026,talk,Social Media Data Analytics for Disaster Management,Sanjay Madria,Tutorials,sac2026.txt

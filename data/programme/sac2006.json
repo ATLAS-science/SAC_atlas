@@ -1,0 +1,88 @@
+{
+ "year": 2006,
+ "source": "https://www.sigapp.org/sac/sac2006/pages/keynotes.htm and pages/tutorials.htm",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Intelligent Agent Technology: Human-Machine Natural Dialogue and Inter-Agent Communication",
+     "authors": [
+      "David Sadek {David Sadek Dblpgcxbbad}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Advanced Program Development using Abstract Interpretation",
+     "authors": [
+      "Manuel Hermenegildo {Manuel V. Hermenegildo Dblphxmanuelvhermenegildo}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Stream Processing: Issues, Techniques, and Solutions",
+     "authors": [
+      "Sharma Chakravarthy {Sharma Chakravarthy Dblpcxschakravarthy}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Semantic Web Services",
+     "authors": [
+      "Jorge Cardoso {Jorge Cardoso Dblpgfxbccf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "An Introduction to Data Grid Management Systems (DGMS)",
+     "authors": [
+      "Arun Swaran Jagatheesan {Arun Jagatheesan Dblpgbxgjfg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Model-Based Testing - From Theory to Industrial Applications",
+     "authors": [
+      "Bruno Legeard {Bruno Legeard Dblpadxebfh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "SQL/XML: Closing the Gap between the Relational World and XML",
+     "authors": [
+      "Wolfgang Lehner {Wolfgang Lehner Dblplxwlehner}",
+      "Harald Schöning {Harald Schöning Dblpgaxffhc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Designing Software Product Lines with UML 2.0: From Use Cases to Pattern-Based Software Architectures",
+     "authors": [
+      "Hassan Gomaa {Hassan Gomaa Dblpfdxbdj}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgcxbbad": "62/1103",
+  "Dblphxmanuelvhermenegildo": "h/ManuelVHermenegildo",
+  "Dblpcxschakravarthy": "c/SChakravarthy",
+  "Dblpgfxbccf": "65/1225",
+  "Dblpgbxgjfg": "61/6956",
+  "Dblpadxebfh": "03/4157",
+  "Dblplxwlehner": "l/WLehner",
+  "Dblpgaxffhc": "60/5572",
+  "Dblpfdxbdj": "53/139"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "year": 2001,
+ "source": "https://www.acm.org/conferences/sac/sac2001/Final_Program.pdf (copy of 2003-12-08 on https://web.archive.org/)",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Whole Genome Assemblies of the Drosophila and Human Genomes",
+     "authors": [
+      "Gene Myers {Eugene W. Myers Dblpmxeugenewmyers}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "A Decade of Applied Computing",
+     "authors": [
+      "Hal Berghel {Hal Berghel Dblpbxhalberghel}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Bioinformatics Curricula Panel",
+     "authors": [
+      "Michael Recce {Michael Recce Dblpddxcchc} [moderator]",
+      "Paul Kearney {Paul E. Kearney Dblpajxdcgh}",
+      "Daniel Davison {Daniel B. Davison Dblpagxecad}",
+      "Peter Tolias",
+      "John Salerno {John Salerno Dblpjdxdagj}",
+      "Warren Jones {Warren T. Jones Dblpdbxffci}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Building Infrastructures for Training and Research in Computational Science",
+     "authors": [
+      "Don Morton {Donald J. Morton Dblpejxcaeb}",
+      "Guy Robinson {Guy Robinson Dblpbaxfiie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Engineering Internet Agents Applications via Coordination",
+     "authors": [
+      "Andrea Omicini {Andrea Omicini Dblpoxandreaomicini}",
+      "Franco Zambonelli {Franco Zambonelli Dblpfexdbea}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "A Survey of Parallel Programming Models",
+     "authors": [
+      "Claudia Leopold {Claudia Fohry Dblpiaxjaic}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Digital Video and Audio",
+     "authors": [
+      "Angelo Yfantis {Evangelos A. Yfantis Dblpjjxeeja}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to Bioinformatics",
+     "authors": [
+      "M. T. Hallett {Michael T. Hallett Dblphxmichaelthallett}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Relationship Analysis: A Systematic Approach to Linking on the Web",
+     "authors": [
+      "Michael Bieber {Michael Bieber Dblpbxmichaelbieber}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpmxeugenewmyers": "m/EugeneWMyers",
+  "Dblpbxhalberghel": "b/HalBerghel",
+  "Dblpddxcchc": "33/2272",
+  "Dblpajxdcgh": "09/3267",
+  "Dblpagxecad": "06/4203",
+  "Dblpjdxdagj": "93/3069",
+  "Dblpdbxffci": "31/5528",
+  "Dblpejxcaeb": "49/2041",
+  "Dblpbaxfiie": "10/5884",
+  "Dblpoxandreaomicini": "o/AndreaOmicini",
+  "Dblpfexdbea": "54/3140",
+  "Dblpiaxjaic": "80/9082",
+  "Dblpjjxeeja": "99/4490",
+  "Dblphxmichaelthallett": "h/MichaelTHallett",
+  "Dblpbxmichaelbieber": "b/MichaelBieber"
+ }
+}

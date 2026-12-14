@@ -4,6 +4,8 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2026/keynote.php and tutorial_program.php (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
 @session Information Systems: ADT - Accessible Devices and Technologies Track | 
 Intervention Design at the Intersection of Accessibility and Digital Wellbeing | R. X. Schwartz {R. X. Schwartz Dblpcjcxjeeg}; Alberto Monge Roffarello {Alberto Monge Roffarello Dblpbiexibif}
 @poster Crowdsensing Wayfinding for Urban Mobility Accessibility | Mirko Franco {Mirko Franco Dblpdbdxfijd}; Salvatore Gatto {Salvatore Gatto Dblpdifxdbij}; Matteo Noro {Matteo Noro Dblpedexgdhh}; Lorenzo Perinello {Lorenzo Perinello Dblpdchxcahb}; Claudio Enrico Palazzi {Claudio Enrico Palazzi Dblpedxecf}
@@ -344,3 +346,11 @@ Do Users Prefer Personality-Aligned Explanations? A Generative OCEAN Approach to
 Feasibility of Zero-Shot Language Models on Answer Selection Task | Chang Nian Chuy {Chang Nian Chuy Dblpdfbxjhec}; Chen Ding {Chen Ding Dblpbdjxccjd}; Qinmin Vivian Hu {Qinmin Vivian Hu Dblphjxbbfe}
 @poster Data Augmentation for Aspect Sentiment Classification | Tijs te Duits {Tijs te Duits Dblpedhxgbdg}; Flavius Frasincar {Flavius Frasincar Dblpdaxcfjc}; Tarmo Robal {Tarmo Robal Dblpadxiga}
 @poster PSolid: A Web-Native Framework for Privacy-Preserving and Sovereign Data Verification | Francisco Javier Becerra Sanchez {Francisco Javier Becerra Sanchez Dblpedhxgdba}; Antonio Ken Iannillo {Antonio Ken Iannillo Dblpbfgxcdba}; Enriqueta Patricia Becerra Sanchez {Enriqueta Patricia Becerra Sanchez Dblpedhxgbic}; Radu State {Radu State Dblpafxgcci}
+@session Keynotes | 
+@keynote Decentralized DNN Architectures for Visual Data Analysis | Ioannis Pitas {Ioannis Pitas Dblppxipitas}
+@keynote Artificial Intelligence Applications in Environmental Health: Insights from the MOUNTADAPT Project | Begoña García-Zapirain {Begoña García Zapirain Dblpfcxefje}
+@session Tutorials | 
+@talk Digital Sovereignty for Smart Societies: Engineering Paradigms, Case Studies, and Research Directions | Sanjay Misra {Sanjay Misra Dblpigxca}
+@talk Open RAN Security and Privacy Foundations in the Post-Quantum Era | Madhusanka Liyanage {Madhusanka Liyanage Dblpbcdxjbhb}
+@talk Product Comparison using Feature Similarity Matching | Mike Mannion {Mike Mannion Dblpddxfjcb}
+@talk Social Media Data Analytics for Disaster Management | Sanjay Kumar Madria {Sanjay Madria Dblpmxsanjaykumarmadria}

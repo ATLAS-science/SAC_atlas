@@ -1,0 +1,46 @@
+{
+ "year": 1990,
+ "source": "https://www.sigapp.org/sac/sac1990/ (SAC 1990 Program.pdf)",
+ "read": "2026-12-14",
+ "note": "Keynote and panels (the papers come from the proceedings). The invited address of the second day was 'to be announced'.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Information Technology, Information Resources: The Haves, The Have Nots",
+     "authors": [
+      "Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Non-Standard Logics for Expert Systems",
+     "authors": [
+      "Richard Rankin {Richard Rankin Dblphjxfgdh} [moderator]"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Software Reliability: Theory, Practice and Controversy",
+     "authors": [
+      "Frederick T. Sheldon {Frederick T. Sheldon Dblpdcxgbbb} [moderator]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdaaxibai": "300/8108",
+  "Dblphjxfgdh": "79/5637",
+  "Dblpdcxgbbb": "32/6111"
+ }
+}

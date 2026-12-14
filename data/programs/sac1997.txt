@@ -4,8 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # GAP: no tracks or sessions (the proceedings list the papers only).
 # Left out: 0 records with no authors.
-Virtual teams virtual projects = real learning (abstract only) | Adele Goldberg {Adele Goldberg Dblpgxadelegoldberg}
-The future of computers in education: learning 10 lessons from the past (abstract only) | Elliot Soloway {Elliot Soloway Dblpbgxcjcf}; Cathleen A. Norris {Cathleen A. Norris Dblpecxbbje}
+# programme: https://www.sigapp.org/sac/sac1997/timetable.html, keynote1.html, keynote2.html, tutorials.html (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 4 of them printed in the proceedings (moved here from their tracks), 7 only in the programme
+#   The USACM panel was held jointly with ACM '97.
 Knowledge assessment using fuzzy conceptual representation | Perry Cheng {Perry Cheng Dblphixdfd}; Danny Kilis {Danny Kilis Dblphcxgffd}; Graeme Knight {Graeme Knight Dblpffxdfce}
 Scaling of neural network inferencing by efficient storage and retrieval of outputs | Bryn Lewis {Bryn Lewis Dblpiexeacb}; Andrew Stranieri {Andrew Stranieri Dblpajxbagc}; John Zeleznikow {John Zeleznikow Dblpjgxfjga}
 Support to the management of clinical activities in the context of protocol-based care | Domenico M. Pisanelli {Domenico M. Pisanelli Dblpbjxeiid}; Fabrizio Consorti {Fabrizio Consorti Dblpdjxfffb}
@@ -99,5 +100,18 @@ Effect of data distribution in data assimilation using Burgers' equation | Wangl
 Randomness of finite strings: a reconstructive approach | Sami Khuri {Sami Khuri Dblpgexigg}; Frederick Stern {Frederick Stern Dblpigxbjfh}; Teresa Chiu {Teresa Chiu Dblpgcxcdcg}
 Design concepts for matrices and lattices in LiDIA | Patrick Theobald {Patrick Theobald Dblpjcxgccf}; Susanne Wetzel {Susanne Wetzel Dblpifxgj}; Werner Backes {Werner Backes Dblpdfxdabe}
 On the computation of polynomial representations of nilpotent Lie groups: a symbolic mathematical approach | Philip Feinsilver {Philip Feinsilver Dblpdaxdbgj}; Uwe Granz {Uwe Granz Dblpgdxfdcg}; René Schott {René Schott Dblpjbxfjaf}
-@panel Copyright and the net: is legislation the answer? (panel session) | Barbara Simons {Barbara Simons Dblpsxbarbarabsimons}; Pamela Samuelson {Pamela Samuelson Dblpsxpamelasamuelson}; Mark Stefik {Mark Stefik Dblpcdxbfih}; Gio Wiederhold {Gio Wiederhold Dblpwxgiowiederhold}
-@panel Human computer interaction models and application development (panel session) | Pradip Peter Dey {Pradip Peter Dey Dblpecxchac}; David Benyon {David Benyon Dblpbxdavidbenyon}; Gene Golovchinsky {Gene Golovchinsky Dblpgxgenegolovchinsky}; Santosh Mathan {Santosh Mathan Dblpbhxcdag}; Dewey Rundus {Dewey Rundus Dblpdexffci}; Arnold Smith {Arnold Smith Dblpcgxceaj}; Robert C. Williges {Robert C. Williges Dblpdfxgeid}
+@session Keynotes | 
+@keynote Virtual teams virtual projects = real learning (abstract only) | Adele Goldberg {Adele Goldberg Dblpgxadelegoldberg}
+@keynote The future of computers in education: learning 10 lessons from the past (abstract only) | Elliot Soloway {Elliot Soloway Dblpbgxcjcf}; Cathleen A. Norris {Cathleen A. Norris Dblpecxbbje}
+@session Invited talks | 
+@invited Data Mining: Developments and Challenges | Bhavani Thuraisingham {Bhavani Thuraisingham Dblptxbmthuraisingham}
+@session Panels | 
+@panel Human computer interaction models and application development (panel session) | Pradip Peter Dey {Pradip Peter Dey Dblpecxchac} [moderator]; David Benyon {David Benyon Dblpbxdavidbenyon}; Gene Golovchinsky {Gene Golovchinsky Dblpgxgenegolovchinsky}; Santosh Mathan {Santosh Mathan Dblpbhxcdag}; Dewey Rundus {Dewey Rundus Dblpdexffci}; Arnold Smith {Arnold Smith Dblpcgxceaj}; Robert C. Williges {Robert C. Williges Dblpdfxgeid}
+@panel Copyright and the net: is legislation the answer? (panel session) | Barbara Simons {Barbara Simons Dblpsxbarbarabsimons} [moderator]; Hank Barry; Pamela Samuelson {Pamela Samuelson Dblpsxpamelasamuelson}; Mark Stefik {Mark Stefik Dblpcdxbfih}; Gio Wiederhold {Gio Wiederhold Dblpwxgiowiederhold}
+@session Tutorials | 
+@talk Research Issues on Very Large Workflow Management Systems | Gustavo Alonso {Gustavo Alonso Dblpaxgustavoalonso}
+@talk Fuzzy Neural Networks | Hans-Heinrich Bothe {Hans-Heinrich Bothe Dblpahxghie}
+@talk Disconnected Browsing: WWW & Mobile Computing | Anupam Joshi {Anupam Joshi Dblpjxanupamjoshi}
+@talk Principles of Computer Systems and Network Performance Evaluation | Mohammad S. Obaidat {Mohammad S. Obaidat Dblpjbxciic}
+@talk Coordination Models, Languages and Applications | George A. Papadopoulos {George A. Papadopoulos Dblppxgeorgeangelospapadopoulos}
+@talk Middleware for Distributed Object Management | Markus Tresch {Markus Tresch Dblpdaxcae}

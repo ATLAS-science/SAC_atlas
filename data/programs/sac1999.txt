@@ -4,6 +4,8 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # GAP: no tracks or sessions (the proceedings list the papers only).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac1999/schedule.html and tut-*.html (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 5 only in the programme
 Toward a Computational Model of Collective Intelligence and its IQ Measure | Mohammed Almulla {Mohammed Almulla Dblphaxefie}; Tadeusz Szuba {Tadeusz Szuba Dblpjexcjjh}
 KAT: A Knowledge Acquisition Tool for Acquiring Functional Knowledge Based Upon the No-Causality-In-Functional Principle | Congxiao Lu {Congxiao Lu Dblpcbxedie}; David J. Russomanno {David J. Russomanno Dblpbaxffje}
 A Knowledge Based Model of Traffic Behavior in Freeways | Sanjoy Das {Sanjoy Das Dblpifxfjec}; Betty A. Bowles {Betty A. Bowles Dblphixdabh}; Chris R. Houghland {Chris R. Houghland Dblpgdxdidj}; Steven J. Hunn {Steven J. Hunn Dblpfcxdfcb}; YunLong Zhang {YunLong Zhang Dblpjjxdfdg}
@@ -108,3 +110,10 @@ Emperor: Cheap Legal Secure Cryptography for the Web | Clifton Davis {Clifton Da
 The Express Web Server: A User Interface for Standards Development | David A. Sauder {David A. Sauder Dblpejxcfgd}; Joshua Lubell {Joshua Lubell Dblphexcbd}
 Implementing Catalog Clearinghouses with XML and XSL | Andrew V. Royappa {Andrew V. Royappa Dblphdxchf}
 Design and Execution of Adaptive Multimedia Applications in the Internet | Ana Carolina Hermann {Ana Carolina Hermann Dblpicxgaec}; Luciano Paschoal Gaspary {Luciano Paschoal Gaspary Dblpgxlpgaspary}; Maria Janilce B. Almeida {Maria Janilce Bosquiroli Almeida Dblpaxmariajanilcebosquirolialmeida}
+@session Keynotes | 
+@keynote Computer Science: Its Achievements and Its Challenges | Edsger W. Dijkstra {Edsger W. Dijkstra Dblpdxwedijkstra}
+@session Tutorials | 
+@talk Intelligent Pattern Recognition and Applications | Patrick S. P. Wang {Patrick Shen-Pei Wang Dblpafxefdh}
+@talk Using a Functional Language for Industrial Applications | Torbjörn Keisu {Torbjörn Keisu Dblpccxchbj}
+@talk Analysis and Verification of Real-Time Software and Systems | Albert M. K. Cheng {Albert M. K. Cheng Dblpcxamkcheng}
+@talk An Introduction to Genetic Programming (GP) | Thomas D. Haynes {Thomas Haynes Dblpbgxdcje}

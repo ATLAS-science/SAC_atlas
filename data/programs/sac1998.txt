@@ -4,7 +4,8 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # GAP: no tracks or sessions (the proceedings list the papers only).
 # Left out: 0 records with no authors.
-@keynote Beowulf PC clusters: breaking the cost barrier to high end application computing (keynote address - abstract) | Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}
+# programme: https://www.sigapp.org/sac/sac1998/ (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 2 of them printed in the proceedings (moved here from their tracks), 0 only in the programme
 Synchronizing group transaction with rendezvous in a distributed Ada environment | Marta Patiño-Martínez {Marta Patiño-Martínez Dblpjhxdaeb}; Ricardo Jiménez-Peris {Ricardo Jiménez-Peris Dblpeaxeiag}; Sergio Arévalo {Sergio Arévalo Dblpccxejdh}
 Strategies for developing reusable software components in Ada-95 | Shan Barkataki {Shan Barkataki Dblpehxdggc}; Stuart Harte {Stuart Harte Dblpijxei}; Patricia J. Dousette {Patricia J. Dousette Dblpcexgcci}; Gary Johnson {Gary Johnson Dblpgbxfadb}
 Light analysis of complex systems | Massimo Marchiori {Massimo Marchiori Dblpmxmmarchiori}
@@ -44,7 +45,6 @@ Towards historical R-trees | Mario A. Nascimento {Mario A. Nascimento Dblpnxmari
 Support to content-based image query in object-oriented databases | Caetano Traina Jr. {Caetano Traina Jr. Dblptxcaetanotrainajr}; Agma J. M. Traina {Agma J. M. Traina Dblptxagmajmtraina}; Rildo R. dos Santos {Rildo R. dos Santos Dblpfdxgghj}; Edna Y. Senzako {Edna Y. Senzako Dblphdxgegc}
 Querying virtual videos using path and temporal expressions | Rafael Lozano {Rafael Lozano Dblphbxdide}; Hervé Martin {Hervé Martin Dblpaixfjfg}
 An overview of post information warfare data recovery | Brajendra Panda {Brajendra Panda Dblpfcxcbbc}; Joseph Giordano {Joseph Giordano Dblpabxdgdi}
-@invited Algebraic aspects of fuzzy logic (invited talk) | Antonio Di Nola {Antonio Di Nola Dblpgbxdfb}
 Families of fuzzy implication operators within measure M1 and their pseudo-strict | Nasreddine Hallam {Nasreddine Hallam Dblpbexgfjf}; Kok Meng Yew {Kok Meng Yew Dblpbgxhhh}
 Object oriented process modeling with fuzzy logic | Luigi Benedicenti {Luigi Benedicenti Dblpbfxdajg}; Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}; Tullio Vernazza {Tullio Vernazza Dblpcexehej}; Andrea Valerio {Andrea Valerio Dblpijxcdhe}
 Fast recall of reusable fuzzy plans using acyclic directed graph memory | Moataz A. Ahmed {Moataz A. Ahmed Dblpaexgihi}; Ernesto Damiani {Ernesto Damiani Dblpdxedamiani}; David C. Rine {David C. Rine Dblpegxich}
@@ -126,3 +126,7 @@ Web-based dynamic information visualization using exact-time animation | Kay A. 
 A new tool for SGML with applications for the World Wide Web | R. W. Matzen {R. W. Matzen Dblpgdxdgbc}; George E. Hedrick {George E. Hedrick Dblpecxgejc}
 Integrating information retrieval techniques with traditional DB methods in a Web-based database browser | Roberta Evans Sabin {Roberta Evans Sabin Dblpfdxbfhd}; Tieng K. Yap {Tieng K. Yap Dblpbdxfhg}
 Maintaining page coherence for dynamic HTML pages | Antonio Si {Antonio Si Dblpdfxfjfi}; Hong Va Leong {Hong Va Leong Dblplxhongvaleong}; Stanley M. T. Yau {Stanley M. T. Yau Dblpiixifc}
+@session Keynotes | 
+@keynote Beowulf PC clusters: breaking the cost barrier to high end application computing (keynote address - abstract) | Thomas L. Sterling {Thomas L. Sterling Dblpdexcgdf}
+@session Invited talks | 
+@invited Algebraic aspects of fuzzy logic (invited talk) | Antonio Di Nola {Antonio Di Nola Dblpgbxdfb}

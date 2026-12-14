@@ -1,0 +1,88 @@
+{
+ "year": 2014,
+ "source": "https://www.sigapp.org/sac/sac2014/keynotes14.htm and tutorials14.htm",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Distributed Connectivity Assessment of Underwater Sensors Network",
+     "authors": [
+      "Amir G. Aghdam {Amir G. Aghdam Dblpeexchha}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Computing for the Smart New World",
+     "authors": [
+      "Sang Hyuk Son {Sang Hyuk Son Dblpsxsanghyukson}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Mitigation of Program Security Vulnerabilities: Approaches and Challenges",
+     "authors": [
+      "Hossain Shahriar {Hossain Shahriar Dblpghxbeig}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Evolution Strategies and Applications",
+     "authors": [
+      "Thomas Bäck {Thomas Bäck Dblpbxthomasback}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Intelligent Middleware for Large Scale Cyber-Physical Systems",
+     "authors": [
+      "Chi-Sheng Shih {Chi-Sheng Shih Dblpgdxbebe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Malware Analysis and Similarity Analysis",
+     "authors": [
+      "Eul Gyu Im {Eul-Gyu Im Dblpdjxbe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Product Line Requirements Reuse Based on Variability Management",
+     "authors": [
+      "Mike Mannion {Mike Mannion Dblpddxfjcb}",
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Organizing Smart Space for Indoor Location-Based Services",
+     "authors": [
+      "Soon Ju Kang {Soon-Ju Kang Dblpjixhea}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpeexchha": "44/2770",
+  "Dblpsxsanghyukson": "s/SangHyukSon",
+  "Dblpghxbeig": "67/1486",
+  "Dblpbxthomasback": "b/ThomasBack",
+  "Dblpgdxbebe": "63/1414",
+  "Dblpdjxbe": "39/14",
+  "Dblpddxfjcb": "33/5921",
+  "Dblpkxhermannkaindl": "k/HermannKaindl",
+  "Dblpjixhea": "98/740"
+ }
+}

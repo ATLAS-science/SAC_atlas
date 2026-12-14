@@ -1,0 +1,63 @@
+{
+ "year": 1996,
+ "source": "https://www.sigapp.org/sac/sac1996/programme.html",
+ "read": "2026-12-14",
+ "note": "The two tutorials (An Introduction to Ada '95; Programming Languages for Parallel Processing) name no presenters and are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Ada 95 and Open Systems: A Recipe for Success",
+     "authors": [
+      "Robert Dewar {Robert B. K. Dewar Dblpbaxcdbi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Fuzzy Logic in \"Non-Fuzzy\" Textbooks Today and Yesterday",
+     "authors": [
+      "Bernd Reusch {Bernd Reusch Dblprxberndreusch}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "The Future of Soft Computing and Intelligent Systems",
+     "authors": [
+      "Bernd Reusch {Bernd Reusch Dblprxberndreusch} [moderator]",
+      "Ernesto Damiani {Ernesto Damiani Dblpdxedamiani}",
+      "Patrick Bosc {Patrick Bosc Dblpdfxbccj}",
+      "David C. Rine {David C. Rine Dblpegxich}",
+      "Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}",
+      "G. Trausmuth {Georg Trausmuth Dblpgdxgcba}",
+      "Reza Langari {Reza Langari Dblpibxejjd}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbaxcdbi": "10/2318",
+  "Dblprxberndreusch": "r/BerndReusch",
+  "Dblpdxedamiani": "d/EDamiani",
+  "Dblpdfxbccj": "35/1229",
+  "Dblpegxich": "46/827",
+  "Dblpbhxfgdb": "17/5631",
+  "Dblpgdxgcba": "63/6210",
+  "Dblpibxejjd": "81/4993"
+ }
+}

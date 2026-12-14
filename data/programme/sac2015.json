@@ -1,0 +1,89 @@
+{
+ "year": 2015,
+ "source": "https://www.sigapp.org/sac/sac2015/keynotes15.htm and tutorials15.htm",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Big Data Technologies, Use Cases, and Research Issues",
+     "authors": [
+      "Il-Yeol Song {Il-Yeol Song Dblpsxilyeolsong}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Agents and Semantics for Future Internet Applications: Perspectives and Challenges",
+     "authors": [
+      "Matthias Klusch {Matthias Klusch Dblpkxmatthiasklusch}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Interaction Design for Specifying Requirements",
+     "authors": [
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Security of Web Applications and Browsers: Challenges and Solutions",
+     "authors": [
+      "Hossain Shahriar {Hossain Shahriar Dblpghxbeig}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Middleware and Healthcare Apps for Internet-of-Things (IoT)",
+     "authors": [
+      "José Cecílio {José Cecílio Dblpgfxicji}",
+      "Karen Duarte {Karen Duarte Dblpbgaxhcfa}",
+      "Pedro Furtado {Pedro Furtado Dblpfxpedrofurtado}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Synchronization Is Coming Back, but Is It the Same?",
+     "authors": [
+      "Michel Raynal {Michel Raynal Dblprxmichelraynal}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Software Reuse and Reusability Involving Requirements, Product Lines, and Semantic Service Specifications",
+     "authors": [
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Prevalence Estimation in Information Retrieval, Machine Learning, and Data Mining",
+     "authors": [
+      "Fabrizio Sebastiani {Fabrizio Sebastiani Dblpsxfabriziosebastiani}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpsxilyeolsong": "s/IlYeolSong",
+  "Dblpkxmatthiasklusch": "k/MatthiasKlusch",
+  "Dblpkxhermannkaindl": "k/HermannKaindl",
+  "Dblpghxbeig": "67/1486",
+  "Dblpgfxicji": "65/8298",
+  "Dblpbgaxhcfa": "160/7250",
+  "Dblpfxpedrofurtado": "f/PedroFurtado",
+  "Dblprxmichelraynal": "r/MichelRaynal",
+  "Dblpsxfabriziosebastiani": "s/FabrizioSebastiani"
+ }
+}

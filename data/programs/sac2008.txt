@@ -42,6 +42,9 @@
 # a message of the track chairs (front matter, chairs of the track): Special track on Dependable and Adaptive Distributed Systems: editorial message
 # a message of the track chairs (front matter, chairs of the track): Special track on the Semantic Web and Applications: editorial message
 # a message of the track chairs (front matter, chairs of the track): Special track on Web Technologies: editorial message
+# programme: https://www.sigapp.org/sac/sac2008/keynotes08.htm and tutorials08.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
+#   Cancelled tutorials are left out.
 @session Advances in computer simulation | Ana L. C. Bazzan {Ana L. C. Bazzan Dblpbxanalcbazzan}; Giuseppe Vizzari {Giuseppe Vizzari Dblpbjxbgfa}
 Agent-based simulation of electronic marketplaces with decision support | Isabel Praça {Isabel Praça Dblpdexbihc}; Maria João Viamonte {Maria João Viamonte Dblpaaxfbeb}; Zita A. Vale {Zita A. Vale Dblpfdxcbaa}; Carlos Ramos {Carlos Ramos Dblpfcxbbafi}
 Emerging cooperation in a public goods game with competition | Ana L. C. Bazzan {Ana L. C. Bazzan Dblpbxanalcbazzan}; Roberto da Silva {Roberto da Silva Dblpjbxcbad}; Silvio R. Dahmen {Silvio R. Dahmen Dblpajxejej}; Alexandre Tavares Baraviera {Alexandre Tavares Baraviera Dblpbcxjfi}
@@ -579,3 +582,11 @@ Hermes: a semantic web-based news decision support system | Jethro Borsje {Jethr
 An approach based on metrics for monitoring web accessibility in Brazilian municipalities web sites | André Pimenta Freire {André Pimenta Freire Dblpdcxgcbi}; Thiago J. Bittar {Thiago J. Bittar Dblpfixfaei}; Renata Pontin de Mattos Fortes {Renata Pontin de Mattos Fortes Dblpeixgdgj}
 Enhancing web service selection by QoS-based ontology and WS-policy | Sodki Chaari {Sodki Chaari Dblpcfxgjhb}; Youakim Badr {Youakim Badr Dblpjdxfcb}; Frédérique Biennier {Frédérique Biennier Dblpgjxbfbd}
 Ranking with tagging as quality indicators | Jongwuk Lee {Jongwuk Lee Dblpaexdeef}; Seung-won Hwang {Seung-won Hwang Dblphxseungwonhwang}
+@session Keynotes | 
+@keynote Cognitive, Robotic, and Social Prostheses: New Approaches for Augmenting Human Capabilities | Jeffrey M. Bradshaw {Jeffrey M. Bradshaw Dblpbxjeffreymbradshaw}
+@keynote Near Space-Optimal Perfect Hashing Algorithms | Nivio Ziviani {Nivio Ziviani Dblpzxnziviani}
+@session Tutorials | 
+@talk The Energy Role in the Design of Applications for Wireless Sensor Networks | Raquel A. F. Mini {Raquel A. F. Mini Dblpfjxdhbj}; Antonio A. F. Loureiro {Antonio Alfredo Ferreira Loureiro Dblplxantonioalfredoferreiraloureiro}
+@talk Virtual Instructors in Mixed Reality Environments | Jayfus T. Doswell {Jayfus T. Doswell Dblpbgxehe}
+@talk Model-Driven Architecture: Core Technologies, Models and Application | Luís Ferreira Pires {Luís Ferreira Pires Dblppxluisferreirapires}; Marten van Sinderen {Marten van Sinderen Dblpsxmartenvansinderen}; João Paulo A. Almeida {João Paulo A. Almeida Dblpjbxdeai}
+@talk Database Replication and Clustering | Rui Oliveira {Rui Oliveira Dblpebxdgdeyb}; Luís Rodrigues {Luís E. T. Rodrigues Dblprxlrodrigues}; José Pereira {José Pereira Dblpdjxcagj}

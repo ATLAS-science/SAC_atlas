@@ -1,0 +1,54 @@
+{
+ "year": 2024,
+ "source": "https://www.sigapp.org/sac/sac2024/keynote.php and tutorial_program.php",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Bridging the Gap: My Experiences in Academia and Industry as an Applied Computing Researcher",
+     "authors": [
+      "Xue Liu {Xue (Steve) Liu Dblplxxueliu}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Empowering Human Intelligence with AI Integration: Creating More Intelligent, Intuitive, and Understandable Systems",
+     "authors": [
+      "Paulo Novais {Paulo Novais Dblphhxcdcb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Smart Contract Analysis",
+     "authors": [
+      "Sangharatna Godboley {Sangharatna Godboley Dblpbeixigdc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Specifying Requirements through Interaction Design",
+     "authors": [
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblplxxueliu": "l/XueLiu",
+  "Dblphhxcdcb": "77/2321",
+  "Dblpbeixigdc": "148/8632",
+  "Dblpkxhermannkaindl": "k/HermannKaindl"
+ }
+}

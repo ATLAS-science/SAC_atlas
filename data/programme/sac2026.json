@@ -1,0 +1,70 @@
+{
+ "year": 2026,
+ "source": "https://www.sigapp.org/sac/sac2026/keynote.php and tutorial_program.php",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Decentralized DNN Architectures for Visual Data Analysis",
+     "authors": [
+      "Ioannis Pitas {Ioannis Pitas Dblppxipitas}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Artificial Intelligence Applications in Environmental Health: Insights from the MOUNTADAPT Project",
+     "authors": [
+      "Begoña García-Zapirain {Begoña García Zapirain Dblpfcxefje}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Digital Sovereignty for Smart Societies: Engineering Paradigms, Case Studies, and Research Directions",
+     "authors": [
+      "Sanjay Misra {Sanjay Misra Dblpigxca}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Open RAN Security and Privacy Foundations in the Post-Quantum Era",
+     "authors": [
+      "Madhusanka Liyanage {Madhusanka Liyanage Dblpbcdxjbhb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Product Comparison using Feature Similarity Matching",
+     "authors": [
+      "Mike Mannion {Mike Mannion Dblpddxfjcb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Social Media Data Analytics for Disaster Management",
+     "authors": [
+      "Sanjay Kumar Madria {Sanjay Madria Dblpmxsanjaykumarmadria}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblppxipitas": "p/IPitas",
+  "Dblpfcxefje": "52/4594",
+  "Dblpigxca": "86/20",
+  "Dblpbcdxjbhb": "123/9171",
+  "Dblpddxfjcb": "33/5921",
+  "Dblpmxsanjaykumarmadria": "m/SanjayKumarMadria"
+ }
+}

@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2021/keynote.html and tutorial_program.html (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 2 only in the programme
+#   No tutorial programme this year.
 @session Artificial intelligence and agents: BIO - Bioinformatics track | Juan Manuel Corchado {Juan Manuel Corchado Dblpihxgdej}; Paola Lecca {Paola Lecca Dblpbjxdijg}; Dan Tulpan {Dan Tulpan Dblphjxbjdd}
 Efficient DNA sequence partitioning using probabilistic subsets and hypergraphs | Mahdi Belcaid {Mahdi Belcaid Dblpegxfgie}; Cédric Arisdakessian {Cédric Arisdakessian Dblpchaxfeic}; Yuliia Kravchenko {Yuliia Kravchenko Dblpcdcxdfah}
 CoRoNNa: a deep sequential framework to predict epidemic spread | Dario Aragona {Dario Aragona Dblpcjbxdcdj}; Luca Podo {Luca Podo Dblpcjbxddja}; Bardh Prenkaj {Bardh Prenkaj Dblpcbbxjede}; Paola Velardi {Paola Velardi Dblpbcxciah}
@@ -323,3 +326,6 @@ Utilizing textual reviews in latent factor models for recommender systems | Tate
 Semantic table-of-contents for efficient web screen reading | Javedul Ferdous {Javedul Ferdous Dblpcjbxdadc}; Sami Uddin {Sami Uddin Dblpchhxffig}; Vikas Ashok {Vikas Ashok Dblpfixiidb}
 @session Distributed systems: WT - Web technologies track: Poster papers | 
 WAIT: protecting the integrity of web applications with binary-equivalent transparency | Echo Meißner {Echo Meißner Dblpdjcxafdj}; Frank Kargl {Frank Kargl Dblpegxdag}; Benjamin Erb {Benjamin Erb Dblpbbhxgida}
+@session Keynotes | 
+@keynote Recommendation Systems: Concepts, Techniques, and Applications | Sang-Wook Kim {Sang-Wook Kim Dblpgexfiba}
+@keynote Computer Scientist Goes Outdoor: Research Problems in Location-Based Services | Pasi Fränti {Pasi Fränti Dblpjhxccja}

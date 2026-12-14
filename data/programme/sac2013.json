@@ -1,0 +1,89 @@
+{
+ "year": 2013,
+ "source": "https://www.sigapp.org/sac/sac2013/keynotes13.htm and tutorials13.htm",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Taming Big Data with Live Analytics",
+     "authors": [
+      "Malu Castellanos {Malú Castellanos Dblpaexecbb}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Fractional Calculus: Fundamentals, Computational Implementation and Applications",
+     "authors": [
+      "J. A. Tenreiro Machado {José António Tenreiro Machado Dblpfhxdidb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Data Mining from Social and Knowledge Networks",
+     "authors": [
+      "Veljko Milutinovic {Veljko M. Milutinovic Dblphhxbad}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "ZigBee Wireless Sensor and Control Network",
+     "authors": [
+      "Ataollah Elahi {Ata Elahi Dblpcacxbdci}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Generating Web Pages Automatically Optimized for Your Smartphone",
+     "authors": [
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Specification and Proof of Programs with Frama-C",
+     "authors": [
+      "Nikolai Kosmatov {Nikolai Kosmatov Dblpjixdieh}",
+      "Virgile Prevosto {Virgile Prevosto Dblpafxbhee}",
+      "Julien Signoles {Julien Signoles Dblpcgxdcic}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Virtualized Networks for Cloud Computing: State-of-the-art and Open Challenges",
+     "authors": [
+      "Marinho P. Barcellos {Marinho P. Barcellos Dblpbxmarinhopbarcellos}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Model-Based Transition from Requirements to High-Level Software Design",
+     "authors": [
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaexecbb": "04/4211",
+  "Dblpfhxdidb": "57/3831",
+  "Dblphhxbad": "77/103",
+  "Dblpcacxbdci": "202/1328",
+  "Dblpkxhermannkaindl": "k/HermannKaindl",
+  "Dblpjixdieh": "98/3847",
+  "Dblpafxbhee": "05/1744",
+  "Dblpcgxdcic": "26/3282",
+  "Dblpbxmarinhopbarcellos": "b/MarinhoPBarcellos"
+ }
+}

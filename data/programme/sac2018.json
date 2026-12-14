@@ -1,0 +1,78 @@
+{
+ "year": 2018,
+ "source": "https://www.sigapp.org/sac/sac2018/keynote.html and tutorial_program.html",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Non-Standard Supervised Classification Problems",
+     "authors": [
+      "Jose A. Lozano {Jose A. Lozano Dblpecgxjadd}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "From Smart Data Systems To Smart Industrial-Purpose Applications",
+     "authors": [
+      "Michael P. Papazoglou {Mike P. Papazoglou Dblppxmppapazoglou}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Developing Fashion Personalized Applications using Recommendation Systems and Data Mining Techniques",
+     "authors": [
+      "Evandro de Barros Costa {Evandro de Barros Costa Dblpaexggba}",
+      "Hemilis Rocha {Hemilis Joyse Barbosa Rocha Dblpbhdxbbff}",
+      "Emanuele Tuane",
+      "Artur Maia {Artur Maia Dblpcbjxdcbf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "BigData Platform - Real-Time Recommendation Models Design and Development",
+     "authors": [
+      "Vincent Moreno",
+      "Romain Roquefere"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Standard-Based IoT Platform for Cross-Domain Interoperability",
+     "authors": [
+      "Mahdi Ben Alaya {Mahdi Ben Alaya Dblpbbixaice}",
+      "Khalil Drira {Khalil Drira Dblpaixbjde}",
+      "Ghada Gharbi {Ghada Gharbi Dblpbbixaiaa}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "IBM Cloud Platform: IoT and Watson",
+     "authors": [
+      "Yves Holvoet"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpecgxjadd": "426/9033",
+  "Dblppxmppapazoglou": "p/MPPapazoglou",
+  "Dblpaexggba": "04/6610",
+  "Dblpbhdxbbff": "173/1155",
+  "Dblpcbjxdcbf": "219/3215",
+  "Dblpbbixaice": "118/0824",
+  "Dblpaixbjde": "08/1934",
+  "Dblpbbixaiaa": "118/0800"
+ }
+}

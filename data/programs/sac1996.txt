@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # GAP: no tracks or sessions (the proceedings list the papers only).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac1996/programme.html (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 3 only in the programme
+#   The two tutorials (An Introduction to Ada '95; Programming Languages for Parallel Processing) name no presenters and are left out.
 Workshop on multimedia applications (abstract only) | Borko Furht {Borko Furht Dblpfxborkofurht}; Dragutin Petkovic {Dragutin Petkovic Dblpdbxhec}; Arturo Pizano {Arturo Pizano Dblpaexiij}
 Recent applications of IBM's query by image content (QBIC) | Dragutin Petkovic {Dragutin Petkovic Dblpdbxhec}; Wayne Niblack {Wayne Niblack Dblpahxdjfd}; Myron Flickner {Myron Flickner Dblpgixfgbf}; David Steele {David Steele Dblpgbxbjge}; Denis Lee {Denis Lee Dblpbexdagi}; John Yin {John Yin Dblpdexbjhe}; Jim Hafner {Jim Hafner Dblphxjamesleehafner}; Frank Tung {Frank Tung Dblpicxeaj}; Harold Treat {Harold Treat Dblpciaxaeed}; Richard Dow {Richard Dow Dblpciaxagdb}; May Gee {May Gee Dblpciaxbabd}; Mimi Vo {Mimi Vo Dblpciaxaedg}; Peter Vo {Peter Vo Dblpciaxagej}; Bonnie J. Holt {Bonnie J. Holt Dblpfdxfjhh}; Janet Hethorn {Janet Hethorn Dblpciaxaaag}; Kenneth Weiss {Kenneth Weiss Dblpciaxahjd}; Peter Elliott {Peter Elliott Dblpbbgxdaaf}; Colin Bird {Colin Bird Dblpehxeijb}
 Interactive television systems | Borko Furht {Borko Furht Dblpfxborkofurht}
@@ -108,3 +111,9 @@ Automatic construction of radial basis function networks with the growing neural
 Fuzzy conceptual knowledge processing | Christoph S. Herrmann {Christoph S. Herrmann Dblpjhxbbcd}; Steffen Hölldobler {Steffen Hölldobler Dblpeixebf}; Antje Strohmaier {Antje Strohmaier Dblpffxdabc}
 A reusable software adaptative fuzzy controller architecture | David C. Rine {David C. Rine Dblpegxich}; Moataz A. Ahmed {Moataz A. Ahmed Dblpaexgihi}; Junda Chen {Junda Chen Dblpcgxghhi}
 @panel Fuzzy applications (panel session - title only) | Madjid Fathi {Madjid Fathi Dblpeixegei}; Ernesto Damiani {Ernesto Damiani Dblpdxedamiani}; David C. Rine {David C. Rine Dblpegxich}; Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}; Georg Trausmuth {Georg Trausmuth Dblpgdxgcba}; Roy George {Roy George Dblpgcxdbac}
+@session Keynotes | 
+@keynote Ada 95 and Open Systems: A Recipe for Success | Robert Dewar {Robert B. K. Dewar Dblpbaxcdbi}
+@session Invited talks | 
+@invited Fuzzy Logic in "Non-Fuzzy" Textbooks Today and Yesterday | Bernd Reusch {Bernd Reusch Dblprxberndreusch}
+@session Panels | 
+@panel The Future of Soft Computing and Intelligent Systems | Bernd Reusch {Bernd Reusch Dblprxberndreusch} [moderator]; Ernesto Damiani {Ernesto Damiani Dblpdxedamiani}; Patrick Bosc {Patrick Bosc Dblpdfxbccj}; David C. Rine {David C. Rine Dblpegxich}; Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}; G. Trausmuth {Georg Trausmuth Dblpgdxgcba}; Reza Langari {Reza Langari Dblpibxejjd}

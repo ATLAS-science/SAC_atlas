@@ -1,0 +1,38 @@
+{
+ "year": 2022,
+ "source": "https://www.sigapp.org/sac/sac2022/keynote.html and tutorial_program.html",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Spatiotemporal Event Forecasting in Social Media",
+     "authors": [
+      "Chang-Tien Lu {Chang-Tien Lu Dblpaixedgh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Evolutionary Algorithms and Hyper-Heuristics",
+     "authors": [
+      "Nelishia Pillay {Nelishia Pillay Dblphaxibe}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaixedgh": "08/4367",
+  "Dblphaxibe": "70/814"
+ }
+}

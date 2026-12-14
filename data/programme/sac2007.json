@@ -1,0 +1,79 @@
+{
+ "year": 2007,
+ "source": "https://www.sigapp.org/sac/sac2007/keynotes07.htm and tutorials07.htm",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "A New DBMS Architecture for DB-IR Integration",
+     "authors": [
+      "Kyu-Young Whang {Kyu-Young Whang Dblpwxkyuyoungwhang}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "The Evolution of Digital Evidence as a Forensic Science",
+     "authors": [
+      "Marc Rogers {Marc Rogers Dblpeixdjhe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Korean IT Policy - IT839",
+     "authors": [
+      "Jung-hee Song"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Introduction to Security-enhanced Linux (SELinux)",
+     "authors": [
+      "Haklin Kimm {Haklin Kimm Dblpcfxbiic}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to OWL Ontology Development and OWL Reasoning",
+     "authors": [
+      "Young-Tack Park {Young-Tack Park Dblpagxdhf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Similarity Search - The Metric Space Approach",
+     "authors": [
+      "Pavel Zezula {Pavel Zezula Dblpzxpzezula}",
+      "Giuseppe Amato {Giuseppe Amato Dblpfexgif}",
+      "Vlastislav Dohnal {Vlastislav Dohnal Dblpbhxceeh}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpwxkyuyoungwhang": "w/KyuYoungWhang",
+  "Dblpeixdjhe": "48/3974",
+  "Dblpcfxbiic": "25/1882",
+  "Dblpagxdhf": "06/375",
+  "Dblpzxpzezula": "z/PZezula",
+  "Dblpfexgif": "54/685",
+  "Dblpbhxceeh": "17/2447"
+ }
+}

@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2012/keynotes12.htm and tutorials12.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
+#   Cancelled tutorials are left out.
 @session Advances in spatial and image-based information systems track | Richard Chbeir {Richard Chbeir Dblpcxrichardchbeir}; Christophe Claramunt {Christophe Claramunt Dblpcxcclaramunt}; Ki-Joune Li {Ki-Joune Li Dblpigxejie}; Kokou Yetongnon {Kokou Yetongnon Dblpchxdjfj}
 A method for identification of moving objects by integrative use of a camera and accelerometers | Naoka Maruhashi {Naoka Maruhashi Dblpgaxbbeji}; Tsutomu Terada {Tsutomu Terada Dblpghxbhaj}; Masahiko Tsukamoto {Masahiko Tsukamoto Dblpaexehfh}
 History-independence: a fresh look at the case of R-trees | Theodoros Tzouramanis {Theodoros Tzouramanis Dblphjxebia}
@@ -383,3 +386,11 @@ Subjective review-based reputation | Gianpiero Costantino {Gianpiero Costantino 
 Analyzing weighting schemes in collaborative filtering: cold start, post cold start and power users | Alan Said {Alan Said Dblphbxhebd}; Brijnesh J. Jain {Brijnesh J. Jain Dblpjixbbbha}; Sahin Albayrak {Sahin Albayrak Dblpaxsahinalbayrak}
 Area diversity in computer science collaborations | Pramod Divakarmurthy {Pramod Divakarmurthy Dblpgixbaibh}; Ronaldo Menezes {Ronaldo Menezes Dblpbaxgcch}
 A provenance approach to assess the quality of geospatial data | Joana G. Malaverri {Joana E. Gonzales Malaverri Dblpbaxcjg}; Claudia Bauzer Medeiros {Claudia Bauzer Medeiros Dblpmxcbmedeiros}; Rubens Augusto Camargo Lamparelli {Rubens Augusto Camargo Lamparelli Dblpfcxijii}
+@session Keynotes | 
+@keynote Context-Aware System Design: A Data-Oriented Perspective | Letizia Tanca {Letizia Tanca Dblptxletiziatanca}
+@keynote Advice to a Friend | Anthony Finkelstein {Anthony Finkelstein Dblpfxafinkelstein}
+@session Tutorials | 
+@talk Requirements Meet Interaction Design | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}
+@talk Evaluation of Recommender Systems | Dietmar Jannach {Dietmar Jannach Dblpjxdietmarjannach}; Markus Zanker {Markus Zanker Dblpjaxdbeh}
+@talk Metaheuristic Algorithms: Theory and Applications | Luca Maria Gambardella {Luca Maria Gambardella Dblpbgxciif}; Roberto Montemanni {Roberto Montemanni Dblpjexfidd}
+@talk Web Crawling | Denis Shestakov {Denis Shestakov Dblpihxfdce}

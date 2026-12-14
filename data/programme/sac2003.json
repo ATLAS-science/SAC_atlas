@@ -1,0 +1,83 @@
+{
+ "year": 2003,
+ "source": "https://www.sigapp.org/sac/sac2003/Keynotes.htm and Tutorials.htm",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Era of Biognostic Machinery",
+     "authors": [
+      "Lawrence Hunter {Lawrence Hunter Dblphxlawrencehunter}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "The Software Engineering of Applications - Deploying Mission Critical Applications in an Era of Pervasive Computing",
+     "authors": [
+      "Richard Simonian"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Computational Biology: An Industrial Perspective",
+     "authors": [
+      "Lee Weng {Lee Weng Dblpibxjjh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Wireless/Mobile Network Security",
+     "authors": [
+      "S. R. Subramanya {S. R. Subramanya Dblpjixcaaf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Resource and Mobility Management in Next Generation Wireless Systems",
+     "authors": [
+      "Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Semantic Web and Ontologies",
+     "authors": [
+      "Raphael Volz {Raphael Volz Dblpfjxfaeg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Complex Event Processing in Distributed Enterprise Systems",
+     "authors": [
+      "David C. Luckham {David C. Luckham Dblpjcxdhgd}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphxlawrencehunter": "h/LawrenceHunter",
+  "Dblpibxjjh": "81/997",
+  "Dblpjixcaaf": "98/2005",
+  "Dblpdxsajalkdas": "d/SajalKDas",
+  "Dblpfjxfaeg": "59/5046",
+  "Dblpjcxdhgd": "92/3763"
+ }
+}

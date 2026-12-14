@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2018/keynote.html and tutorial_program.html (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
+#   Cancelled tutorials are left out.
 @session Artificial intelligence and agents: ACMCMPH - advanced computational methods in biomedical imaging and population health track | 
 Mining string patterns for individuating reading pathologies | Fabio Fassetti {Fabio Fassetti Dblpjaxdjhh}; Ilaria Fassetti {Ilaria Fassetti Dblpcccxdfah}
 Discovering, selecting and exploiting feature sequence records of study participants for the classification of epidemiological data on hepatic steatosis | Tommy Hielscher {Tommy Hielscher Dblpbdexecei}; Henry Völzke {Henry Völzke Dblpgexbaifj}; Panagiotis Papapetrou {Panagiotis Papapetrou Dblpfjxdibe}; Myra Spiliopoulou {Myra Spiliopoulou Dblpsxmyraspiliopoulou}
@@ -401,3 +404,11 @@ Customising LOD views: a declarative approach | Alice Graziosi {Alice Graziosi D
 Hiphop.js: a language to orchestrate web applications | Colin Vidal {Colin Vidal Dblpbibxedab}; Gérard Berry {Gérard Berry Dblpgaxbcdg}; Manuel Serrano {Manuel Serrano Dblpsxmanuelserrano}
 @session Distributed systems: WT - web technologies track: student research abstract | 
 @poster Classification pipeline for automatic identification of widgets and its parts | Eduardo Henrique Rizo {Eduardo Henrique Rizo Dblpcccxdfdh}
+@session Keynotes | 
+@keynote Non-Standard Supervised Classification Problems | Jose A. Lozano {Jose A. Lozano Dblpecgxjadd}
+@keynote From Smart Data Systems To Smart Industrial-Purpose Applications | Michael P. Papazoglou {Mike P. Papazoglou Dblppxmppapazoglou}
+@session Tutorials | 
+@talk Developing Fashion Personalized Applications using Recommendation Systems and Data Mining Techniques | Evandro de Barros Costa {Evandro Costa Dblpaexggba}; Hemilis Rocha {Hemilis Joyse Barbosa Rocha Dblpbhdxbbff}; Emanuele Tuane; Artur Maia {Artur Maia Dblpcbjxdcbf}
+@talk BigData Platform - Real-Time Recommendation Models Design and Development | Vincent Moreno; Romain Roquefere
+@talk Standard-Based IoT Platform for Cross-Domain Interoperability | Mahdi Ben Alaya {Mahdi Ben Alaya Dblpbbixaice}; Khalil Drira {Khalil Drira Dblpaixbjde}; Ghada Gharbi {Ghada Gharbi Dblpbbixaiaa}
+@talk IBM Cloud Platform: IoT and Watson | Yves Holvoet

@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2017/keynotes17.htm and tutorials17.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 1 only in the programme
+#   The tutorials were cancelled (low enrollment).
 @session BIO - computational biology and bioinformatics track | 
 LIF: a method to infer disease-gene relationships using literature data and impact factor | Jeongwoo Kim {Jeongwoo Kim Dblpbfdxfcidyc}; Chunghun Kim {Chunghun Kim Dblpcaaxfgjb}; Jinyoung Lee {Jinyoung Lee Dblphhxcida}; Sanghyun Park {Sanghyun Park Dblpefxchfcyd}; Heechul Kang {Heechul Kang Dblpcaaxfgje}
 A profile-based probabilistic approach for the detection of anomalies in the cytochrome C oxidase I amplicon sequences | Mahdi Belcaid {Mahdi Belcaid Dblpegxfgie}; Guylaine Poisson {Guylaine Poisson Dblpihxdagi}
@@ -387,3 +390,5 @@ An end-to-end voting-system based on bitcoin | Stefano Bistarelli {Stefano Bista
 Learning nuanced cross-disciplinary citation metric normalization using the hierarchical dirichlet process on big scholarly data | Hafsah Umar {Hafsah Umar Dblpcaaxfiig}; Ognjen Arandjelovic {Ognjen Arandjelovic Dblpjixfhbi}
 @session TRECK - trust, reputation, evidence and other collaboration know-how track: Competition paper | 
 @poster On enhancing trust in cryptographic solutions: student research abstract | Nikolaos Alexopoulos {Nikolaos Alexopoulos Dblpcaaxfhhf}
+@session Keynotes | 
+@keynote RE-PLAN: A Computational Framework for Response Plan Design and Analysis | Armin R. Mikler {Armin R. Mikler Dblpbfxhgd}

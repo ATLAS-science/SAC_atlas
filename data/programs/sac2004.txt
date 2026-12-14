@@ -30,8 +30,10 @@
 # a message of the track chairs (front matter, chairs of the track): Editorial message: special track on software engineering: applications, practices, and tools
 # a message of the track chairs (front matter, chairs of the track): Editorial message: special track on ubiquitous computing
 # a message of the track chairs (front matter, chairs of the track): Editorial message: special track on web technologies and applications
+# programme: https://www.sigapp.org/sac/sac2004/keynote_speakers.htm and tutorial_program.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 1 of them printed in the proceedings (moved here from their tracks), 4 only in the programme
+#   Cancelled tutorials are left out.
 @session Keynote Address | 
-@keynote Keynote address: towards secure systems programming languages | Gilad Bracha {Gilad Bracha Dblpfjxedcg}
 @session AI and Computational Logic and Image Analysis | Chih-Cheng Hung {Chih-Cheng Hung Dblphbxegcf}; Agostinho C. Rosa {Agostinho C. Rosa Dblprxagostinhocrosa}; Stefano Bistarelli {Stefano Bistarelli Dblpfdxgdia}; C. C. Hung {C. C. Hung Dblpdcxbbia}; Agostinho Rosa {Agostinho Rosa Dblpddjxbeff}
 Person identification from heavily occluded face images | Andreas Lanitis {Andreas Lanitis Dblpajxdide}
 Morphing of image represented objects using a physical methodology | Raquel Ramos Pinho {Raquel Ramos Pinho Dblpfexfhi}; João Manuel R. S. Tavares {João Manuel R. S. Tavares Dblptxjoaomanuelrstavares}
@@ -348,3 +350,10 @@ Adaptive data dissemination and caching for edge service architectures built wit
 A learning-based approach for fetching pages in WebVigiL | Sharma Chakravarthy {Sharma Chakravarthy Dblpcxschakravarthy}; Anoop Sanka {Anoop Sanka Dblpihxfjai}; Jyoti Jacob {Jyoti Jacob Dblphexbjci}; Naveen Pandrangi {Naveen Pandrangi Dblpadxcegc}
 A service-oriented customizable Digital Library | Claudia Di Napoli {Claudia Di Napoli Dblpaaxfigb}; Maurizio Giordano {Maurizio Giordano Dblphgxgceg}
 XVM: XML Virtual Machine | Quanzhong Li {Quanzhong Li Dblpdgxegfhyc}; Michelle Y. Kim {Michelle Y. Kim Dblphgxfcd}; Edward So {Edward So Dblpjhxdfih}; Steve Wood {Steve Wood Dblphcxfbfi}
+@session Keynotes | 
+@keynote Keynote address: towards secure systems programming languages | Gilad Bracha {Gilad Bracha Dblpfjxedcg}
+@keynote On Demand Business (eBOD) | Maurizio Benassi
+@session Tutorials | 
+@talk Developing Enterprise Web Services and Applications | Sandeep Chatterjee {Sandeep Chatterjee Dblpagxfhhc}
+@talk Bioinformatics and Machine Learning Methods | Chris H. Q. Ding {Chris H. Q. Ding Dblpdxchqding}
+@talk Data Mining and Agent Technology: Tools and Techniques for Dynamic Infusion of Intelligence | Andreas L. Symeonidis {Andreas L. Symeonidis Dblpabxcihc}; Pericles A. Mitkas {Pericles A. Mitkas Dblphjxbbfh}

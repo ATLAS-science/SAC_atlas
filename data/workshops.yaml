@@ -1,8 +1,10 @@
 # All SAC meetings (ACM/SIGAPP Symposium on Applied Computing), held every year in February, March or April.
 # The proceedings count the symposia: SAC 2013 = 28th, SAC 2025 = 40th, SAC 2026 = 41st, so n = year - 1985
 # (SAC 1986 = 1st, a one-day "Workshop on Applied Computing" at Oklahoma State University, Stillwater).
-# SAC 1987-1989 have no papers here: no record of their proceedings is in an open database, and their
-#          dates and places are not known yet.
+# No meeting was held in 1987 (SAC history on www.sigapp.org; the 1989 meeting is called the third
+#          Workshop on Applied Computing), but the official count of the symposia includes the year.
+# SAC 1988 and 1989 (Workshop on Applied Computing) are not in dblp, Crossref or OpenAlex: their papers
+#          come from the scanned tables of contents and programmes on https://www.sigapp.org/sac/.
 # SAC 1990 and 1991 were printed by the IEEE Computer Society; from 1992 the proceedings are ACM's.
 #
 # n        number of the symposium
@@ -10,14 +12,15 @@
 # dates    dates of the symposium
 # place    city and country
 # web      where dates and place were read: the dblp record of the proceedings (from the ACM proceedings),
-#          or for 1990 and 1991 the Crossref record of the IEEE proceedings
+#          or for 1990 and 1991 the Crossref record of the IEEE proceedings, or for 1988 and 1989 the
+#          scanned programme on www.sigapp.org
 # program  the file in data/programs/ with its papers
 # checked  true when dates and place were read on the proceedings' record
 
 - {n: 1, year: 1986, dates: "October 10, 1986", place: "Stillwater, Oklahoma, USA", web: "https://dblp.org/db/conf/sac/wac1986.html", program: "sac1986.txt", checked: true}
-- {n: 2, year: 1987, dates: "", place: "", web: "", program: "", checked: false}
-- {n: 3, year: 1988, dates: "", place: "", web: "", program: "", checked: false}
-- {n: 4, year: 1989, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 2, year: 1987, dates: "", place: "(not held)", web: "https://www.sigapp.org/sac/", program: "", checked: true}
+- {n: 3, year: 1988, dates: "March 18, 1988", place: "Tulsa, Oklahoma, USA", web: "https://www.sigapp.org/sac/sac1988/", program: "sac1988.txt", checked: true}
+- {n: 4, year: 1989, dates: "March 30-31, 1989", place: "Stillwater, Oklahoma, USA", web: "https://www.sigapp.org/sac/sac1989/", program: "sac1989.txt", checked: true}
 - {n: 5, year: 1990, dates: "April 5-6, 1990", place: "Fayetteville, Arkansas, USA", web: "Crossref record of the IEEE proceedings, https://doi.org/10.1109/SOAC.1990", program: "sac1990.txt", checked: true}
 - {n: 6, year: 1991, dates: "April 3-5, 1991", place: "Kansas City, Missouri, USA", web: "Crossref record of the IEEE proceedings, https://doi.org/10.1109/SOAC.1991", program: "sac1991.txt", checked: true}
 - {n: 7, year: 1992, dates: "March 1-3, 1992", place: "Kansas City, Missouri, USA", web: "https://dblp.org/db/conf/sac/sac1992.html", program: "sac1992.txt", checked: true}

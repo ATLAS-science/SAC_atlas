@@ -4,8 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac1995/sac95program.htm and all_tutorials.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 1 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
 @session Keynote Address | 
-@keynote CYBER-SURFING: the state-of-the-art in client server browsing and navigation | Hal Berghel {Hal Berghel Dblpbxhalberghel}
 @session Education Applications | 
 Collaborative and multimedia interactive learning environment for engineering education | Mark Guzdial {Mark Guzdial Dblpgxmarkguzdial}; Noel Rappin {Noel Rappin Dblpdhxeeef}; David Carlson {David Carlson Dblpgfxbjbb}
 :-) When you grade that: using e-mail and the network in programming courses | David M. Arnow {David M. Arnow Dblpaxdavidmarnow}
@@ -138,3 +139,13 @@ Discovering multiple fuzzy models using the EFMCN algorithm | K. KrishnaKumar {K
 Automatic thesaurus construction supporting fuzzy retrieval of reusable components | Ernesto Damiani {Ernesto Damiani Dblpdxedamiani}; Maria Grazia Fugini {Maria Grazia Fugini Dblpfxmariagraziafugini}
 Fuzzy routing control of service request messages in an individual computing environment | Ka-Wing Wong {Ka-Wing Wong Dblphcxbgfd}
 Fuzzy hierarchical control of distributed parameter systems: a case study on a heating slab | Mohammad R. Akbarzadeh-Totonchi {Mohammad R. Akbarzadeh-Totonchi Dblpaxmohammadrakbarzadehtotonchi}; Mohammad Jamshidi {Mohammad Jamshidi Dblpjfxedgc}; Peter Dorato {Peter Dorato Dblpghxgbh}
+@session Keynotes | 
+@keynote CYBER-SURFING: the state-of-the-art in client server browsing and navigation | Hal Berghel {Hal Berghel Dblpbxhalberghel}
+@keynote The Prospects for Architecture Independent Parallel Programming | Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+@session Panels | 
+@panel The Theory as the Pace Maker for the Applications: Too Far Ahead? | Bernd Reusch {Bernd Reusch Dblprxberndreusch} [moderator]; Patrick Bosc {Patrick Bosc Dblpdfxbccj}; Rainer Palm {Rainer Palm Dblpbjxfcfg}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}; Massimo Masetti {Massimo Masetti Dblpejxddga}; Madjid Fathi {Madjid Fathi Dblpeixegei}
+@session Tutorials | 
+@talk Computational Intelligence in Medical and Technical Applications - Conditions and Methods | Madjid Fathi-Torbaghan {Madjid Fathi Dblpeixegei}; Christopher Tresp {Christopher Tresp Dblpfgxcceb}
+@talk Parallel Database Systems Engineering | Kam-Fai Wong {Kam-Fai Wong Dblpwxkamfaiwong}
+@talk The World Wide Web | Robert Inder {Robert Inder Dblpiixdije}
+@talk Object Oriented Programming Using Ada 9X | Brad Balfour

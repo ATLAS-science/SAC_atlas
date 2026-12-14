@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2014/keynotes14.htm and tutorials14.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 8 only in the programme
+#   Cancelled tutorials are left out.
 @session Artificial intelligence & agents, distributed systems, and information systems: BioHealth informatics track | Paola Lecca {Paola Lecca Dblpbjxdijg}; Josette Jones {Josette Jones Dblphaxhbia}; Dan Tulpan {Dan Tulpan Dblphjxbjdd}; Mathew Palakal {Mathew J. Palakal Dblpagxeca}
 Parameter estimation and simulation for one-choice Ratcliff diffusion model | Amiya Patanaik {Amiya Patanaik Dblpcbxfbee}; Vitali Zagorodnov {Vitali Zagorodnov Dblpgexeaf}; Chee-Keong Kwoh {Chee-Keong Kwoh Dblpdcxcci}
 Improved heart rate detection using smart phone | Arpan Pal {Arpan Pal Dblpbdxbgaf}; Aishwarya Visvanathan {Aishwarya Visvanathan Dblpbdgxajii}; Anirban Dutta Choudhury {Anirban Dutta Choudhury Dblpbcfxbfdg}; Aniruddha Sinha {Aniruddha Sinha Dblpdfxbacec}
@@ -366,3 +369,13 @@ Respiratory motion estimation using visual coded markers for radiotherapy | Uday
 The effect of IMPORT change in software change history | Jungil Kim {Jungil Kim Dblpbdhxcffc}; Eunjoo Lee {Eunjoo Lee Dblpbgxdib}
 Virtual prototype generation by shockwave flash for simulating HW components of embedded system | Soo Young Jang {Soo Young Jang Dblpbeixedbf}; Ajay Kumar Jha {Ajay Kumar Jha Dblpbdhxhccd}; Woo Jin Lee {Woo Jin Lee Dblpcjxddfa}
 Impacts of delayed replication on the key-value store | Minwoo Jang {Minwoo Jang Dblpgixbbejh}; Woochur Kim {Woochur Kim Dblpbdhxhchf}; Yookun Cho {Yookun Cho Dblpjcxegbc}; Jiman Hong {Jiman Hong Dblpdfxccbi}
+@session Keynotes | 
+@keynote Distributed Connectivity Assessment of Underwater Sensors Network | Amir G. Aghdam {Amir G. Aghdam Dblpeexchha}
+@keynote Computing for the Smart New World | Sang Hyuk Son {Sang Hyuk Son Dblpsxsanghyukson}
+@session Tutorials | 
+@talk Mitigation of Program Security Vulnerabilities: Approaches and Challenges | Hossain Shahriar {Hossain Shahriar Dblpghxbeig}
+@talk Evolution Strategies and Applications | Thomas Bäck {Thomas Bäck Dblpbxthomasback}
+@talk Intelligent Middleware for Large Scale Cyber-Physical Systems | Chi-Sheng Shih {Chi-Sheng Shih Dblpgdxbebe}
+@talk Malware Analysis and Similarity Analysis | Eul Gyu Im {Eul Gyu Im Dblpdjxbe}
+@talk Product Line Requirements Reuse Based on Variability Management | Mike Mannion {Mike Mannion Dblpddxfjcb}; Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}
+@talk Organizing Smart Space for Indoor Location-Based Services | Soon Ju Kang {Soon-Ju Kang Dblpjixhea}
