@@ -1,0 +1,140 @@
+# SAC 1995
+# source: https://dblp.org/db/conf/sac/ (tracks as headed on the dblp page of 1995)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
+# A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
+# Left out: 0 records with no authors.
+@session Keynote Address | 
+@keynote CYBER-SURFING: the state-of-the-art in client server browsing and navigation | Hal Berghel {Hal Berghel Dblpbxhalberghel}
+@session Education Applications | 
+Collaborative and multimedia interactive learning environment for engineering education | Mark Guzdial {Mark Guzdial Dblpgxmarkguzdial}; Noel Rappin {Noel Rappin Dblpdhxeeef}; David Carlson {David Carlson Dblpgfxbjbb}
+:-) When you grade that: using e-mail and the network in programming courses | David M. Arnow {David M. Arnow Dblpaxdavidmarnow}
+SCAD: a computer generated simulation for audit instruction | Jon M. Andrus {Jon M. Andrus Dblpjcxffhh}; Marcia S. Niles {Marcia S. Niles Dblpgdxfbhi}
+Scripting of event driven programs for graphical, computer-based laboratories | Donald A. Garrett {Donald A. Garrett Dblpaexdfje}; Michael B. O'Neal {Michael B. O'Neal Dblpjjxefce}; Barry L. Kurtz {Barry L. Kurtz Dblpjaxgbjf}
+A decision support system for academic advising | W. Scott Murray {W. Scott Murray Dblpjexgdid}; Louis A. Le Blanc {Louis A. Le Blanc Dblphaxdjac}
+Persistence in music data structures | Lukito Edi Nugroho {Lukito Edi Nugroho Dblphcxddbg}; A. S. M. Sajeev {A. S. M. Sajeev Dblpaexfjia}
+Using system dynamics to model courseware development: the project dynamics of complex problem-solving | J. Michael Spector {J. Michael Spector Dblpjgxdccc}
+Learner-controlled situation with distance education | Marie-Michèle Boulet {Marie-Michèle Boulet Dblpedxbhfg}
+@session Data Base Applications | 
+Performance analysis of a periodic data reorganization algorithm for concurrent Blink-trees in database systems | Ing-Ray Chen {Ing-Ray Chen Dblpcxingraychen}; Salah Hassan {Salah Hassan Dblphgxeeb}
+SMR-tree: an efficient index structure for spatial databases | Kap S. Bang {Kap S. Bang Dblpggxcefb}; Huizhu Lu {Huizhu Lu Dblpdexddhc}
+Discrimination network for rule condition matching in object-oriented database rule systems | Moez Chaabouni {Moez Chaabouni Dblpcfxgccg}; Soon Myoung Chung {Soon Myoung Chung Dblpcxsoonmyoungchung}
+An efficient algorithm for computing a minimum node cutset from a vertex-disjoint path set for timing optimization | Wing Ning Li {Wing Ning Li Dblpegxdcgb}
+@session Scientific Computing | 
+Ray Tracing as a tool for visualization of pathogen spread in natural forest stands | Josiah A. Hoskins {Josiah A. Hoskins Dblpbexbdeb}; W. D. Hoskins {W. D. Hoskins Dblpiexdbed}
+Query execution in prism and seaview: a cost analysis | Brajendra Panda {Brajendra Panda Dblpfcxcbbc}; William Perrizo {William Perrizo Dblppxwilliamperrizo}
+Domain vector hashing for earth system data querying | William Perrizo {William Perrizo Dblppxwilliamperrizo}; Venkata N. Rao Goli {Venkata N. Rao Goli Dblpajxcjda}
+EIS: a network-accessible respository for ecosystem modelers and managers | Ray Ford {Ray Ford Dblpibxccdb}; R. Righter {R. Righter Dblpfaxdfge}; T. Duce {T. Duce Dblpgfxgfje}; V. Hemige {V. Hemige Dblpddxfhad}; David Thompson {David Thompson Dblpgbxbdid}
+Supporting heterogeneous data import for data visualization | Ray Ford {Ray Ford Dblpibxccdb}; R. Thompson {R. Thompson Dblpfexedjb}; David Thompson {David Thompson Dblpgbxbdid}
+Data modeling of scientific experimentation | J. Michael Pratt {J. Michael Pratt Dblpfbxhje}
+Optimal initialization of mixed-layer model using the adjoint technique | Rachel Fiedler {Rachel Fiedler Dblpdjxgibi}; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}; Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}; John M. Lewis {John M. Lewis Dblpjixdcbc}
+@session Medical Applications | 
+An expert system for diagnosis of acute myocardial infarction | Ana Regina Rocha {Ana Regina Rocha Dblprxanareginarocha}; Káthia Marçal de Oliveira {Káthia Marçal de Oliveira Dblpigxfdge}; Vera Werneck {Vera Werneck Dblpbdxbggi}; Álvaro Rabelo Jr. {Álvaro Rabelo Jr. Dblpgexdjfc}; Agnaldo D. de Souza {Agnaldo D. de Souza Dblpjfxejca}; Antonio A. Ximenes {Antonio A. Ximenes Dblpbfxdhbd}; Nelson Lobo {Nelson Lobo Dblpdfxdcih}; João Werther C. S. Filho {João Werther C. S. Filho Dblpdjxgdea}; Marcio Alirio {Marcio Alirio Dblpgixifj}; Mario Cezar Freitas {Mario Cezar Freitas Dblpcbxbbhc}
+Automatic determination and visualization of relationships among symptoms for building medical knowledge bases | Gwang S. Jung {Gwang S. Jung Dblpdhxebc}; Venkat N. Gudivada {Venkat N. Gudivada Dblpffxihi}
+Conformational statistics of models for serine- and threonine-linked glycopeptides using umbrella sampling | Anthony J. Duben {Anthony J. Duben Dblpfexdhcj}
+Computer algorithm for adaptive extraction of fetal cardiac electrical signal | Donna M. Mooney {Donna M. Mooney Dblpbdxcgfh}; Lynn J. Groome {Lynn J. Groome Dblpccxhjj}; Lynn S. Bentz {Lynn S. Bentz Dblpaexbjj}; J. Doug Wilson {J. Doug Wilson Dblpiaxdjfj}
+@session Programming Languages - Compiling Techniques | 
+Control flow analysis: a functional languages compilation paradigm | Manuel Serrano {Manuel Serrano Dblpsxmanuelserrano}
+Achieving efficient register allocation via parallelism | Christine Makowski {Christine Makowski Dblpeaxecgf}; Lori L. Pollock {Lori L. Pollock Dblppxllpollock}
+Combining structural and procedural programming by parallelizing compilation | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Karin Schmidt {Karin Schmidt Dblpibxfedc}
+@session Concurrency in Programming Languages | 
+Turning a functional data type into a concurrent programming language | Enno Scholz {Enno Scholz Dblpdgxfdab}
+The concurrent object-oriented language braid | Matthew M. Huntbach {Matthew M. Huntbach Dblpgbxbegj}
+Modelling distributed systems using Z | Howard Bowman {Howard Bowman Dblpfexejjb}; John Derrick {John Derrick Dblphixdabf}
+@session Logic Programming | 
+The power of partial tanslation: an experiment with the C-ification of binary Prolog | Paul Tarau {Paul Tarau Dblptxpaultarau}; Bart Demoen {Bart Demoen Dblpdxbartdemoen}; Koenraad De Bosschere {Koenraad De Bosschere Dblpbxkoenraaddebosschere}
+Linear behaviour of term graph rewriting programs | Richard Banach {Richard Banach Dblpacxcgae}; George A. Papadopoulos {George A. Papadopoulos Dblppxgeorgeangelospapadopoulos}
+Search in concurrent logic languages | Matthew M. Huntbach {Matthew M. Huntbach Dblpgbxbegj}
+@session Parallel and Distributed Algorithms | 
+Multicriteria vehicle route-planning using parallel A* search | Michael S. Gudaitis {Michael S. Gudaitis Dblpjjxfhfc}; Gary B. Lamont {Gary B. Lamont Dblpihxfebb}; Andrew J. Terzuoli {Andrew J. Terzuoli Dblpdgxejbj}
+Load balancing in a distributed processing system for high-energy physics(UFMulti) | Jagadeesh Kasaraneni {Jagadeesh Kasaraneni Dblpjfxcgfe}; Theodore Johnson {Theodore Johnson Dblpjxtheodorejohnson}; Paul Avery {Paul Avery Dblpcixbacb}
+Optimal hypercube algorithms for robot configuration space computation | Jing-Fu Jenq {John Jing-Fu Jenq Dblpabxgijh}; Wing Ning Li {Wing Ning Li Dblpegxdcgb}
+Implementing a system on a shared memory parallel processor | Robert E. Purdom {Robert E. Purdom Dblpedxfacj}
+Reverse engineering and reengineering of a large serial system into a distributed-parallel version | Kosmas Karadimitriou {Kosmas Karadimitriou Dblpcdxciee}; John M. Tyler {John M. Tyler Dblpefxghh}; Nathan E. Brener {Nathan E. Brener Dblpbixehgb}
+Implementation of 2-4 finger trees in the hypercube architecture | A. Alfantookh {A. Alfantookh Dblpdjxbccj}; K. M. George {K. M. George Dblpbjxbbed}; H. M. Al-Haddad {H. M. Al-Haddad Dblphcxfgac}
+Conceptual model of real-time systems: a perspective | Tiptur K. Sateesh {Tiptur K. Sateesh Dblpbigxhfag}
+Embedding tree structures in massively parallel computers | Jaafar Gaber {Jaafar Gaber Dblpjdxgghf}; Bernard Toursel {Bernard Toursel Dblpaaxcedf}; Gilles Goncalves {Gilles Goncalves Dblphaxffhe}; Tienté Hsu {Tienté Hsu Dblpibxcchb}
+The use of parallelization in the generation of binary linear codes | Roberta Evans Sabin {Roberta Evans Sabin Dblpfdxbfhd}
+A scalable parallel Strassen's matrix multiplication algorithm for distributed-memory computers | Qingshan Luo {Qingshan Luo Dblpecxcjae}; John B. Drake {John B. Drake Dblpgcxbebe}
+@session Artificial Intelligence | 
+Developing a heuristic via diagrammatic reasoning | Michael Anderson {Michael Anderson Dblpfjxeajfyb}; Robert McCartney {Robert McCartney Dblpddxcjfj}
+Automatic knowledge acquisition in technical diagnosis | Wolf Ritschel {Wolf Ritschel Dblphcxefjf}; Tilo Pfeifer {Tilo Pfeifer Dblpbixddfh}
+Applying expert systems to health care management | Glenn Fala {Glenn Fala Dblphjxdbhd}; Kathryn T. Clayton {Kathryn T. Clayton Dblpegxbjdf}; Diane M. Masciantonio {Diane M. Masciantonio Dblpcdxgicf}
+Rule-based machine learning of spatial data concepts | Steve Stearns {Steve Stearns Dblpgcxeddc}; Daniel C. St. Clair {Daniel C. St. Clair Dblpibxecdi}
+Logic program based action specifications | John R. Fisher {John R. Fisher Dblpjdxejde}
+Reader's document models and access strategies in hypermedia and multimedia systems | Marios Pittas {Marios Pittas Dblpefxbfaj}; Steve Sommerville {Steve Sommerville Dblpfdxcbhe}; Dave Saunders {Dave Saunders Dblpiixgjcj}
+A verification methodology for computer systems users | Mohammad S. Obaidat {Mohammad S. Obaidat Dblpjbxciic}
+A neural network as a quality control monitor of an intelligent system | Ray R. Hashemi {Ray R. Hashemi Dblpgbxfggc}; John R. Talburt {John R. Talburt Dblpgbxfjia}; Meena Velusamy {Meena Velusamy Dblpjbxebdb}
+Utilization of a lexicon for spelling correction in modern Greek | Aristides Vagelatos {Aristides Vagelatos Dblpedxebhe}; T. Triantopoulou {T. Triantopoulou Dblphgxghec}; Christos Tsalidis {Christos Tsalidis Dblpfhxggh}; Dimitris Christodoulakis {Dimitris Christodoulakis Dblpagxegbi}
+Ambiguity in context-free grammars | Bruce S. N. Cheung {Bruce S. N. Cheung Dblpaixdbed}
+A new parallel LR parsing algorithm | Kenneth J. Hendrickson {Kenneth J. Hendrickson Dblphcxghbf}
+A unification-based adaptive parser | Clement S. Allen {Clement S. Allen Dblpggxbbeg}; Barrett R. Bryant {Barrett R. Bryant Dblpbxbrbryant}
+@session Genetic Algorithms | 
+Use of genetic algorithms in three-dimensional reconstruction in carbon black aggregates | Robert J. Grim {Robert J. Grim Dblpefxddef}; J. Richard Rinewalt {J. Richard Rinewalt Dblpbcxgdf}; L. Donnell Payne {L. Donnell Payne Dblpahxfcje}
+Approximation techniques for variations of the p-median problem | Cory J. Hoelting {Cory J. Hoelting Dblpfbxgefj}; Dale A. Schoenefeld {Dale A. Schoenefeld Dblphjxbbfd}; Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+A genetic algorithm for optimizing problems with multiple disparate data types | Gary M. Gibson {Gary M. Gibson Dblpcfxcbhd}
+Determinant factorization and cycle basis: encoding schemes for the representation of spanning trees on incomplete graphs | Faris N. Abuali {Faris N. Abuali Dblpijxeiia}; Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}; Dale A. Schoenefeld {Dale A. Schoenefeld Dblphjxbbfd}
+A sparse matrix representation for production scheduling using genetic algorithms | Simon J. T. Liang {Simon J. T. Liang Dblpbhxdfaa}; John M. Lewis {John M. Lewis Dblpjixdcbc}
+A simulation of adaptive agents in a hostile environment | Thomas D. Haynes {Thomas Haynes Dblpbgxdcje}; Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+Very greedy crossover in a genetic algorithm for the traveling salesman problem | Bryant A. Julstrom {Bryant A. Julstrom Dblpjxbryantajulstrom}
+On the effectiveness of genetic search in combinatorial optimization | Kihong Park {Kihong Park Dblppxkihongpark}; Bob Carter {Bob Carter Dblpajxfifc}
+Solving the three-star tree isomorphism problem using genetic algorithms | Faris N. Abuali {Faris N. Abuali Dblpijxeiia}; Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}; Dale A. Schoenefeld {Dale A. Schoenefeld Dblphjxbbfd}
+Fitness inheritance in genetic algorithms | Robert E. Smith {Robert E. Smith Dblpsxrobertelliottsmith}; Bruce A. Dike {Bruce A. Dike Dblpacxfdhc}; S. A. Stegmann {S. A. Stegmann Dblpbfxdaji}
+Detecting multiple outliers in regression data using genetic algorithms | Kelly D. Crawford {Kelly D. Crawford Dblpahxcjii}; Daniel J. Vasicek {Daniel J. Vasicek Dblpebxgfeh}; Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+Mathematical programming in a hybrid genetic algorithm for Steiner point problems | David J. Thuente {David J. Thuente Dblpfixdbdf}; Pulin Sampat {Pulin Sampat Dblpeaxeaaa}
+@session Comutational Logig & Forth | 
+An alternative transformation rule for logic programs | Howard C. Wasserman {Howard C. Wasserman Dblpjaxefhd}; Keitaro Yukawa {Keitaro Yukawa Dblpegxcjdb}; Zhizhang Shen {Zhizhang Shen Dblpagxdcgb}
+Discovering and proving logic program properties | Khaled Bsaïes {Khaled Bsaïes Dblphdxcggi}
+Object linkage mechanism for threaded interpretive languages | Yong M. Lee {Yong M. Lee Dblpcaxfiic}; Donald J. Alameda {Donald J. Alameda Dblpgfxcchg}
+@session Software Development Techniques | 
+Metrics for targeting candidates for reuse: an experimental approach | Stephen R. Schach {Stephen R. Schach Dblpsxstephenrschach}; Xuefeng Yang {Xuefeng Yang Dblpjaxbeh}
+Adding spice to software development: a software development approach designed for rapidly changing environments | Jay D. Beams {Jay D. Beams Dblphixdjdc}
+Two-level client caching and disconnected operation of notebook computers in distributed systems | Dorota M. Huizinga {Dorota M. Huizinga Dblpiexiaa}; Ken A. Heflinger {Ken A. Heflinger Dblphcxfgji}
+A framework for the development of information appliances | Peter J. Thomas {Peter J. Thomas Dblpfdxdgyc}; John F. Meech {John F. Meech Dblpcixcah}; Robert D. Macredie {Robert D. Macredie Dblpihxcghi}
+@session Networking and Distributed Systems | 
+Performance analysis of small FDDI networks | Jesse Smith {Jesse Smith Dblpeaxgdeb}; L. Donnell Payne {L. Donnell Payne Dblpahxfcje}; Tom Nute {Tom Nute Dblphhxfhbi}
+A digital conference like software tool for PDP programs | James J. Tarng {James J. Tarng Dblpcfxddcf}; Qiongsen Yu {Qiongsen Yu Dblpbjxbccg}; Kevin D. Reilly {Kevin D. Reilly Dblpdcxhgj}
+A front-end process for fault tolerant distributed systems | P. Bhatt {P. Bhatt Dblpgexfbbj}; Richard A. McBride {Richard A. McBride Dblpdfxefaa}
+An operational model for intelligent forms in office automation | Hossein Saiedian {Hossein Saiedian Dblpsxhosseinsaiedian}; Ka-Wing Wong {Ka-Wing Wong Dblphcxbgfd}
+@session Analysis, Simulation, Evaluation | 
+A tool for performance evaluation of database systems for small computer systems | Dalia Motzkin {Dalia Motzkin Dblpdhxgaja}; R. Ellendula {R. Ellendula Dblpjgxcede}; M. Kamali {M. Kamali Dblpeixcgeg}; S. Tiwari {S. Tiwari Dblpcbxehag}
+Simulation of a state prison population | Richard A. McBride {Richard A. McBride Dblpdfxefaa}; Douglas R. Goodman {Douglas R. Goodman Dblpfcxgjab}; Steve Feimer {Steve Feimer Dblphcxgge}
+Design and analysis of fractals in an individual computing environment | Ka-Wing Wong {Ka-Wing Wong Dblphcxbgfd}; Jimmy Pack {Jimmy Pack Dblpdaxdedj}
+A study of two frameworks for quality software process | Hossein Saiedian {Hossein Saiedian Dblpsxhosseinsaiedian}; Laura M. McClanahan {Laura M. McClanahan Dblpdjxeegg}
+@session Neuro-Fuzzy Models for Fuzzy | 
+Cough detection using fuzzy classification | Peter A. Stegmaier-Stracca {Peter A. Stegmaier-Stracca Dblpcexcefa}; Nadine N. Tschichold-Gürman {Nadine N. Tschichold-Gürman Dblpcixdjci}
+A sub Bayesian nearest prototype neural network with fuzzy interpretability for diagnosis problems | Saman K. Halgamuge {Saman K. Halgamuge Dblpddxjgc}; Christoph Grimm {Christoph Grimm Dblphjxgajcyb}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Fuzzy input coding for an artificial neural--network modelling visual speech movements | Hans-Heinrich Bothe {Hans-Heinrich Bothe Dblpahxghie}
+Fuzzy signals in control loops | Rainer Palm {Rainer Palm Dblpbjxfcfg}
+@session Generation and Implementation of Fuzzy Rule Based Systems | 
+NEFCLASSmdash;a neuro-fuzzy approach for the classification of data | Detlef D. Nauck {Detlef D. Nauck Dblpnxdetlefdnauck}; Rudolf Kruse {Rudolf Kruse Dblpkxrudolfkruse}
+Generation and improvement of fuzzy classifiers with incremental learning using fuzzy RuleNet | Nadine N. Tschichold-Gürman {Nadine N. Tschichold-Gürman Dblpcixdjci}
+Intelligent hybrid systems for financial decision making | Suran Goonatilake {Suran Goonatilake Dblpdaxgcic}
+Design of a VLSI very high speed reconfigurable digital fuzzy processor | Enzo Gandolfi {Enzo Gandolfi Dblpjexejgd}; Alessandro Gabrielli {Alessandro Gabrielli Dblpcfxbeig}; Massimo Masetti {Massimo Masetti Dblpejxddga}; Marco Russo {Marco Russo Dblphhxgej}
+@session Fuzzy Information Management | 
+New methods for relevance feedback: improving information retrieval performance | Paul V. Biron {Paul V. Biron Dblpedxbhff}; Donald H. Kraft {Donald H. Kraft Dblpkxdonaldhkraft}
+Quantified statements in a flexible relational query language | Patrick Bosc {Patrick Bosc Dblpdfxbccj}; Ludovic Liétard {Ludovic Liétard Dblpjcxgeai}; Olivier Pivert {Olivier Pivert Dblpaixfef}
+A dynamical model for reaching consensus in group decision making | Mario Fedrizzi {Mario Fedrizzi Dblpfixgcbh}; Michele Fedrizzi {Michele Fedrizzi Dblpfaxeee}; Ricardo A. Marques Pereira {Ricardo A. Marques Pereira Dblpfixbahjd}; Alessandro Zorat {Alessandro Zorat Dblpzxazorat}
+Fuzzy databases in the new era | Bill P. Buckles {Bill P. Buckles Dblpbxbillpbuckles}; Frederick E. Petry {Frederick E. Petry Dblpcdxdhjd}
+Fuzzy behaviour and relationships in a fuzzy OODB-model | Nancy Van Gyseghem {Nancy Van Gyseghem Dblpeaxhce}; Rita M. M. De Caluwe {Rita M. M. De Caluwe Dblpgbxedbc}
+Pattern-based retrieval in a fuzzy object oriented data base | Dario Lucarella {Dario Lucarella Dblpfixdeab}; Gloria Bordogna {Gloria Bordogna Dblphexjhi}; Gabriella Pasi {Gabriella Pasi Dblpcgxeghc}
+@session Fuzzy Applications | 
+A fuzzy approach to co-design system partitioning | Vincenza Carchiolo {Vincenza Carchiolo Dblphbxcfa}; Michele Malgeri {Michele Malgeri Dblpcfxjhb}
+Design of an adaptive control system for DC servo motor | F. Remy {F. Remy Dblphcxdehc}; Manfred Weck {Manfred Weck Dblpjhxfbdg}
+Implementation of fuzzy logic and neural networks control algorithm using a digital signal processing chip | Kishan Kumar Kumbla {Kishan Kumar Kumbla Dblpcfxccbd}; Mohammad Jamshidi {Mohammad Jamshidi Dblpjfxedgc}; Jorge Benitez-Read {Jorge Benitez-Read Dblpcdxbgja}
+Video printing and fuzzy control | Ali Asgharzadeh {Ali Asgharzadeh Dblpjaxddig}; Mohammad Jamshidi {Mohammad Jamshidi Dblpjfxedgc}
+An image processing approach using fuzzy topology | Paul C. Smits {Paul C. Smits Dblpeexbaii}; D. del Bianco {D. del Bianco Dblpcjxgdci}; A. Sericano {A. Sericano Dblpgaxcfga}; Silvana G. Dellepiane {Silvana G. Dellepiane Dblpicxbdja}
+Development of objective functions for soft computing in medical applications | Madjid Fathi {Madjid Fathi Dblpeixegei}; Christopher Tresp {Christopher Tresp Dblpfgxcceb}; K. Holte {K. Holte Dblpgdxgbbi}; Jens Hiltner {Jens Hiltner Dblpbhxjac}
+Detecting aneurysms in retinal images: fuzzy morphology vs. conventional methods | Yannis A. Tolias {Yannis A. Tolias Dblpedxegad}; Ioannis B. Theocharis {Ioannis B. Theocharis Dblptxioannisbtheocharis}; Stavros M. Panas {Stavros M. Panas Dblpicxgfci}
+Fuzzy distances and image processing | Isabelle Bloch {Isabelle Bloch Dblpddxbggi}; Henri Maître {Henri Maître Dblpcfxedja}
+Multidimensional defuzzification - fast algorithms for the determination of crisp characteristic subsets | Thomas A. Runkler {Thomas A. Runkler Dblphgxegc}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Comparison of a heuristic method with a genetic algorithm for generation of compact rule based classifiers | Saman K. Halgamuge {Saman K. Halgamuge Dblpddxjgc}; Alain Brichard {Alain Brichard Dblpfixbgib}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Fuzzy spatial map representation for mobile robot navigation | Edward W. Tunstel {Edward W. Tunstel Dblpjexebh}
+Processing unexact information in a medical used multiparadigm system | Anne-Kathrin Kaeding {Anne-Kathrin Kaeding Dblpabxcdfc}; Th. Flor {Th. Flor Dblpjcxgcfh}
+Processing sets on a SIMD machine | Alberto Baudino {Alberto Baudino Dblpcexfiad}; Giancarlo Colla {Giancarlo Colla Dblpfdxefe}; Giuseppe Marino {Giuseppe Marino Dblpaexfbaf}; Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}
+@session Fuzzy Controllers | 
+Fuzzy genetic controllers for the autonomous rendezvous and docking problem | Vijayarangan Gopalan {Vijayarangan Gopalan Dblpgaxeifb}; Abdollah Homaifar {Abdollah Homaifar Dblpjbxiei}; M. Reza Salami {M. Reza Salami Dblpdgxeeje}; R. W. Dabney {R. W. Dabney Dblpbbxdbb}; Bijan Sayyarrodsari {Bijan Sayyarrodsari Dblpcexbjeg}
+Discovering multiple fuzzy models using the EFMCN algorithm | K. KrishnaKumar {K. KrishnaKumar Dblpbhxdhaa}; Antony Satyadas {Antony Satyadas Dblpbexgggd}
+Automatic thesaurus construction supporting fuzzy retrieval of reusable components | Ernesto Damiani {Ernesto Damiani Dblpdxedamiani}; Maria Grazia Fugini {Maria Grazia Fugini Dblpfxmariagraziafugini}
+Fuzzy routing control of service request messages in an individual computing environment | Ka-Wing Wong {Ka-Wing Wong Dblphcxbgfd}
+Fuzzy hierarchical control of distributed parameter systems: a case study on a heating slab | Mohammad R. Akbarzadeh-Totonchi {Mohammad R. Akbarzadeh-Totonchi Dblpaxmohammadrakbarzadehtotonchi}; Mohammad Jamshidi {Mohammad Jamshidi Dblpjfxedgc}; Peter Dorato {Peter Dorato Dblpghxgbh}

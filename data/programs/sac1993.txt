@@ -1,0 +1,117 @@
+# SAC 1993
+# source: https://dblp.org/db/conf/sac/ (tracks as headed on the dblp page of 1993)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
+# GAP: no tracks or sessions (the proceedings list the papers only).
+# Left out: 0 records with no authors.
+Effect of the x2 Test on Construction of ID3 Decision Trees | Mayank Thakore {Mayank Thakore Dblphjxfhga}; Daniel C. St. Clair {Daniel C. St. Clair Dblpibxecdi}
+Prediction Capability of Neural Networks Trained by Monte-Carlo Paradigm | Ray R. Hashemi {Ray R. Hashemi Dblpgbxfggc}; Aslam H. Chowdhury {Aslam H. Chowdhury Dblpcjxcai}; Nancy L. Stafford {Nancy L. Stafford Dblphfxgabi}; John R. Talburt {John R. Talburt Dblpgbxfjia}
+Dynamic ID3: A Symbolic Learning Algorithm for Many-Valued Attribute Domains | Roger Gallion {Roger Gallion Dblpgcxfdfd}; Chaman L. Sabharwal {Chaman L. Sabharwal Dblpicxbjaa}; Daniel C. St. Clair {Daniel C. St. Clair Dblpibxecdi}; William E. Bond {William E. Bond Dblpbjxfij}
+Gnome View: A Tool for Visual Representation of Human Genome Data | Joanne E. Pelkey {Joanne E. Pelkey Dblpibxdjic}; Gregory S. Thomas {Gregory S. Thomas Dblpbhxefie}; David A. Thurman {David A. Thurman Dblpgbxbhii}; Victor B. Lorz {Victor B. Lorz Dblpjjxdjaf}; Richard J. Douthart {Richard J. Douthart Dblpgbxcja}
+The VAIDAK Medical Image Model Reconstruction Toolkit | Chandrajit L. Bajaj {Chandrajit L. Bajaj Dblpbxchandrajitlbajaj}; Malcolm C. Fields {Malcolm C. Fields Dblphgxghid}
+Distributed Design of Hip Prostheses with BHAUTIK | Chandrajit L. Bajaj {Chandrajit L. Bajaj Dblpbxchandrajitlbajaj}; Daniel Schikore {Daniel Schikore Dblpfexddfi}
+The Role of Analogy in Software Reuse | Mehdi T. Harandi {Mehdi T. Harandi Dblphxmehditharandi}
+Integration of Domain Analysis and Analogical Approach for Software Reuse | Chung-Horng Lung {Chung-Horng Lung Dblplxchunghornglung}; Joseph E. Urban {Joseph E. Urban Dblpuxjosepheurban}
+Object-Oriented Schema Extension and Abstraction | Walter L. Hürsch {Walter L. Hürsch Dblpdaxfefa}; Karl J. Lieberherr {Karl J. Lieberherr Dblplxkjlieberherr}; Sougata Mukherjea {Sougata Mukherjea Dblpmxsmukherjea}
+Method Reuse in Typed Object-Oriented Languages | Ryan Stansifer {Ryan Stansifer Dblpsxryanstansifer}; Dan Wetklow {Dan Wetklow Dblpaaxegji}
+Migration: A Model for Design by Modification | Rainer Brück {Rainer Brück Dblpfdxdicjyb}
+Parametrized Programming in LILEANNA | Will Tracz {Will Tracz Dblpcaxfdji}
+Automating the Re-Declaration of Unneeded Globals as Private | Amitava Datta {Amitava Datta Dblpiaxbaef}; Prabhaker Mateti {Prabhaker Mateti Dblpjjxdhdh}
+The Data Derivation Model: A Program Specification Technique That Improves Reusability | Hee Beng Kuan Tan {Hee Beng Kuan Tan Dblpddxfeii}; Tok Wang Ling {Tok Wang Ling Dblplxtokwangling}; Stan Jarzabek {Stan Jarzabek Dblpjxstanjarzabek}; Yin Seong Ho {Yin Seong Ho Dblpgcxjcd}
+Filtering Import: A Basic Mechanism for Reusability | Massimo Ancona {Massimo Ancona Dblpaxmancona}; Paola Nieddu {Paola Nieddu Dblpjfxbbid}
+LibGA: A User-Friendly Workbench for Order-Based Genetic Algorithm Research | Arthur L. Corcoran {Arthur L. Corcoran Dblpiexje}; Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+Manipulating Subpopulations of Feasible and Infeasible Solutions in Genetic Algorithms | D. Ansa Sekharan {D. Ansa Sekharan Dblpgbxfddf}; Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+The Hamming Metric in Genetic Algorithms and Its Application to Two Network Problems | William G. Frederick {William G. Frederick Dblpjaxbbgj}; Robert L. Sedlmeyer {Robert L. Sedlmeyer Dblpbfxdhgb}; Curt M. White {Curt M. White Dblpdfxgcbh}
+Dynamic Trajectory Routing Using an Adaptive Search Method | Sam R. Thangiah {Sam R. Thangiah Dblpejxddji}; Kendall E. Nygard {Kendall E. Nygard Dblpcaxeh}
+An Efficient Storage Scheme for Aligned Genetic Sequences | Yi-Wen Guu {Yi-Wen Guu Dblpjjxecfh}; Shankar Subramaniam {Shankar Subramaniam Dblpsxssubramaniam}
+The Effect of Population Structure on the Rate of Convergence of Genetic Algorithms | Po Hsiang Chu {Po Hsiang Chu Dblphfxbaad}; Susan A. Dudley {Susan A. Dudley Dblpihxfede}
+Linear Discriminant Analysis Using Genetic Algorithms | Aaron H. Konstam {Aaron H. Konstam Dblpbcxbdhe}
+Minimal Cost Set Covering Using Probabilistic Methods | Sandip Sen {Sandip Sen Dblpbjxbaae}
+Parallelization and Analysis of a Linear Adaptive Filtering Algorithm | Richard K. Acree {Richard K. Acree Dblpfaxgjic}; David T. Croley {David T. Croley Dblpebxjic}; Nasr Ullah {Nasr Ullah Dblpddxceji}; Mario J. Gonzalez {Mario J. Gonzalez Dblpifxgfjf}; Darioush M. Samani {Darioush M. Samani Dblpeaxefdb}
+A Hybrid of Neural Net and Branch and Bound Techniques for Seismic Horizon Tracking | Jay Veezhinathan {Jay Veezhinathan Dblpidxcjig}; Frank Kemp {Frank Kemp Dblphjxdcch}; Jody Threet {Jody Threet Dblpiaxbcg}
+Dynamic Programming in a Pure Functional Language | Rachel Harrison {Rachel Harrison Dblpahxeech}; Celia A. Glass {Celia A. Glass Dblpggxgjca}
+Dynamic Sets and Their Application in VDM | Shaoying Liu {Shaoying Liu Dblpjjxeggh}; John A. McDermid {John A. McDermid Dblpaexbhhh}
+A Verification Helper for Task Specifications | William J. Hankley {William J. Hankley Dblpjbxbcgg}; Peikun Tsai {Peikun Tsai Dblpgdxffd}
+An Empirical Study of Three Common Software Complexity Measures | Michael B. O'Neal {Michael B. O'Neal Dblpjjxefce}
+A Hierarchical Structure for Fault Tolerant Reactive Programs | Andrea Clematis {Andrea Clematis Dblpahxeifc}; Vittoria Gianuzzi {Vittoria Gianuzzi Dblpgxvittoriagianuzzi}
+A Linkage Analyzer for Process Management | Alan T. Yaung {Alan T. Yaung Dblpcfxdahd}
+Comparing and Assessing Programming Languages: Basis for a Qualitative Methodology | Jarallah AlGhamdi {Jarallah AlGhamdi Dblpiixcihb}; Joseph E. Urban {Joseph E. Urban Dblpuxjosepheurban}
+Syntax-Directed Editing Environments: Issues and Features | Amir A. Khwaja {Amir A. Khwaja Dblpfbxecbf}; Joseph E. Urban {Joseph E. Urban Dblpuxjosepheurban}
+Development and Analysis of a Wide Area Multimedia Information System | Martin Hitz {Martin Hitz Dblpfcxgfhg}; Hannes Werthner {Hannes Werthner Dblpjbxdffb}
+Benchmarking Automated Solution Generators for the Crozzle | Jo Spring {Jo Spring Dblpjfxcbgc}
+A Hybrid Genetic Algorithm for an NP-Complete Problem with an Expensive Evaluation Function | Richard Rankin {Richard Rankin Dblphjxfgdh}; Ralph W. Wilkerson {Ralph W. Wilkerson Dblpcbxfecj}; Geoff Harris {Geoff Harris Dblpajxgbf}; Jo Spring {Jo Spring Dblpjfxcbgc}
+Basic Blocks in Unconstrained Crossword Puzzles | Geoff Harris {Geoff Harris Dblpajxgbf}; John J. H. Forster {John J. H. Forster Dblphgxdgb}; Richard Rankin {Richard Rankin Dblphjxfgdh}
+A Genetic-Algorithm Approach to Solving Crossword Puzzles | Titus D. M. Purdin {Titus D. M. Purdin Dblpbcxgeic}; Geoff Harris {Geoff Harris Dblpajxgbf}
+Distributed Search for Cooperative Applications | Michael A. Bauer {Michael A. Bauer Dblpbxmichaelabauer}; Richard A. McBride {Richard A. McBride Dblpdfxefaa}; J. Michael Bennett {J. Michael Bennett Dblpcexehbj}
+Construction of a Fault-Tolerant Distributed Tuple-Space | Lewis I. Patterson {Lewis I. Patterson Dblpdaxfbbb}; Richard S. Turner {Richard S. Turner Dblpggxje}; Robert M. Hyatt {Robert M. Hyatt Dblpaaxbhjf}
+Asynchronous Organizations for Multi-Algorithm Problems | Pedro S. de Souza {Pedro S. de Souza Dblpgixbjdf}; Sarosh Talukdar {Sarosh Talukdar Dblptxsaroshtalukdar}
+Partitioning in X.500 | John Henshaw {John Henshaw Dblpjgxffce}; Michael A. Bauer {Michael A. Bauer Dblpbxmichaelabauer}
+An Object Calculus for Geographic Databases | Eliseo Clementini {E. Clementini Dblpijxeich}; Paolino Di Felice {P. Di Felice Dblpgcxccjb}
+Scibase: An Object-Oriented Scientific Database for Cell Physiology Research | Yi-Wen Guu {Yi-Wen Guu Dblpjjxecfh}; Geneva G. Belford {Geneva G. Belford Dblpfcxgeeb}
+InGRAPH: Graphical Interface for a Fully Object-Oriented Database System | Xuequn Wu {Xuequn Wu Dblpfixdfdd}; Guido Dinkhoff {Guido Dinkhoff Dblpcjxfiii}
+The Hybrid Object-Relational Architecture (HORA): An Integration of Object-Oriented and Relational Technology | Jeff Sutherland {Jeff Sutherland Dblpbfxjbc}; Matthew Pope {Matthew Pope Dblpajxfjfa}; Ken Rugg {Ken Rugg Dblpebxch}
+GELEM (Version 1.1): A Multilingual Lexicons Management Systems | Pierre Losco {Pierre Losco Dblpbjxgcgd}; Hassane Chelyah {Hassane Chelyah Dblpeixbhbj}; Moncef Mlouka {Moncef Mlouka Dblpdgxdbee}
+Automatic Logical Navigation for Relational Databases | Paul E. Reimers {Paul E. Reimers Dblpcbxbeig}; Soon Myoung Chung {Soon Myoung Chung Dblpcxsoonmyoungchung}
+An Integrated Solution for Managing Replicated Data in Distributed Systems | Panduranga Rao Adusumilli {Panduranga Rao Adusumilli Dblpjhxdeab}; Lawrence J. Osborne {L.J. Osborne Dblphaxdifb}
+On the Automation of Physical Database Design | Sunil Choenni {Sunil Choenni Dblphhxeafe}; Henk M. Blanken {Henk M. Blanken Dblpdcxgcaf}; Thiel Chang {Thiel Chang Dblpagxghci}
+Double- and Triple-Step Incremental Linear Interpolation | Phil Graham {Phil Graham Dblpgfxecgdyc}; S. Sitharama Iyengar {S. Sitharama Iyengar Dblpixssitharamaiyengar}
+Generalized Bidirectional Associative Memories for Image Processing | Arun D. Kulkarni {A.D. Kulkarni Dblpibxgeib}; Iraj Yazdanpanahi {Iraj Yazdanpanahi Dblpcexfdae}
+Algorithms for Visibility Computation on Digital Terrain Models | Leila De Floriani {Leila De Floriani Dblpfxldfloriani}; Paola Magillo {Paola Magillo Dblpmxpaolamagillo}
+Error Free Incremental Construction of Voronoi Diagrams in the Plane | Gary A. Hyslop {Gary A. Hyslop Dblpfhxeihc}; Edmund A. Lamagna {Edmund A. Lamagna Dblpghxeadd}
+An Intelligent Approach to Discrete Sampling of Parametric Curves | Chaman L. Sabharwal {Chaman L. Sabharwal Dblpicxbjaa}
+Recovering 3D Image Parameters from Corresponding Two 2D Images | Chaman L. Sabharwal {Chaman L. Sabharwal Dblpicxbjaa}
+Cheyenne to LEIM/TMM: From Research Vision to Product Reality | George H. Collier {George H. Collier Dblpfixficj}; Laurie Miller {Laurie Miller Dblpebxbded}; Eric Sigman {Eric Sigman Dblpddxgfha}
+The Design of an Object-Oriented Collaborative Spreadsheet with Version Control and History Management | David A. Fuller {David A. Fuller Dblpijxfjhcyb}; Sergio T. Mujica {Sergio T. Mujica Dblpaaxdghc}; José A. Pino {José A. Pino Dblpeexgbai}
+Applying Object-Oriented Design to Finite Element Programming | Jun Lu {Jun Lu Dblpffxggg}; Donald White {Donald White Dblpcjxfjjd}; Wai-Fah Chen {Wai-Fah Chen Dblpigxdaga}
+Object-Oriented Modeling of the Extended Application Layer Structure | Adrian Tang {Adrian Tang Dblpgixfeceyb}; Wei Wei {Wei Wei Dblpcexebaf}
+An Object Oriented Application/Programmer Interface for Network Programming | Jennifer Howell {Jennifer Howell Dblpefxdbii}; Ming Shu {Ming Shu Dblphbxffgf}; Robert Wohlfarth {Robert Wohlfarth Dblpeexcea}
+A Class Library Management System for Object-Oriented Programming | Kek Wee Ng {Kek Wee Ng Dblpchxhbi}; Jian Ma {Jian Ma Dblpcgxeihayi}; Gi-Moon Nam {Gi-Moon Nam Dblpecxcic}
+Dynamic Selection and Reuse of Implementations in the Object-Oriented Programming Paradigm | H. M. Al-Haddad {H. M. Al-Haddad Dblphcxfgac}; K. M. George {K. M. George Dblpbjxbbed}; Thomas Gersten {Thomas Gersten Dblpbixecbi}
+To Approach an Intelligent System in Coping with an Aspect of Complexity of Water Management | Y. Liu {Y. Liu Dblpijxgeff}
+Graphs as a Language to Describe Learning System Concepts | D. I. Kountanis {D. I. Kountanis Dblpcgxehaj}; E. Sambasivam {E. Sambasivam Dblpdgxeaif}
+Knowledge Acquisition and Retrieval Based on Conceptual Graphs | Gi-Chul Yang {Gi-Chul Yang Dblpcdxdcjj}; Jonathan Oh {Jonathan Oh Dblpbcxgbdh}
+A Symbolic Simulation Model of the Organization of Human Procedural Knowledge | Kim Trans {Kim Trans Dblpicxgafj}
+Using a High Level Knowledge Representation for Expert Systems Knowledge Acquisition and Prototyping | José-Luis Aguirre {José-Luis Aguirre Dblpgjxbfei}; Olivia Barron {Olivia Barron Dblphcxcbdj}; Ramón F. Brena {Ramón F. Brena Dblpfexdeei}; Maria-Nelly Garcia {Maria-Nelly Garcia Dblpgbxgba}
+Use of Object-Oriented Structures to Represent Knowledge in Expert Systems | Gerard Chew {Gerard Chew Dblphfxfcgd}; Moti Schneider {Moti Schneider Dblpdfxfdeb}; Abraham Kandel {Abraham Kandel Dblpgdxgbc}
+Qualitative Simulation: A Feedback Control System | Angel Syang {Angel Syang Dblpaexfgig}; Yichiang Syang {Yichiang Syang Dblphdxcbfe}
+Expert Systems for Economic/Business Forecasting | Eliahu Shnaider {Eliahu Shnaider Dblpahxgbje}; P. Hurtado {P. Hurtado Dblpghxggb}; Moti Schneider {Moti Schneider Dblpdfxfdeb}
+On the Performance of a Direct Parallel Method for Solving Separable Elliptic Equations Based on Block Cyclic Reduction | Kevin Kelleher {Kevin Kelleher Dblpjbxgefd}; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}; Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}
+Computation of Singular Value Decomposition on Arrays with Pipelined Optical Buses | Yi Pan {Yi Pan Dblpegxhaciyb}; Mounir Hamdi {Mounir Hamdi Dblpdixgicd}
+Implementing Progress Indicators for Recursive Algorithms | Dave A. Berque {Dave A. Berque Dblpbxdaberque}; Mark K. Goldberg {Mark K. Goldberg Dblpgxmarkkgoldberg}; Jeffrey A. Edmonds {Jeffrey A. Edmonds Dblpecxgcij}
+Packet Delay Prediction in Datagram Mesh Systems | Zhizhang Shen {Zhizhang Shen Dblpagxdcgb}; Peter G. Drexel {Peter G. Drexel Dblpffxdbid}; Liam Urbach {Liam Urbach Dblpiexfjfd}
+Distributive Join Algorithm for Shared-Memory Multiprocessors | Soon Myoung Chung {Soon Myoung Chung Dblpcxsoonmyoungchung}; Jaerheen Yang {Jaerheen Yang Dblpdfxfdfg}
+Parallel Global Adaptive Integration and Dynamic Load Balancing on Loosely Coupled Systems | Ignatios Vakalis {Ignatios Vakalis Dblpfexijg}; Elise de Doncker {Elise de Doncker Dblphfxbcbb}
+Load Balancing Techniques for Dynamic Programming Algorithms on Hypercube Multiprocessors | Steve A. Strate {S.A. Strate Dblpabxeije}; Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+A Parallelized Search Strategy for Solving a Multicriteria Aircraft Routing Problem | James J. Grimm {James J. Grimm Dblpabxfdch}; Gary B. Lamont {Gary B. Lamont Dblpihxfebb}; Andrew J. Terzuoli {Andrew J. Terzuoli Dblpdgxejbj}
+A Versatile Module System for Prolog Mapped to Flat Prolog | Isambo Karali {Isambo Karali Dblpkxisambokarali}; Evangelos Pelecanos {Evangelos Pelecanos Dblpbjxbhdd}; Constantin Halatsis {Constantin Halatsis Dblphxchalatsis}
+A Probabilistic Model for Natural Language Understanding | Michael Atherton {Michael Atherton Dblpjjxgghc}; Debra A. Lelewer {Debra A. Lelewer Dblpcexgbi}
+Stream Driven Query Processing in a Database | Nicholas C. K. Phillips {Nicholas C. K. Phillips Dblpaixfdjj}
+Ushell: An Environment for Introduction to Logic Programming | L. Ümit Yalçinalp {L. Ümit Yalçinalp Dblpidxfgjj}
+Finding Fixed Point Combinators Using Prolog | Richard Rankin {Richard Rankin Dblphjxfgdh}; Ralph W. Wilkerson {Ralph W. Wilkerson Dblpcbxfecj}
+Program Transformation for the Longest Upsequence Set Problem | Haklin Kim {Haklin Kim Dblpccxdcaj}
+"Dynamic" Inferencing with Generalized Resolution | Gordon Beavers {Gordon Beavers Dblpeexbigh}; Hal Berghel {Hal Berghel Dblpbxhalberghel}
+A PC-Controlled Data Acquisition System for Transabdominal Recording of Cardiac Activity in the Human Fetus | Donna M. Mooney {Donna M. Mooney Dblpbdxcgfh}; Lynn J. Groome {Lynn J. Groome Dblpccxhjj}; J. Doug Wilson {J. Doug Wilson Dblpiaxdjfj}; Dennis L. Stearns {Dennis L. Stearns Dblpfdxgfcb}; Lynn S. Bentz {Lynn S. Bentz Dblpaexbjj}
+Histogram Editing for Semi-Quantitative Data Input in Interactive Simulations | R. Ron Goforth {R. Ron Goforth Dblpjbxddii}
+Distributing Molecular Biology Information: Gopher, WAIS and the University of Houston Gene-Server | Edward S. Chen {Edward S. Chen Dblpjfxeefi}; Daniel B. Davison {Daniel B. Davison Dblpagxecad}
+An Object-Oriented Genetics Information System | Elizabeth Shoop {Elizabeth Shoop Dblpiixbhah}; Jaideep Srivastava {Jaideep Srivastava Dblpsxjaideepsrivastava}; Paul Bieganski {Paul Bieganski Dblpcaxbafd}; John Riedl {John Riedl Dblprxjriedl}; Ernest Retzel {Ernest Retzel Dblprxernestfretzel}
+ADAMS: An Object-Oriented System for Epidemiological Data Manipulation | Leonardo Meo-Evoli {Leonardo Meo-Evoli Dblpfhxchb}; Enrico Nardelli {Enrico Nardelli Dblpnxenriconardelli}; Domenico M. Pisanelli {Domenico M. Pisanelli Dblpbjxeiid}; Fabrizio L. Ricci {Fabrizio L. Ricci Dblpbbxgjaf}
+An Intelligent Video Pattern Generator for Use in Ophthalmology | Mohammad S. Obaidat {Mohammad S. Obaidat Dblpjbxciic}; D. S. Abu-Saymeh {D. S. Abu-Saymeh Dblpbcexdjeb}
+A Model for Studying Ambiguity in SGML Element Declarations | R. W. Matzen {R. W. Matzen Dblpgdxdgbc}; K. M. George {K. M. George Dblpbjxbbed}; George E. Hedrick {George E. Hedrick Dblpecxgejc}
+Effect of Probabilistic Error Checking Procedures and Performability of Robust Objects | Ing-Ray Chen {Ing-Ray Chen Dblpcxingraychen}
+Computer-Based Derivation of Flux and Concentration Control Coefficients of Metabolic Control Theory | Arthur R. Schulz {Arthur R. Schulz Dblpahxeebg}
+Time-Space Optimal Convex Hull Algorithms | Hla Min {Hla Min Dblpfhxeiig}; Si-Qing Zheng {Si-Qing Zheng Dblpzxsiqingzheng}
+Sparse Hypercube-Like Interconnection Networks | Si-Qing Zheng {Si-Qing Zheng Dblpzxsiqingzheng}; Shahram Latifi {Shahram Latifi Dblplxshahramlatifi}; E. K. Park {E. K. Park Dblppxekpark}
+A Fast Algorithm for Generalized Network Location Problems | Dipti S. Joshi {Dipti S. Joshi Dblpedxcbjc}; Sridhar Radhakrishnan {Sridhar Radhakrishnan Dblphcxfhec}; Chandrasekheran Narayanan {Chandrasekheran Narayanan Dblpfaxgbeg}
+Centralized Packet Radio Network: A Communication Approach Suited for Data Collection in a Real-Time Flash Flood Prediction System | Manuel Jiménez-Cedeño {Manuel Jiménez-Cedeño Dblpgbxdcdc}; Ramón Vásquez-Espinosa {Ramón Vásquez-Espinosa Dblpggxdddc}
+OSI Group Communication Support for a Date Planning Application | William F. Millen {William F. Millen Dblpffxcjfa}
+Cluster Characterization in Information Retrieval | Sanjiv K. Bhatia {Sanjiv K. Bhatia Dblpdjxdfhf}; Jitender S. Deogun {Jitender S. Deogun Dblpdxjitendersdeogun}
+HypIR: A Hypertext-Based Approach to Information Retrieval | Fazli Can {Fazli Can Dblpcxfazlican}; Yuan-Ming Lee {Yuan-Ming Lee Dblphbxdch}
+Linguistico-Statistical Approach and Logics Applied in Documentary System | Omar Larouk {Omar Larouk Dblpdfxggic}
+A Methodology for the Automatic Construction of a Hypertext for Information Retrieval | Maristella Agosti {Maristella Agosti Dblpaxmaristellaagosti}; Fabio Crestani {Fabio Crestani Dblpcxfabiocrestani}
+Analysis of Upper Bound in Valiant's Model for Learning Bounded CNF Expressions | Shankar Vaidyanathan {Shankar Vaidyanathan Dblpidxbchg}; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}
+Segmentation of Merged Characters by Neural Networks and Shortest-Path | Jin Wang {Jin Wang Dblpjcxbdhf}; Jack S. N. Jean {Jack S. N. Jean Dblpjxjacksnjean}
+3-Dimensional Reconstruction by Silhouettes to Construct Training Patterns for Neural Networks | Thorsten Brendel {Thorsten Brendel Dblpeexgdec}; Jens Burkert {Jens Burkert Dblpbdxcajc}
+On Concurrent Execution of Information Systems Applications | Dalia Motzkin {Dalia Motzkin Dblpdhxgaja}; E. Jarrett {E. Jarrett Dblphhxbjjj}; D. Hager {D. Hager Dblpccxfiib}; Mark C. Kerstetter {Mark C. Kerstetter Dblpfbxbije}
+Strategic Sourcing for Information Processing Functions | Louis A. Le Blanc {Louis A. Le Blanc Dblphaxdjac}
+An Integrated Optimal Task Assignment Policy | Sub Ramakrishnan {Sub Ramakrishnan Dblpggxedbj}; Larry A. Dunning {Larry A. Dunning Dblpcbxcidg}; Thomas Nitsch {Thomas Nitsch Dblpicxbbig}
+The Real-Time Producer/Consumer Paradigm: A Paradigm for the Construction of Efficient, Predictable Real-Time Systems | Kevin Jeffay {Kevin Jeffay Dblpjxkevinjeffay}
