@@ -4,6 +4,8 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2023/keynote.html and tutorial_program.html (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
 @session Artificial Intelligence and Agents: AIED - Artificial Intelligence for Education Track | 
 EdGCon: Auto-assigner of Iconicity Ratings Grounded by Lexical Properties to Aid in Generation of Technical Gestures | Sameena Hossain {Sameena Hossain Dblpcgixiijb}; Payal Kamboj {Payal Kamboj Dblpdeixiijc}; Aranyak Maity {Aranyak Maity Dblpcffxigae}; Tamiko Azuma {Tamiko Azuma Dblpbihxcgad}; Ayan Banerjee {Ayan Banerjee Dblpigxcdaeyb}; Sandeep K. S. Gupta {Sandeep K. S. Gupta Dblpgxsandeepksgupta}
 Image4Assess: Automatic learning processes recognition using image processing | Hsin-Yu Lee {Hsin-Yu Lee Dblpcdfxbcbc}; Maral Hooshyar {Maral Hooshyar Dblpdfbxgdea}; Chia-Ju Lin {Chia-Ju Lin Dblpafxfafd}; Wei-Sheng Wang {Wei-Sheng Wang Dblpbcgxgdhi}; Yueh-Min Huang {Yueh-Min Huang Dblpcixgifa}
@@ -298,3 +300,11 @@ Weighted Neural Collaborative Filtering: Deep Implicit Recommendation with Weigh
 Million.js: A Fast Compiler-Augmented Virtual DOM for the Web | Aiden Bai {Aiden Bai Dblpdbexfhjd}
 Semantic-based Adaptation of Quality of Experience in Web Multimedia Streams | Giuseppe Loseto {Giuseppe Loseto Dblphjxijcc}; Floriano Scioscia {Floriano Scioscia Dblpcixbhdh}; Michele Ruta {Michele Ruta Dblpbexgiga}; Filippo Gramegna {Filippo Gramegna Dblpbbhxieec}; Ivano Bilenchi {Ivano Bilenchi Dblpbjfxgdgc}
 @poster Proxy-based Web Prefetching Exploiting Long Short-Term Memory | Jiwoong Won {Jiwoong Won Dblpbgixgeae}; Wenbo Zou {Wenbo Zou Dblpcfcxbaee}; Jemin Ahn {Jemin Ahn Dblpcfcxbafb}; Jiseoup Lim {Jiseoup Lim Dblpdfbxgafh}; Gun-Woo Kim {Gun-Woo Kim Dblphdxbddc}; Kyungtae Kang {Kyungtae Kang Dblpigxehbb}
+@session Keynotes | 
+@keynote Metaverse that Matters | Ted Chang {Ted Chang Dblpfexbadaa}
+@keynote AI-assisted Coding Changes Software Development Profoundly | Pekka Abrahamsson {Pekka Abrahamsson Dblphbxfiaj}
+@session Tutorials | 
+@talk Interaction Design for Behaviour Change | Farhat-ul-Ain {Farhat-ul-Ain Dblpdccxfiie}
+@talk Microservice API Pattern Detection with Call Graphs | Alexander Bakhtin {Alexander Bakhtin Dblpbdhxjebj}; Davide Taibi {Davide Taibi Dblpgixhdcyb}
+@talk Safe and Certifiable Software Design for Trustworthy AI Enabled Cyber-Physical Systems | Sandeep K. S. Gupta {Sandeep K. S. Gupta Dblpgxsandeepksgupta}; Ayan Banerjee {Ayan Banerjee Dblpigxcdaeyb}; Imane Lamrani {Imane Lamrani Dblpccdxggdd}
+@talk Microservice-Based System Visualization Methodology | Tomas Cerny {Tomas Cerny Dblpbhxijjf}; Patrick Harris; Mia Gortney {Mia E. Gortney Dblpdddxjghf}; Amr S. Abdelfattah {Amr S. Abdelfattah Dblpdbbxiifg}

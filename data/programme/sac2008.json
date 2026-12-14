@@ -1,0 +1,80 @@
+{
+ "year": 2008,
+ "source": "https://www.sigapp.org/sac/sac2008/keynotes08.htm and tutorials08.htm",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Cognitive, Robotic, and Social Prostheses: New Approaches for Augmenting Human Capabilities",
+     "authors": [
+      "Jeffrey M. Bradshaw {Jeffrey M. Bradshaw Dblpbxjeffreymbradshaw}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Near Space-Optimal Perfect Hashing Algorithms",
+     "authors": [
+      "Nivio Ziviani {Nivio Ziviani Dblpzxnziviani}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "The Energy Role in the Design of Applications for Wireless Sensor Networks",
+     "authors": [
+      "Raquel A. F. Mini {Raquel A. F. Mini Dblpfjxdhbj}",
+      "Antonio A. F. Loureiro {Antonio Alfredo Ferreira Loureiro Dblplxantonioalfredoferreiraloureiro}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Virtual Instructors in Mixed Reality Environments",
+     "authors": [
+      "Jayfus T. Doswell {Jayfus T. Doswell Dblpbgxehe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Model-Driven Architecture: Core Technologies, Models and Application",
+     "authors": [
+      "Luís Ferreira Pires {Luís Ferreira Pires Dblppxluisferreirapires}",
+      "Marten van Sinderen {Marten van Sinderen Dblpsxmartenvansinderen}",
+      "João Paulo A. Almeida {João Paulo A. Almeida Dblpjbxdeai}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Database Replication and Clustering",
+     "authors": [
+      "Rui Oliveira {Rui Oliveira Dblpebxdgdeyb}",
+      "Luís Rodrigues {Luís Rodrigues Dblprxlrodrigues}",
+      "José Pereira {José Pereira Dblpdjxcagj}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxjeffreymbradshaw": "b/JeffreyMBradshaw",
+  "Dblpzxnziviani": "z/NZiviani",
+  "Dblpfjxdhbj": "59/3719",
+  "Dblplxantonioalfredoferreiraloureiro": "l/AntonioAlfredoFerreiraLoureiro",
+  "Dblpbgxehe": "16/474",
+  "Dblppxluisferreirapires": "p/LuisFerreiraPires",
+  "Dblpsxmartenvansinderen": "s/MartenvanSinderen",
+  "Dblpjbxdeai": "91/3408",
+  "Dblpebxdgdeyb": "41/3634-1",
+  "Dblprxlrodrigues": "r/LRodrigues",
+  "Dblpdjxcagj": "39/2069"
+ }
+}

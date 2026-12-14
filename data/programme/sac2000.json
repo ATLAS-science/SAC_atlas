@@ -1,0 +1,77 @@
+{
+ "year": 2000,
+ "source": "https://www.sigapp.org/sac/sac2000/ (index, keynote.html, finalprogramme.html)",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Rethinking the Software Process",
+     "authors": [
+      "Carlo Ghezzi {Carlo Ghezzi Dblpgxcarloghezzi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "ACM/IEEE CS Computing Curriculum CC-2001",
+     "authors": [
+      "Pradip K. Srimani {Pradip K. Srimani Dblpsxpradipksrimani} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Design and Analysis of Real-Time and Multimedia Communication Systems",
+     "authors": [
+      "Albert M. K. Cheng {Albert M. K. Cheng Dblpcxamkcheng}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Bulk Synchronous Parallelism in Practice",
+     "authors": [
+      "David B. Skillicorn {David B. Skillicorn Dblpsxdavidbskillicorn}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Human-Centered Electronic Commerce",
+     "authors": [
+      "Rajiv Khosla {Rajiv Khosla Dblpgaxii}",
+      "Ernesto Damiani {Ernesto Damiani Dblpdxedamiani}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Self-Stabilization: A New Paradigm for Fault Tolerance in Distributed Systems and Algorithms",
+     "authors": [
+      "Pradip K. Srimani {Pradip K. Srimani Dblpsxpradipksrimani}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgxcarloghezzi": "g/CarloGhezzi",
+  "Dblpsxpradipksrimani": "s/PradipKSrimani",
+  "Dblpcxamkcheng": "c/AMKCheng",
+  "Dblpsxdavidbskillicorn": "s/DavidBSkillicorn",
+  "Dblpgaxii": "60/88",
+  "Dblpdxedamiani": "d/EDamiani"
+ }
+}

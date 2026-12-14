@@ -1,0 +1,31 @@
+{
+ "year": 2009,
+ "source": "https://www.sigapp.org/sac/sac2009/keynotes09.htm and tutorials09.htm",
+ "read": "2026-12-14",
+ "note": "No tutorials this year.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Computational Aspects and Algorithms for Dynamic Spectrum Allocation",
+     "authors": [
+      "Vahid Tarokh {Vahid Tarokh Dblpbfxcacg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Astronomy in Hawaii: Exploring Our Universe with the Largest Telescopes in the World",
+     "authors": [
+      "Rolf-Peter Kudritzki"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbfxcacg": "15/2026"
+ }
+}

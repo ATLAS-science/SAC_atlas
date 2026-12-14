@@ -4,6 +4,8 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 1 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2019/keynote.html and tutorial_program.html (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
 @session AI and agents: BIO - Bioinformatics track | 
 An insight into biological datamining based on rarity and correlation as constraints | Souad Bouasker {Souad Bouasker Dblpfgxbafef}; Sadok Ben Yahia {Sadok Ben Yahia Dblpcaxgeah}; Gayo Diallo {Gayo Diallo Dblpchxceih}
 Drug target discovery using knowledge graph embeddings | Sameh K. Mohamed {Sameh K. Mohamed Dblpcabxadge}; Aayah Nounu {Aayah Nounu Dblpcdjxihae}; Vít Novácek {Vít Novácek Dblphjxbcae}
@@ -447,3 +449,11 @@ AwaitViz: a visualizer of JavaScript's async/await execution order | Ena Tominag
 Context-aware recommendations via sequential predictions | Yong Zheng {Yong Zheng Dblpjhxigdayb}; Alisha Anna Jose {Alisha Anna Jose Dblpcdjxigde}
 Utility-based multi-criteria recommender systems | Yong Zheng {Yong Zheng Dblpjhxigdayb}
 Computational thinking with the web crowd using CodeMapper | Patrick Vanvorce {Patrick Vanvorce Dblpcdaxdjce}; Hasan M. Jamil {Hasan M. Jamil Dblpjxhasanmjamil}
+@session Keynotes | 
+@keynote Deep Learning for the Processing of Hyperspectral Data: Over a Decade of History | Jocelyn Chanussot {Jocelyn Chanussot Dblpjhxcibg}
+@keynote Data Driven Character Simulation | Yiorgos L. Chrysanthou {Yiorgos Chrysanthou Dblpgdxddhe}
+@session Tutorials | 
+@talk Verification of Business Process Models using Semantic Specifications | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}
+@talk Architecting Software-Intensive Systems on the Internet-of-Things with SysADL | Flavio Oquendo {Flávio Oquendo Dblpdcxbfd}
+@talk Formal Verification for an Internet of Secured Things | Allan Blanchard {Allan Blanchard Dblpbgcxdjed}; Nikolai Kosmatov {Nikolai Kosmatov Dblpjixdieh}; Frédéric Loulergue {Frédéric Loulergue Dblplxfredericloulergue}
+@talk Specifying Requirements through Interaction Design | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}

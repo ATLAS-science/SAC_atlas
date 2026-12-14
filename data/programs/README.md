@@ -47,3 +47,19 @@ dblp person id written in letters (digits 0-9 -> a-j, "/" -> x, "-" -> y). So tw
 with one name (dblp: "Gang Li 0015", "Gang Li 0001") stay two circles, and one person whose
 name is printed in two ways stays one circle.
 
+
+## SAC: keynotes, tutorials and panels from the programmes
+
+dblp lists the papers of the proceedings only. The keynotes, invited talks, panels and tutorials of SAC 1990 and
+1995-2026 were read once from the programme pages on https://www.sigapp.org/sac/ (2001: the final programme, from
+its copy on https://web.archive.org/) and saved as `data/programme/sac<year>.json` (source and date inside).
+After `tools/import_dblp.py`, `tools/add_programme.py` adds them at the end of each file (sessions "Keynotes",
+"Invited talks", "Panels", "Tutorials"):
+
+- a keynote, invited talk or panel that the proceedings print is moved there from its track (shown once);
+  it keeps the title and names of the proceedings and gets the moderator and panelists of the programme;
+- a tutorial is a talk (`@talk`);
+- SAC 1988 and 1989 are not in dblp: their whole files (papers, sessions, chairs) are written from
+  `data/programme/sac1988.json` and `sac1989.json`, read from the scanned proceedings and programmes.
+
+Run: `python3 tools/import_dblp.py ... && python3 tools/add_programme.py`

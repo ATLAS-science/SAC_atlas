@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2013/keynotes13.htm and tutorials13.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 8 only in the programme
+#   Cancelled tutorials are left out.
 @session Artificial intelligence & agents, distributed systems, and information systems: advances in spatial and image-based information systems track | Richard Chbeir {Richard Chbeir Dblpcxrichardchbeir}; Mir Abolfazl Mostafavi {Mir Abolfazl Mostafavi Dblpmxmirabolfazlmostafavi}; Ki-Joune Li {Ki-Joune Li Dblpigxejie}; Kokou Yetongnon {Kokou Yetongnon Dblpchxdjfj}
 Spatial interpolation: an analytical comparison between kriging and RBF networks | Vinicius Sousa Fazio {Vinicius Sousa Fazio Dblpbcjxccdd}; Mauro Roisenberg {Mauro Roisenberg Dblpehxbcfb}
 Faster construction of ball-partitioning-based metric access methods | Jéssica Andressa de Souza {Jéssica Andressa de Souza Dblpbcjxcdbi}; Humberto Luiz Razente {Humberto Luiz Razente Dblpigxeha}; Maria Camila Nardini Barioni {Maria Camila Nardini Barioni Dblpdhxcefa}
@@ -369,3 +372,13 @@ Estimating domain-based user influence in social networks | Mario Cataldi {Mario
 A framework for evaluating trust of service providers in cloud marketplaces | Sheikh Mahbub Habib {Sheikh Mahbub Habib Dblpbixiahj}; Vijay Varadharajan {Vijay Varadharajan Dblpvxvijayvaradharajan}; Max Mühlhäuser {Max Mühlhäuser Dblpmxmaxmuhlhauser}
 @session Software development and system software & security: computer forensics track | Lorie M. Liebrock {Lorie M. Liebrock Dblplxloriemliebrock}; Brajendra Panda {Brajendra Panda Dblpfcxcbbc}; Robert L. Hutchinson {Robert L. Hutchinson Dblpfhxegja}
 A framework for semantic annotation of digital evidence | Bruno W. P. Hoelz {Bruno W. P. Hoelz Dblpejxccii}; Célia Ghedini Ralha {Célia Ghedini Ralha Dblpajxceec}
+@session Keynotes | 
+@keynote Taming Big Data with Live Analytics | Malu Castellanos {Malú Castellanos Dblpaexecbb}
+@keynote Fractional Calculus: Fundamentals, Computational Implementation and Applications | J. A. Tenreiro Machado {José António Tenreiro Machado Dblpfhxdidb}
+@session Tutorials | 
+@talk Data Mining from Social and Knowledge Networks | Veljko Milutinovic {Veljko M. Milutinovic Dblphhxbad}
+@talk ZigBee Wireless Sensor and Control Network | Ataollah Elahi {Ata Elahi Dblpcacxbdci}
+@talk Generating Web Pages Automatically Optimized for Your Smartphone | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}
+@talk Specification and Proof of Programs with Frama-C | Nikolai Kosmatov {Nikolai Kosmatov Dblpjixdieh}; Virgile Prevosto {Virgile Prevosto Dblpafxbhee}; Julien Signoles {Julien Signoles Dblpcgxdcic}
+@talk Virtualized Networks for Cloud Computing: State-of-the-art and Open Challenges | Marinho P. Barcellos {Marinho P. Barcellos Dblpbxmarinhopbarcellos}
+@talk Model-Based Transition from Requirements to High-Level Software Design | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}

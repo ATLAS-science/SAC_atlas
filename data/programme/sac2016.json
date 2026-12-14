@@ -1,0 +1,96 @@
+{
+ "year": 2016,
+ "source": "https://www.sigapp.org/sac/sac2016/keynotes.html and tutorials.html",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Requirements Problem in Software Engineering",
+     "authors": [
+      "John Mylopoulos {John Mylopoulos Dblpmxjohnmylopoulos}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "From MANET to People-Centric Computing and Communications",
+     "authors": [
+      "Marco Conti {Marco Conti Dblpbhxeicj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Multimedia Information Retrieval on Very Large Scale",
+     "authors": [
+      "Giuseppe Amato {Giuseppe Amato Dblpfexgif}",
+      "Fabrizio Falchi {Fabrizio Falchi Dblpdcxegfj}",
+      "Claudio Gennaro {Claudio Gennaro Dblpgixeejj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Mining (Streams of) Networked Data",
+     "authors": [
+      "Michelangelo Ceci {Michelangelo Ceci Dblpcexejbe}",
+      "João Gama {João Gama Dblpgxjgama}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Secure and Reliable Mobile Applications: Challenges and Approaches",
+     "authors": [
+      "Hossain Shahriar {Hossain Shahriar Dblpghxbeig}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Development of Correct-by-Construction Functional Parallel Programs",
+     "authors": [
+      "Frédéric Loulergue {Frédéric Loulergue Dblplxfredericloulergue}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Context in Recommender Systems",
+     "authors": [
+      "Yong Zheng {Yong Zheng Dblpjhxigdayb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Towards the Internet of Relevant Things",
+     "authors": [
+      "Giuseppe Anastasi {Giuseppe Anastasi Dblpicxceei}",
+      "Simone Brienza {Simone Brienza Dblpbdgxigaj}",
+      "Domenico De Guglielmo {Domenico De Guglielmo Dblpbbjxjahc}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpmxjohnmylopoulos": "m/JohnMylopoulos",
+  "Dblpbhxeicj": "17/4829",
+  "Dblpfexgif": "54/685",
+  "Dblpdcxegfj": "32/4659",
+  "Dblpgixeejj": "68/4499",
+  "Dblpcexejbe": "24/4914",
+  "Dblpgxjgama": "g/JGama",
+  "Dblpghxbeig": "67/1486",
+  "Dblplxfredericloulergue": "l/FredericLoulergue",
+  "Dblpjhxigdayb": "97/8630-1",
+  "Dblpicxceei": "82/2448",
+  "Dblpbdgxigaj": "136/8609",
+  "Dblpbbjxjahc": "119/9072"
+ }
+}

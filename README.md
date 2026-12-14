@@ -19,7 +19,9 @@ Type a name or a word of a title in the search box.
 ## What is inside
 
 The atlas has the papers of SAC 1986 (the one-day Workshop on Applied Computing in Stillwater, Oklahoma, counted
-by SAC as its 1st meeting) and of every SAC from 1990 (5th, Fayetteville) to SAC 2026 (41st, Thessaloniki).
+by SAC as its 1st meeting), of the Workshops on Applied Computing 1988 (Tulsa) and 1989 (Stillwater), and of every
+SAC from 1990 (5th, Fayetteville) to SAC 2026 (41st, Thessaloniki). No meeting was held in 1987, but SAC counts
+the year (SAC 2026 = 41st).
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 
 - **Tracks**: every track of a year is shown as a session. Its chairs are the authors of the track's message
@@ -28,8 +30,9 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   Research Competition) are counted as posters, apart from the full papers. Until 2022 the proceedings head
   them apart. From 2023 they stand in their track among the full papers, and they are told apart by their
   length: a full paper of SAC has 6-10 pages, a poster paper or a student research abstract 2-4 pages.
-- **Talks**: the keynotes, invited talks and panels printed in the proceedings are shown with a label and
-  counted apart from the papers.
+- **Talks**: the keynotes, invited talks, panels and tutorials are shown with a label and counted apart from
+  the papers. Some of them are printed in the proceedings; most are known only from the conference programmes
+  (see below).
 
 ## Where the data come from
 
@@ -45,6 +48,16 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   SAC author of the years around it, or exactly one dblp person, has a fitting name; the others are shown by name.
 - **Track chairs** from 2009: the "Session details" records of the ACM proceedings in Crossref. A chair is joined
   to a dblp person in the same way.
+- **Keynotes, invited talks, panels and tutorials** of 1990 and 1995-2026: from the programme,
+  keynote and tutorial pages of each year on https://www.sigapp.org/sac/ (for 2001: the final programme on
+  https://web.archive.org/; read once, saved as
+  [`data/programme/sac<year>.json`](data/programme/) with the address of each page). `tools/add_programme.py`
+  adds them to the files of `tools/import_dblp.py`; a keynote or panel printed in the proceedings is shown once.
+  Cancelled tutorials are left out. A speaker is joined to a dblp person when exactly one SAC author, or exactly
+  one dblp person, has this full name (some were checked by hand); the others are shown by name.
+- **SAC 1988 and 1989** (Workshop on Applied Computing) are in no bibliographic database. Their papers, sessions
+  and session chairs come from the scanned proceedings and programmes on https://www.sigapp.org/sac/sac1988/ and
+  https://www.sigapp.org/sac/sac1989/. Authors are joined to dblp persons in the same way.
 - **Dates and places**: the dblp records of the proceedings (taken from the ACM proceedings), for 1990 and 1991
   the Crossref records of the IEEE proceedings. They are in [`data/workshops.yaml`](data/workshops.yaml).
 
@@ -58,8 +71,9 @@ so that every user of dblp gets the fix.
 
 ## Not in yet
 
-- SAC 1987-1989: no record of their proceedings is in an open database.
-- The keynotes, tutorials and panels of most years (they are in the programmes, not in the proceedings).
+- The keynotes, tutorials and panels of 1986 and 1991-1994 (no programme found); the presenters of the
+  two tutorials of 1996 (the programme names none); the title of the 1989 keynote and the second-day invited
+  address of 1990.
 - The chairs of some tracks (where the proceedings name none), and the session chairs at the symposium itself.
 - Affiliations.
 

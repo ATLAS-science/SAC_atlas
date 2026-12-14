@@ -18,11 +18,11 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the keynotes, tutorials and panels of most years (they are in the programmes, not in the
-  proceedings), and the chairs of some tracks. SAC 1990 and 1991 come from the IEEE proceedings of those years
-  (they are not in dblp): there many authors are known by name only. The meetings of 1987-1989 are in no open
-  database yet.
+  Not complete yet: the keynotes, tutorials and panels of 1986 and 1991-1994 (no programme found), the
+  presenters of the 1996 tutorials, and the chairs of some tracks. SAC 1988-1991 are not in dblp: there many
+  authors are known by name only. No meeting was held in 1987.
 talks_note: >-
   Every track of SAC is shown as a session, with its chairs. The poster papers and the student research
-  abstracts are counted as posters. The keynotes and invited talks printed in the proceedings are shown with a
-  label and counted apart from the papers; turn them off with the box “talks, panels and session chairs”.
+  abstracts are counted as posters. The keynotes, invited talks, panels and tutorials (from the proceedings and
+  the programmes) are shown with a label and counted apart from the papers; turn them off with the box
+  “talks, panels and session chairs”.

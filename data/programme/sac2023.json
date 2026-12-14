@@ -1,0 +1,81 @@
+{
+ "year": 2023,
+ "source": "https://www.sigapp.org/sac/sac2023/keynote.html and tutorial_program.html",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Metaverse that Matters",
+     "authors": [
+      "Ted Chang {Ted Chang Dblpfexbadaa}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "AI-assisted Coding Changes Software Development Profoundly",
+     "authors": [
+      "Pekka Abrahamsson {Pekka Abrahamsson Dblphbxfiaj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Interaction Design for Behaviour Change",
+     "authors": [
+      "Farhat-ul-Ain {Farhat-ul-Ain Dblpdccxfiie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Microservice API Pattern Detection with Call Graphs",
+     "authors": [
+      "Alexander Bakhtin {Alexander Bakhtin Dblpbdhxjebj}",
+      "Davide Taibi {Davide Taibi Dblpgixhdcyb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Safe and Certifiable Software Design for Trustworthy AI Enabled Cyber-Physical Systems",
+     "authors": [
+      "Sandeep K. S. Gupta {Sandeep K. S. Gupta Dblpgxsandeepksgupta}",
+      "Ayan Banerjee {Ayan Banerjee Dblpigxcdaeyb}",
+      "Imane Lamrani {Imane Lamrani Dblpccdxggdd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Microservice-Based System Visualization Methodology",
+     "authors": [
+      "Tomas Cerny {Tomas Cerny Dblpbhxijjf}",
+      "Patrick Harris",
+      "Mia Gortney {Mia E. Gortney Dblpdddxjghf}",
+      "Amr S. Abdelfattah {Amr S. Abdelfattah Dblpdbbxiifg}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfexbadaa": "54/10300",
+  "Dblphbxfiaj": "71/5809",
+  "Dblpdccxfiie": "322/5884",
+  "Dblpbdhxjebj": "137/9419",
+  "Dblpgixhdcyb": "68/732-1",
+  "Dblpgxsandeepksgupta": "g/SandeepKSGupta",
+  "Dblpigxcdaeyb": "86/2304-1",
+  "Dblpccdxggdd": "223/6633",
+  "Dblpbhxijjf": "17/8995",
+  "Dblpdddxjghf": "333/9675",
+  "Dblpdbbxiifg": "311/8856"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "year": 2021,
+ "source": "https://www.sigapp.org/sac/sac2021/keynote.html and tutorial_program.html",
+ "read": "2026-12-14",
+ "note": "No tutorial programme this year.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Recommendation Systems: Concepts, Techniques, and Applications",
+     "authors": [
+      "Sang-Wook Kim {Sang-Wook Kim Dblpgexfiba}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Computer Scientist Goes Outdoor: Research Problems in Location-Based Services",
+     "authors": [
+      "Pasi Fränti {Pasi Fränti Dblpjhxccja}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgexfiba": "64/5810",
+  "Dblpjhxccja": "97/2290"
+ }
+}

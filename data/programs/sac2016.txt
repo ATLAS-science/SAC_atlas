@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2016/keynotes.html and tutorials.html (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 8 only in the programme
+#   Cancelled tutorials are left out.
 @session Artificial intelligence and agents, distributed systems, and information systems: Computational biology and bioinformatics track | Paola Lecca {Paola Lecca Dblpbjxdijg}; Dan Tulpan {Dan Tulpan Dblphjxbjdd}; Juan Manuel Corchado Rodriguez
 Parallel approximate steady-state analysis of large probabilistic Boolean networks | Andrzej Mizera {Andrzej Mizera Dblphcxejbc}; Jun Pang {Jun Pang Dblppxjunpang}; Qixia Yuan {Qixia Yuan Dblpbgxihcj}
 Discovering disease-associated drugs using web crawl data | Hyunjin Kim {Hyunjin Kim Dblpadxcbia}; Sanghyun Park {Sanghyun Park Dblpefxchfcyd}
@@ -429,3 +432,13 @@ Optimized multilayer perceptron using dynamic learning rate based microwave tomo
 Defining measurements for analyzing information security risk reports in the telecommunications sector | Yves Le Bray {Yves Le Bray Dblpbiaxiddc}; Nicolas Mayer {Nicolas Mayer Dblpfbxdcc}; Jocelyn Aubert {Jocelyn Aubert Dblphhxeebb}
 Solving sybil attacks using evolutionary game theory | Farah Saab {Farah Saab Dblpbbjxdffd}; Ayman I. Kayssi {Ayman I. Kayssi Dblphbxfjja}; Imad H. Elhajj {Imad H. Elhajj Dblpdgxhhef}; Ali Chehab {Ali Chehab Dblpiixfbhd}
 Feasibility study of context-awareness device comfort calculation methods and their application to comfort-based access control | Jingjing Guo {Jingjing Guo Dblpgfxhhga}; Christian Damsgaard Jensen {Christian Damsgaard Jensen Dblpjxchristiandamsgaardjensen}; Jianfeng Ma {Jianfeng Ma Dblpbcxggaeyb}
+@session Keynotes | 
+@keynote The Requirements Problem in Software Engineering | John Mylopoulos {John Mylopoulos Dblpmxjohnmylopoulos}
+@keynote From MANET to People-Centric Computing and Communications | Marco Conti {Marco Conti Dblpbhxeicj}
+@session Tutorials | 
+@talk Multimedia Information Retrieval on Very Large Scale | Giuseppe Amato {Giuseppe Amato Dblpfexgif}; Fabrizio Falchi {Fabrizio Falchi Dblpdcxegfj}; Claudio Gennaro {Claudio Gennaro Dblpgixeejj}
+@talk Mining (Streams of) Networked Data | Michelangelo Ceci {Michelangelo Ceci Dblpcexejbe}; João Gama {João Gama Dblpgxjgama}
+@talk Secure and Reliable Mobile Applications: Challenges and Approaches | Hossain Shahriar {Hossain Shahriar Dblpghxbeig}
+@talk Development of Correct-by-Construction Functional Parallel Programs | Frédéric Loulergue {Frédéric Loulergue Dblplxfredericloulergue}
+@talk Context in Recommender Systems | Yong Zheng {Yong Zheng Dblpjhxigdayb}
+@talk Towards the Internet of Relevant Things | Giuseppe Anastasi {Giuseppe Anastasi Dblpicxceei}; Simone Brienza {Simone Brienza Dblpbdgxigaj}; Domenico De Guglielmo {Domenico De Guglielmo Dblpbbjxjahc}

@@ -1,0 +1,549 @@
+{
+ "year": 1989,
+ "source": "https://www.sigapp.org/sac/sac1989/ (WAC 1989 Conference Proceedings.pdf: table of contents; WAC 1989 Final Program.pdf: sessions and chairs)",
+ "read": "2026-12-14",
+ "note": "The whole meeting: the papers of the proceedings (scanned table of contents; short papers are marked * there) in the sessions of the programme, with their chairs. The keynote title is not in the programme.",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Opening Keynote of WAC 1989 (title not in the programme)",
+     "authors": [
+      "Joseph E. Urban {Joseph E. Urban Dblpuxjosepheurban}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Software Engineering",
+   "chairs": [
+    "Mansur Samadzadeh {Mansur H. Samadzadeh Dblpsxmansurhsamadzadeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design Principles of a Specification Methodology for Office Systems",
+     "authors": [
+      "Hossein Saiedian {Hossein Saiedian Dblpsxhosseinsaiedian}",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A New Software Reliability Model for Estimating Failure Rate Due to Residual Software Defects",
+     "authors": [
+      "Frederick T. Sheldon {Frederick T. Sheldon Dblpdcxgbbb}",
+      "Krishna M. Kavi {Krishna M. Kavi Dblpkxkrishnamkavi}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Lines-of-Code from Similar Development Efforts",
+     "authors": [
+      "Timothy R. Hines {Timothy R. Hines Dblpbdxiah}",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Translating from Formal Specifications to High Level Languages Using PROLOG",
+     "authors": [
+      "Richard Rankin {Richard Rankin Dblphjxfgdh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Languages",
+   "chairs": [
+    "John Talburt {John R. Talburt Dblpgbxfjia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Access Control through Capabilities in a Programming Language",
+     "authors": [
+      "A. S. M. Sajeev {A. S. M. Sajeev Dblpaexfjia}",
+      "A. J. Hurst {A. John Hurst Dblphxajohnhurst}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Directed Graph for Intermediate Code Representation",
+     "authors": [
+      "Jonathan M. Asuru",
+      "George E. Hedrick {George E. Hedrick Dblpecxgejc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation of a Multi-Language Query Compiler for a Heterogenous Multi Database System",
+     "authors": [
+      "Tom C. Reyes {Tom C. Reyes Dblpdexddgb}",
+      "George F. Thomas",
+      "Glenn R. Thompson {Glenn R. Thompson Dblpfcxdgif}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "An Implementation of a Procedural Language for Representing Turing Machines",
+     "authors": [
+      "Charles Bradley Slaten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Expert Systems I",
+   "chairs": [
+    "Hal Berghel {Hal Berghel Dblpbxhalberghel}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rule-Based Active Message System",
+     "authors": [
+      "R. A. McBride {Richard A. McBride Dblpdfxefaa}",
+      "K. W. Wong",
+      "J. F. Peters",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "PREFER: Small Group Decision Support System Tool",
+     "authors": [
+      "Nancy J. Calhoun",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Computer Application in a Heterogeneous Environment - A Report on the In Vitro Screening System",
+     "authors": [
+      "Rajeev Gopal {Rajeev Gopal Dblpijxbaai}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Numerical Computation",
+   "chairs": [
+    "John P. Chandler"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Application of an Interactive Method for Nonlinear Elliptic Eigenvalue Problems",
+     "authors": [
+      "Shirley B. Pomeranz {Shirley B. Pomeranz Dblpbfixcbed}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Note on the Inverse of a Tridiagonal Matrix",
+     "authors": [
+      "Appie van de Liefvoort {Appie van de Liefvoort Dblpcjxecdc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "An Equation Solver by Tree Transformation in Pascal",
+     "authors": [
+      "Yan-Guang Zhao"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data Base and Data Structures",
+   "chairs": [
+    "Glenn R. Thompson {Glenn R. Thompson Dblpfcxdgif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Object-Oriented Databases: An Overview and a Proposal",
+     "authors": [
+      "Mary Lou A. Hines {Mary Lou Hines Dblphgxffd}",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation and Evaluation of Grid and BANG (Balance and Nested Grid) File Structures",
+     "authors": [
+      "Tiong-Hu Lian",
+      "Don Fisher {Don Fisher Dblpadxfigi}",
+      "Huizhu Lu {Huizhu Lu Dblpdexddhc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Managing Concurrent Transactions on Extendible Hashing",
+     "authors": [
+      "Vijay Kumar {Vijay Kumar Dblpkxvijaykumaryc}",
+      "Ling Ling Polican"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Deletions on Persistent B-Trees",
+     "authors": [
+      "M. Kazerouni-Zand",
+      "Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Networks I",
+   "chairs": [
+    "Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Variation on the Rabin Public-Key Encryption Scheme Incorporating Coding Technique",
+     "authors": [
+      "Lein Harn {Lein Harn Dblphxleinharn}",
+      "Thomas Kiesler {Thomas Kiesler Dblpigxbaab}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Key Management Mechanism in OSI Environment",
+     "authors": [
+      "Raju Ramaswamy {Raju Ramaswamy Dblpdfxdjgh}",
+      "Yaw-Ruey Chien {Yaw-Ruey Chien Dblpbhexgcac}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "An Architecture for Active Message Systems",
+     "authors": [
+      "K. W. Wong",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Comparison of Different Algorithms for a Matrix Estimation Problem",
+     "authors": [
+      "Narayan Subramanian {Narayan Subramanian Dblpefxbeja}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Expert Systems II",
+   "chairs": [
+    "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Rule-Based System for Visitation Scheduling Within the Periodic Class of Asynchronous Parallel Systems",
+     "authors": [
+      "Ray Hashemi-Nassab {Ray Hashemi-Nassab Dblpjixgfei}",
+      "Morteza Anvari {Morteza Anvari Dblpjixfjgc}",
+      "Gregory Larsen",
+      "John Talburt {John R. Talburt Dblpgbxfjia}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Classes and Types in Logic for Knowledge Representation",
+     "authors": [
+      "Marcel Gandriau {Marcel Gandriau Dblpbexdbcc}",
+      "Christiane Massoutie {Christiane Massoutie Dblpehxcdbf}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Term Symmetry and the E-Completion Process",
+     "authors": [
+      "Blayne E. Mayfield {Blayne E. Mayfield Dblpijxfhah}",
+      "Ralph Wilkerson {Ralph W. Wilkerson Dblpcbxfecj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Application of Expert System for Empirical Modeling of Statistical Data",
+     "authors": [
+      "Mustafa Kamal {Mustafa Kamal Dblpcdfxcjga}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parallel Processing",
+   "chairs": [
+    "Samuel P. Uselton {Samuel P. Uselton Dblpddxfib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Experiments on Probabilistic Routing for Generalized Hypercube Architectures",
+     "authors": [
+      "M. Grammatikakis",
+      "S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}",
+      "Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Evaluation of Schedule",
+     "authors": [
+      "J. C. Diaz {J. C. Diaz Dblpacxgfbg}",
+      "K. Lee"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A New Class of Parallel Algorithms for Finding Connected Components on Machines with Bit-Vector Operations",
+     "authors": [
+      "Y. Liang",
+      "Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}",
+      "S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Concurrency Method: Prototype Implementation",
+     "authors": [
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}",
+      "Samuel Hsieh",
+      "Maarten van Swaay {Maarten van Swaay Dblpfaxchjh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Potpourri",
+   "chairs": [
+    "Raju Ramaswamy {Raju Ramaswamy Dblpdfxdjgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Residual Lifetimes as a Function of Queue Length for M/G/1/N Loops",
+     "authors": [
+      "Aby Tehranipour {Aby Tehranipour Dblpbccxbdbh}",
+      "Lester Lipsky {Lester Lipsky Dblpdgxegfe}",
+      "Appie van de Liefvoort {Appie van de Liefvoort Dblpcjxecdc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast Polylog Parallel Algorithm for the Longest Common Subsequence Problem",
+     "authors": [
+      "Yang Cai",
+      "Man C. Kong"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Heuristic Model for Hardware Evaluation under Unity, Delay and Workload Constraints",
+     "authors": [
+      "Jerry Stach {Jerry Stach Dblpgbxbgac}",
+      "Jerry Place {Jerry Place Dblpbexgdfh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Experiences with Cooperative Moderation of a Usenet Newsgroup",
+     "authors": [
+      "Alan D. Wexelblat {Alan Wexelblat Dblpdfxffib}",
+      "Daniel R. Greening {Daniel R. Greening Dblpdhxhjad}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Image Processing and Graphics",
+   "chairs": [
+    "David Miller"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Graphics Object Description Language (GODeL)",
+     "authors": [
+      "Samuel P. Uselton {Samuel P. Uselton Dblpddxfib}",
+      "Randy A. Brown {Randy A. Brown Dblpbhaxiihf}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Some Applications of the Parallel Distributed Processing Models",
+     "authors": [
+      "Arun Kulkarni {Arun Kulkarni Dblpbhxhhag}",
+      "George Whitson {George M. Whitson Dblpgcxchgh}",
+      "Jim Bolin",
+      "Cathy Wu {Cathy H. Wu Dblpwxcathyhwu}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Binary Vision System for Printed Circuit Board Missing Parts Inspection",
+     "authors": [
+      "Joseph S. Wrobel",
+      "David K. Allen {David K. Allen Dblpaixhadb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Expert Systems III",
+   "chairs": [
+    "Blayne E. Mayfield {Blayne E. Mayfield Dblpijxfhah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automating 'Phonumic' Analysis",
+     "authors": [
+      "Hal Berghel {Hal Berghel Dblpbxhalberghel}",
+      "Richard Rankin {Richard Rankin Dblphjxfgdh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "The Abstract Intelligent Entity as a Means of Comparison of Biological Organisms and Computer Processes and Their Respective Systems",
+     "authors": [
+      "Steven C. Hansen",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Determination of Strongly Connected Components in Abstract Thesauri by the Method of Quartets",
+     "authors": [
+      "John R. Talburt {John R. Talburt Dblpgbxfjia}",
+      "Donna Mooney {Donna M. Mooney Dblpbdxcgfh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Networks II",
+   "chairs": [
+    "H. Lu {Huizhu Lu Dblpdexddhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling Database Concurrency Control Mechanisms Using Stochastic Predicate-Event Nets",
+     "authors": [
+      "Vijay Kumar {Vijay Kumar Dblpkxvijaykumaryc}",
+      "Alan A. Goerner",
+      "Jerry P. Place {Jerry P. Place Dblpacxffdc}",
+      "Appie van de Liefvoort {Appie van de Liefvoort Dblpcjxecdc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Placement of Data Integrity Security Services in OSI Architecture",
+     "authors": [
+      "Raju Ramaswamy {Raju Ramaswamy Dblpdfxdjgh}",
+      "Chung-I Chiang"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Algorithm for Mutual Exclusion in Computer Networks",
+     "authors": [
+      "Jerry Place {Jerry Place Dblpbexgdfh}",
+      "Vijay Kumar {Vijay Kumar Dblpkxvijaykumaryc}",
+      "Gi Chul Yang {Gi-Chul Yang Dblpcdxdcjj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "An Authenticated Public-Key Distribution Scheme for a Distributed Network",
+     "authors": [
+      "Lein Harn {Lein Harn Dblphxleinharn}",
+      "David Huang"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Learning in Neural Networks (special session)",
+   "chairs": [
+    "G. E. Hedrick {George E. Hedrick Dblpecxgejc}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Learning in Neural Networks",
+     "authors": [
+      "S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpuxjosepheurban": "u/JosephEUrban",
+  "Dblpsxmansurhsamadzadeh": "s/MansurHSamadzadeh",
+  "Dblpsxhosseinsaiedian": "s/HosseinSaiedian",
+  "Dblpgcxfed": "62/543",
+  "Dblpdcxgbbb": "32/6111",
+  "Dblpkxkrishnamkavi": "k/KrishnaMKavi",
+  "Dblpbdxiah": "13/807",
+  "Dblphjxfgdh": "79/5637",
+  "Dblpgbxfjia": "61/5980",
+  "Dblpaexfjia": "04/5980",
+  "Dblphxajohnhurst": "h/AJohnHurst",
+  "Dblpecxgejc": "42/6492",
+  "Dblpdexddgb": "34/3361",
+  "Dblpfcxdgif": "52/3685",
+  "Dblpbxhalberghel": "b/HalBerghel",
+  "Dblpdfxefaa": "35/4500",
+  "Dblpijxbaai": "89/1008",
+  "Dblpbfixcbed": "158/2143",
+  "Dblpcjxecdc": "29/4232",
+  "Dblphgxffd": "76/553",
+  "Dblpadxfigi": "03/5868",
+  "Dblpdexddhc": "34/3372",
+  "Dblpkxvijaykumaryc": "k/VijayKumar-2",
+  "Dblpdaaxibai": "300/8108",
+  "Dblpidxfbg": "83/516",
+  "Dblphxleinharn": "h/LeinHarn",
+  "Dblpigxbaab": "86/1001",
+  "Dblpdfxdjgh": "35/3967",
+  "Dblpbhexgcac": "174/6202",
+  "Dblpefxbeja": "45/1490",
+  "Dblpjixgfei": "98/6548",
+  "Dblpjixfjgc": "98/5962",
+  "Dblpbexdbcc": "14/3122",
+  "Dblpehxcdbf": "47/2315",
+  "Dblpijxfhah": "89/5707",
+  "Dblpcbxfecj": "21/5429",
+  "Dblpcdfxcjga": "235/2960",
+  "Dblpddxfib": "33/581",
+  "Dblplxslakshmivarahan": "l/SLakshmivarahan",
+  "Dblpgixgihi": "68/6878",
+  "Dblpacxgfbg": "02/6516",
+  "Dblpfaxchjh": "50/2797",
+  "Dblpbccxbdbh": "122/1317",
+  "Dblpdgxegfe": "36/4654",
+  "Dblpgbxbgac": "61/1602",
+  "Dblpbexgdfh": "14/6357",
+  "Dblpdfxffib": "35/5581",
+  "Dblpdhxhjad": "37/7903",
+  "Dblpbhaxiihf": "170/8875",
+  "Dblpbhxhhag": "17/7706",
+  "Dblpgcxchgh": "62/2767",
+  "Dblpwxcathyhwu": "w/CathyHWu",
+  "Dblpaixhadb": "08/7031",
+  "Dblpbdxcgfh": "13/2657",
+  "Dblpacxffdc": "02/5532",
+  "Dblpcdxdcjj": "23/3299"
+ }
+}

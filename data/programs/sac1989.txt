@@ -1,0 +1,65 @@
+# SAC 1989
+# source: https://www.sigapp.org/sac/sac1989/ (WAC 1989 Conference Proceedings.pdf: table of contents; WAC 1989 Final Program.pdf: sessions and chairs) (read 2026-12-14)
+# made by tools/add_programme.py from data/programme/sac1989.json
+# The proceedings of this year are not in dblp (nor in Crossref or OpenAlex).
+#   The whole meeting: the papers of the proceedings (scanned table of contents; short papers are marked * there) in the sessions of the programme, with their chairs. The keynote title is not in the programme.
+@session Keynote | 
+@keynote Opening Keynote of WAC 1989 (title not in the programme) | Joseph E. Urban {Joseph E. Urban Dblpuxjosepheurban}
+@session Software Engineering | Mansur Samadzadeh {Mansur H. Samadzadeh Dblpsxmansurhsamadzadeh}
+Design Principles of a Specification Methodology for Office Systems | Hossein Saiedian {Hossein Saiedian Dblpsxhosseinsaiedian}; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+A New Software Reliability Model for Estimating Failure Rate Due to Residual Software Defects | Frederick T. Sheldon {Frederick T. Sheldon Dblpdcxgbbb}; Krishna M. Kavi {Krishna M. Kavi Dblpkxkrishnamkavi}
+Learning Lines-of-Code from Similar Development Efforts | Timothy R. Hines {Timothy R. Hines Dblpbdxiah}; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+Translating from Formal Specifications to High Level Languages Using PROLOG | Richard Rankin {Richard Rankin Dblphjxfgdh}
+@session Languages | John Talburt {John R. Talburt Dblpgbxfjia}
+Access Control through Capabilities in a Programming Language | A. S. M. Sajeev {A. S. M. Sajeev Dblpaexfjia}; A. J. Hurst {A. John Hurst Dblphxajohnhurst}
+A Directed Graph for Intermediate Code Representation | Jonathan M. Asuru; George E. Hedrick {George E. Hedrick Dblpecxgejc}
+Implementation of a Multi-Language Query Compiler for a Heterogenous Multi Database System | Tom C. Reyes {Tom C. Reyes Dblpdexddgb}; George F. Thomas; Glenn R. Thompson {Glenn R. Thompson Dblpfcxdgif}
+An Implementation of a Procedural Language for Representing Turing Machines | Charles Bradley Slaten
+@session Expert Systems I | Hal Berghel {Hal Berghel Dblpbxhalberghel}
+Rule-Based Active Message System | R. A. McBride {Richard A. McBride Dblpdfxefaa}; K. W. Wong; J. F. Peters; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+PREFER: Small Group Decision Support System Tool | Nancy J. Calhoun; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+Computer Application in a Heterogeneous Environment - A Report on the In Vitro Screening System | Rajeev Gopal {Rajeev Gopal Dblpijxbaai}
+@session Numerical Computation | John P. Chandler
+An Application of an Interactive Method for Nonlinear Elliptic Eigenvalue Problems | Shirley B. Pomeranz {Shirley B. Pomeranz Dblpbfixcbed}
+A Note on the Inverse of a Tridiagonal Matrix | Appie van de Liefvoort {A. van de Liefvoort Dblpcjxecdc}
+An Equation Solver by Tree Transformation in Pascal | Yan-Guang Zhao
+@session Data Base and Data Structures | Glenn R. Thompson {Glenn R. Thompson Dblpfcxdgif}
+Object-Oriented Databases: An Overview and a Proposal | Mary Lou A. Hines {Mary Lou Hines Dblphgxffd}; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+Implementation and Evaluation of Grid and BANG (Balance and Nested Grid) File Structures | Tiong-Hu Lian; Don Fisher {Don Fisher Dblpadxfigi}; Huizhu Lu {Huizhu Lu Dblpdexddhc}
+Managing Concurrent Transactions on Extendible Hashing | Vijay Kumar {Vijay Kumar Dblpkxvijaykumaryc}; Ling Ling Polican
+Deletions on Persistent B-Trees | M. Kazerouni-Zand; Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}
+@session Networks I | Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+A Variation on the Rabin Public-Key Encryption Scheme Incorporating Coding Technique | Lein Harn {Lein Harn Dblphxleinharn}; Thomas Kiesler {Thomas Kiesler Dblpigxbaab}
+A Key Management Mechanism in OSI Environment | Raju Ramaswamy {Raju Ramaswamy Dblpdfxdjgh}; Yaw-Ruey Chien {Yaw-Ruey Chien Dblpbhexgcac}
+An Architecture for Active Message Systems | K. W. Wong; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+Comparison of Different Algorithms for a Matrix Estimation Problem | Narayan Subramanian {Narayan Subramanian Dblpefxbeja}
+@session Expert Systems II | Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+A Rule-Based System for Visitation Scheduling Within the Periodic Class of Asynchronous Parallel Systems | Ray Hashemi-Nassab {Ray Hashemi-Nassab Dblpjixgfei}; Morteza Anvari {Morteza Anvari Dblpjixfjgc}; Gregory Larsen; John Talburt {John R. Talburt Dblpgbxfjia}
+Classes and Types in Logic for Knowledge Representation | Marcel Gandriau {Marcel Gandriau Dblpbexdbcc}; Christiane Massoutie {Christiane Massoutie Dblpehxcdbf}
+Term Symmetry and the E-Completion Process | Blayne E. Mayfield {Blayne E. Mayfield Dblpijxfhah}; Ralph Wilkerson {Ralph W. Wilkerson Dblpcbxfecj}
+Application of Expert System for Empirical Modeling of Statistical Data | Mustafa Kamal {Mustafa Kamal Dblpcdfxcjga}
+@session Parallel Processing | Samuel P. Uselton {Samuel P. Uselton Dblpddxfib}
+Experiments on Probabilistic Routing for Generalized Hypercube Architectures | M. Grammatikakis; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}; Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}
+Performance Evaluation of Schedule | J. C. Diaz {J. C. Diaz Dblpacxgfbg}; K. Lee
+A New Class of Parallel Algorithms for Finding Connected Components on Machines with Bit-Vector Operations | Y. Liang; Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}
+A Concurrency Method: Prototype Implementation | Elizabeth A. Unger {E.A. Unger Dblpgcxfed}; Samuel Hsieh; Maarten van Swaay {Maarten van Swaay Dblpfaxchjh}
+@session Potpourri | Raju Ramaswamy {Raju Ramaswamy Dblpdfxdjgh}
+Residual Lifetimes as a Function of Queue Length for M/G/1/N Loops | Aby Tehranipour {A. Tehranipour Dblpbccxbdbh}; Lester Lipsky {L. Lipsky Dblpdgxegfe}; Appie van de Liefvoort {A. van de Liefvoort Dblpcjxecdc}
+A Fast Polylog Parallel Algorithm for the Longest Common Subsequence Problem | Yang Cai; Man C. Kong
+A Heuristic Model for Hardware Evaluation under Unity, Delay and Workload Constraints | Jerry Stach {Jerry Stach Dblpgbxbgac}; Jerry Place {Jerry Place Dblpbexgdfh}
+Experiences with Cooperative Moderation of a Usenet Newsgroup | Alan D. Wexelblat {Alan Wexelblat Dblpdfxffib}; Daniel R. Greening {Daniel R. Greening Dblpdhxhjad}
+@session Image Processing and Graphics | David Miller
+Graphics Object Description Language (GODeL) | Samuel P. Uselton {Samuel P. Uselton Dblpddxfib}; Randy A. Brown {Randy A. Brown Dblpbhaxiihf}
+Some Applications of the Parallel Distributed Processing Models | Arun Kulkarni {Arun Kulkarni Dblpbhxhhag}; George Whitson {G. Whitson Dblpgcxchgh}; Jim Bolin; Cathy Wu {Cathy H. Wu Dblpwxcathyhwu}
+A Binary Vision System for Printed Circuit Board Missing Parts Inspection | Joseph S. Wrobel; David K. Allen {David K. Allen Dblpaixhadb}
+@session Expert Systems III | Blayne E. Mayfield {Blayne E. Mayfield Dblpijxfhah}
+Automating 'Phonumic' Analysis | Hal Berghel {Hal Berghel Dblpbxhalberghel}; Richard Rankin {Richard Rankin Dblphjxfgdh}
+The Abstract Intelligent Entity as a Means of Comparison of Biological Organisms and Computer Processes and Their Respective Systems | Steven C. Hansen; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+Determination of Strongly Connected Components in Abstract Thesauri by the Method of Quartets | John R. Talburt {John R. Talburt Dblpgbxfjia}; Donna Mooney {Donna M. Mooney Dblpbdxcgfh}
+@session Networks II | H. Lu {Huizhu Lu Dblpdexddhc}
+Modeling Database Concurrency Control Mechanisms Using Stochastic Predicate-Event Nets | Vijay Kumar {Vijay Kumar Dblpkxvijaykumaryc}; Alan A. Goerner; Jerry P. Place {Jerry P. Place Dblpacxffdc}; Appie van de Liefvoort {A. van de Liefvoort Dblpcjxecdc}
+Placement of Data Integrity Security Services in OSI Architecture | Raju Ramaswamy {Raju Ramaswamy Dblpdfxdjgh}; Chung-I Chiang
+An Efficient Algorithm for Mutual Exclusion in Computer Networks | Jerry Place {Jerry Place Dblpbexgdfh}; Vijay Kumar {Vijay Kumar Dblpkxvijaykumaryc}; Gi Chul Yang {Gi-Chul Yang Dblpcdxdcjj}
+An Authenticated Public-Key Distribution Scheme for a Distributed Network | Lein Harn {Lein Harn Dblphxleinharn}; David Huang
+@session Learning in Neural Networks (special session) | G. E. Hedrick {George E. Hedrick Dblpecxgejc}
+@invited Learning in Neural Networks | S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}

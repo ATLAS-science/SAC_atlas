@@ -1,0 +1,63 @@
+{
+ "year": 2004,
+ "source": "https://www.sigapp.org/sac/sac2004/keynote_speakers.htm and tutorial_program.htm",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Toward Secure Systems Programming Languages",
+     "authors": [
+      "Gilad Bracha {Gilad Bracha Dblpfjxedcg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "On Demand Business (eBOD)",
+     "authors": [
+      "Maurizio Benassi"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Developing Enterprise Web Services and Applications",
+     "authors": [
+      "Sandeep Chatterjee {Sandeep Chatterjee Dblpagxfhhc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Bioinformatics and Machine Learning Methods",
+     "authors": [
+      "Chris H. Q. Ding {Chris Ding Dblpdxchqding}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Data Mining and Agent Technology: Tools and Techniques for Dynamic Infusion of Intelligence",
+     "authors": [
+      "Andreas L. Symeonidis {Andreas L. Symeonidis Dblpabxcihc}",
+      "Pericles A. Mitkas {Pericles A. Mitkas Dblphjxbbfh}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfjxedcg": "59/4326",
+  "Dblpagxfhhc": "06/5772",
+  "Dblpdxchqding": "d/CHQDing",
+  "Dblpabxcihc": "01/2872",
+  "Dblphjxbbfh": "79/1157"
+ }
+}

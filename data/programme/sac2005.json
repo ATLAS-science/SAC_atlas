@@ -1,0 +1,64 @@
+{
+ "year": 2005,
+ "source": "https://www.sigapp.org/sac/sac2005/keynote_speakers.htm and tutorial_program.htm",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Future of Systematic Information Protection",
+     "authors": [
+      "Bob Hutchinson {Bob Hutchinson Dblpibxfadh}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Order Relations and Rigor in Computing",
+     "authors": [
+      "Ramon E. Moore {Ramon E. Moore Dblpmxramonemoore}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Building Intelligent Applications Using Ontologies and the Semantic Web",
+     "authors": [
+      "Tim Finin {Tim Finin Dblpfxtwfinin}",
+      "Harry Chen {Harry Chen Dblpbgxgjdgyb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Constraint Processing",
+     "authors": [
+      "Roman Barták {Roman Barták Dblpaexfdee}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Designing Software Product Lines with UML",
+     "authors": [
+      "Hassan Gomaa {Hassan Gomaa Dblpfdxbdj}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpibxfadh": "81/5037",
+  "Dblpmxramonemoore": "m/RamonEMoore",
+  "Dblpfxtwfinin": "f/TWFinin",
+  "Dblpbgxgjdgyb": "16/6936-1",
+  "Dblpaexfdee": "04/5344",
+  "Dblpfdxbdj": "53/139"
+ }
+}

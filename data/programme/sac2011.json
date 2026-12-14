@@ -1,0 +1,73 @@
+{
+ "year": 2011,
+ "source": "https://www.sigapp.org/sac/sac2011/keynotes11.htm and tutorials11.htm",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Mining Information Networks",
+     "authors": [
+      "Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Mitigation of Program Security Vulnerabilities: Approaches and Challenges",
+     "authors": [
+      "Mohammad Zulkernine {Mohammad Zulkernine Dblpefxbbji}",
+      "Hossain Shahriar {Hossain Shahriar Dblpghxbeig}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Scenario-Based Requirements Engineering Facilitating Interaction Design",
+     "authors": [
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Constraint Programming: From Algorithms to Applications",
+     "authors": [
+      "Roman Barták {Roman Barták Dblpaexfdee}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Cloud Computing Security: From Fundamentals to Advanced Access Control",
+     "authors": [
+      "Dongwan Shin {Dongwan Shin Dblpfhxgaad}",
+      "William Claycomb {William R. Claycomb Dblpbdxebfa}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Transition from Requirements to High-Level Software Design",
+     "authors": [
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpyxphilipsyu": "y/PhilipSYu",
+  "Dblpefxbbji": "45/1198",
+  "Dblpghxbeig": "67/1486",
+  "Dblpkxhermannkaindl": "k/HermannKaindl",
+  "Dblpaexfdee": "04/5344",
+  "Dblpfhxgaad": "57/6003",
+  "Dblpbdxebfa": "13/4150"
+ }
+}

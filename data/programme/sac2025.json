@@ -1,0 +1,69 @@
+{
+ "year": 2025,
+ "source": "https://www.sigapp.org/sac/sac2025/keynote.php and tutorial_program.php",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Resilient AI in the Medical Domain",
+     "authors": [
+      "Carlo Sansone {Carlo Sansone Dblpjaxfdhh}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "The Pursuit of Privacy in the AI Age",
+     "authors": [
+      "Andrea Cavallaro {Andrea Cavallaro Dblpdgxdgi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Quantum Secure 6G: The Framework and Proof-of-Concept",
+     "authors": [
+      "Engin Zeydan {Engin Zeydan Dblpeixgbdj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Engineering Greener Software",
+     "authors": [
+      "Juan Julián Merelo Guervós {Juan Julián Merelo Guervós Dblpmxjjmereloguervos}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Model Compression and Sparsity in Large Language Models",
+     "authors": [
+      "Shiwei Liu"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Similarity Matching for Comparing Products in Feature Models",
+     "authors": [
+      "Mike Mannion {Mike Mannion Dblpddxfjcb}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpjaxfdhh": "90/5377",
+  "Dblpdgxdgi": "36/368",
+  "Dblpeixgbdj": "48/6139",
+  "Dblpmxjjmereloguervos": "m/JJMereloGuervos",
+  "Dblpddxfjcb": "33/5921"
+ }
+}

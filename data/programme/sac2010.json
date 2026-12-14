@@ -1,0 +1,117 @@
+{
+ "year": 2010,
+ "source": "https://www.sigapp.org/sac/sac2010/keynotes10.htm and tutorials10.htm",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "What Programming Will Be",
+     "authors": [
+      "Bertrand Meyer {Bertrand Meyer Dblpmxbertrandmeyer}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "P2P, DSM, and Other Products of the Complexity Factory",
+     "authors": [
+      "Willy Zwaenepoel {Willy Zwaenepoel Dblpzxwzwaenepoel}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Engineering Safety- and Security-Related Requirements for Software-Intensive Systems",
+     "authors": [
+      "Donald G. Firesmith {Donald G. Firesmith Dblpfxdonaldfiresmith}",
+      "Richard Librizzi"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Data Stream Mining: From Theory to Applications and From Stationary to Mobile",
+     "authors": [
+      "João Gama {João Gama Dblpgxjgama}",
+      "Shonali Krishnaswamy {Shonali Krishnaswamy Dblpkxshonalikrishnaswamy}",
+      "Mohamed Medhat Gaber {Mohamed Medhat Gaber Dblphfxfcfb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Satisfiability: Algorithms, Applications and Extensions",
+     "authors": [
+      "Javier Larrosa {Javier Larrosa Dblpchxchdi}",
+      "Inês Lynce {Inês Lynce Dblpjexddjj}",
+      "João Marques-Silva {João Marques-Silva Dblpdeaxggieyb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Uncertainty Quantification and Uncertainty Reduction Techniques for Scientific Simulations",
+     "authors": [
+      "Haiyan Cheng {Haiyan Cheng Dblpfaxeace}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Scala - How to Make Best Use of Functions and Objects",
+     "authors": [
+      "Martin Odersky {Martin Odersky Dblpoxmartinodersky}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Reliable and Failure Type-Aware Component-Based Software Systems",
+     "authors": [
+      "Mohammad Zulkernine {Mohammad Zulkernine Dblpefxbbji}",
+      "Atef Mohamed {Atef Mohamed Dblpgixffae}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to Recommender Systems",
+     "authors": [
+      "Dietmar Jannach {Dietmar Jannach Dblpjxdietmarjannach}",
+      "Markus Zanker {Markus Zanker Dblpjaxdbeh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Crowds and Pedestrian Dynamics: Modeling and Computational Approaches",
+     "authors": [
+      "Sara Manzoni {Sara Manzoni Dblpgcxdicc}",
+      "Alexander Makarenko {Alexander Makarenko Dblpfixgb}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpmxbertrandmeyer": "m/BertrandMeyer",
+  "Dblpzxwzwaenepoel": "z/WZwaenepoel",
+  "Dblpfxdonaldfiresmith": "f/DonaldFiresmith",
+  "Dblpgxjgama": "g/JGama",
+  "Dblpkxshonalikrishnaswamy": "k/ShonaliKrishnaswamy",
+  "Dblphfxfcfb": "75/5251",
+  "Dblpchxchdi": "27/2738",
+  "Dblpjexddjj": "94/3399",
+  "Dblpdeaxggieyb": "340/6684-1",
+  "Dblpfaxeace": "50/4024",
+  "Dblpoxmartinodersky": "o/MartinOdersky",
+  "Dblpefxbbji": "45/1198",
+  "Dblpgixffae": "68/5504",
+  "Dblpjxdietmarjannach": "j/DietmarJannach",
+  "Dblpjaxdbeh": "90/3147",
+  "Dblpgcxdicc": "62/3822",
+  "Dblpfixgb": "58/61"
+ }
+}

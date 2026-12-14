@@ -25,6 +25,8 @@
 # a message of the track chairs (front matter, chairs of the track): Programming Languages and Object Technologies Track Editorial
 # a message of the track chairs (front matter, chairs of the track): Software Engineering Track Editorial
 # a message of the track chairs (front matter, chairs of the track): Web Technologies and Applications Track Editorial
+# programme: https://www.sigapp.org/sac/sac2003/Keynotes.htm and Tutorials.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 7 only in the programme
 @session Track on AI and Computational Science | Chih-Cheng Hung {Chih-Cheng Hung Dblphbxegcf}; Agostinho C. Rosa {Agostinho C. Rosa Dblprxagostinhocrosa}; Stefano Bistarelli {Stefano Bistarelli Dblpfdxgdia}
 A Coarse-Grain Parallel Genetic Algorithm for Finding Ramsey Numbers | Iker Gondra {Iker Gondra Dblpjfxjde}; Mansur H. Samadzadeh {Mansur H. Samadzadeh Dblpsxmansurhsamadzadeh}
 Implementing Fuzzy Expert System for Intelligent Buildings | Carlos A. Reyes-García {Carlos A. Reyes-García Dblpiaxejib}; Elva Corona-Xelhuantzi {Elva Corona-Xelhuantzi Dblpbehxgdjd}
@@ -241,3 +243,13 @@ RepWeb: Replicated Web with Referential Integrity | Luís Veiga {Luís Veiga Dbl
 Similarity-Based Clustering of Web Transactions | Giuseppe Manco {Giuseppe Manco Dblpmxgiuseppemancoyb}; Riccardo Ortale {Riccardo Ortale Dblpcdxbegb}; Domenico Saccà {Domenico Saccà Dblpsxdomenicosacca}
 Recognizing the Relations between Web Pages Using Artificial Neural Network | Xing Zhu {Xing Zhu Dblpaexgfgj}; Shen Huang {Shen Huang Dblpjaxidj}; Yong Yu {Yong Yu Dblpedxfgifyb}
 Design Time Support for Adaptive Behavior in Web Sites | Sven Casteleyn {Sven Casteleyn Dblpcxsvencasteleyn}; Olga De Troyer {Olga De Troyer Dblpfhxchef}; Saar Brockmans {Saar Brockmans Dblpeaxfggd}
+@session Keynotes | 
+@keynote The Era of Biognostic Machinery | Lawrence Hunter {Lawrence Hunter Dblphxlawrencehunter}
+@keynote The Software Engineering of Applications - Deploying Mission Critical Applications in an Era of Pervasive Computing | Richard Simonian
+@session Invited talks | 
+@invited Computational Biology: An Industrial Perspective | Lee Weng {Lee Weng Dblpibxjjh}
+@session Tutorials | 
+@talk Wireless/Mobile Network Security | S. R. Subramanya {S. R. Subramanya Dblpjixcaaf}
+@talk Resource and Mobility Management in Next Generation Wireless Systems | Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}
+@talk Semantic Web and Ontologies | Raphael Volz {Raphael Volz Dblpfjxfaeg}
+@talk Complex Event Processing in Distributed Enterprise Systems | David C. Luckham {David C. Luckham Dblpjcxdhgd}

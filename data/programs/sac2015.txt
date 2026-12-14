@@ -5,6 +5,9 @@
 #   + 3 papers of the proceedings that dblp lacks, from Crossref (read 2026-12-14)
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2015/keynotes15.htm and tutorials15.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 8 only in the programme
+#   Cancelled tutorials are left out.
 @session Artificial intelligence and agents, distributed systems, and information systems: Computational biology and bioinformatics track | Juan Manuel Corchado {Juan Manuel Corchado Dblpihxgdej}; Paola Lecca {Paola Lecca Dblpbjxdijg}; Dan Tulpan {Dan Tulpan Dblphjxbjdd}
 Transcript-based reannotation for microarray probesets | Eduardo Valente {Eduardo Valente Dblpegxjei}; Miguel Rocha {Miguel Rocha Dblpbhxcagh}
 Discovering weighted motifs in gene co-expression networks | Sarvenaz Choobdar {Sarvenaz Choobdar Dblpicxbacge}; Pedro Manuel Pinto Ribeiro {Pedro Manuel Pinto Ribeiro Dblpicxefbmp}; Fernando M. A. Silva {Fernando M. A. Silva Dblpbgxjea}
@@ -412,3 +415,13 @@ A reputation system supporting unlinkable, yet authorized expert ratings | Andre
 A modeling approach for credit card fraud detection in electronic payment services | Gabriel Preti Santiago {Gabriel Preti Santiago Dblpbgfxdfid}; Adriano C. M. Pereira {Adriano C. M. Pereira Dblphdxgeda}; Roberto Hirata Jr. {Roberto Hirata Jr. Dblpjexejhh}
 An Experimental Evaluation of Machine-to-Machine Coordination Middleware | Filipe Campos {Filipe Campos Dblpacxcfhj}; José Pereira {José Pereira Dblpdjxcagj}
 Database engines on multicores scale | João Soares {João Soares Dblpfgxfggg}; Nuno Preguiça {Nuno M. Preguiça Dblpbixeied}
+@session Keynotes | 
+@keynote Big Data Technologies, Use Cases, and Research Issues | Il-Yeol Song {Il-Yeol Song Dblpsxilyeolsong}
+@keynote Agents and Semantics for Future Internet Applications: Perspectives and Challenges | Matthias Klusch {Matthias Klusch Dblpkxmatthiasklusch}
+@session Tutorials | 
+@talk Interaction Design for Specifying Requirements | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}
+@talk Security of Web Applications and Browsers: Challenges and Solutions | Hossain Shahriar {Hossain Shahriar Dblpghxbeig}
+@talk Middleware and Healthcare Apps for Internet-of-Things (IoT) | José Cecílio {José Cecílio Dblpgfxicji}; Karen Duarte {Karen Duarte Dblpbgaxhcfa}; Pedro Furtado {Pedro Furtado Dblpfxpedrofurtado}
+@talk Synchronization Is Coming Back, but Is It the Same? | Michel Raynal {Michel Raynal Dblprxmichelraynal}
+@talk Software Reuse and Reusability Involving Requirements, Product Lines, and Semantic Service Specifications | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}
+@talk Prevalence Estimation in Information Retrieval, Machine Learning, and Data Mining | Fabrizio Sebastiani {Fabrizio Sebastiani Dblpsxfabriziosebastiani}

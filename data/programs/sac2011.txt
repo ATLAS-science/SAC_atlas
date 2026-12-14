@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2011/keynotes11.htm and tutorials11.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
+#   Cancelled tutorials are left out.
 @session Applications, distributed systems, and engineering: applied biometrics track | Jean Hennebert {Jean Hennebert Dblpaexdbe}; Andreas Humm {Andreas Humm Dblpiixchab}
 Shifting score fusion: on exploiting shifting variation in iris recognition | Christian Rathgeb {Christian Rathgeb Dblphixdhdb}; Andreas Uhl {Andreas Uhl Dblpuxandreasuhl}; Peter Wild {Peter Wild Dblpddxfih}
 Raster image representation of fingerprint minutiae | Bian Yang {Bian Yang Dblpjixbfjf}; Zhibo Chen {Zhibo Chen Dblpfexgfgb}; Christoph Busch {Christoph Busch Dblpejxgchd}
@@ -339,3 +342,11 @@ Verification of data pattern for interactive privacy preservation model | Sujoy 
 ImageAlert: credibility analysis of text-image pairs on the web | Yusuke Yamamoto {Yusuke Yamamoto Dblpbhxchhi}; Katsumi Tanaka {Katsumi Tanaka Dblpeexdgei}
 Hierarchical trust management for wireless sensor networks and its application to trust-based routing | Fenye Bao {Fenye Bao Dblpcdxijgi}; Ing-Ray Chen {Ing-Ray Chen Dblpcxingraychen}; Moonjeong Chang {Moonjeong Chang Dblpgexdehf}; Jin-Hee Cho {Jin-Hee Cho Dblphbxccda}
 A formal approach towards measuring trust in distributed systems | Guido Schryen {Guido Schryen Dblpjhxdfie}; Melanie Volkamer {Melanie Volkamer Dblpvxmelanievolkamer}; Sebastian Ries {Sebastian Ries Dblpfaxejcj}; Sheikh Mahbub Habib {Sheikh Mahbub Habib Dblpbixiahj}
+@session Keynotes | 
+@keynote Mining Information Networks | Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+@session Tutorials | 
+@talk Mitigation of Program Security Vulnerabilities: Approaches and Challenges | Mohammad Zulkernine {Mohammad Zulkernine Dblpefxbbji}; Hossain Shahriar {Hossain Shahriar Dblpghxbeig}
+@talk Scenario-Based Requirements Engineering Facilitating Interaction Design | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}
+@talk Constraint Programming: From Algorithms to Applications | Roman Barták {Roman Barták Dblpaexfdee}
+@talk Cloud Computing Security: From Fundamentals to Advanced Access Control | Dongwan Shin {Dongwan Shin Dblpfhxgaad}; William Claycomb {William R. Claycomb Dblpbdxebfa}
+@talk Transition from Requirements to High-Level Software Design | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}

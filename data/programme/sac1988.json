@@ -1,0 +1,341 @@
+{
+ "year": 1988,
+ "source": "https://www.sigapp.org/sac/sac1988/ (WAC 1988 Conference Proceedings.pdf: table of contents; WAC 1988 Conference Program.pdf: sessions and chairs)",
+ "read": "2026-12-14",
+ "note": "The whole meeting: the papers of the proceedings (scanned table of contents) in the sessions of the programme, with their chairs.",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Relational Operating Systems",
+     "authors": [
+      "Avi Silberschatz {Avi Silberschatz Dblpsxabrahamsilberschatz}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mathematics and Statistics",
+   "chairs": [
+    "Rex Page {Rex L. Page Dblppxrexlpage}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "All Subsets Regression and the PRESS Statistic",
+     "authors": [
+      "Franklin Kemp {Franklin Kemp Dblpbfxgjhc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Comparative Study on the Size and Depth Trade-off for Evaluating Polynomials",
+     "authors": [
+      "Chongkye Rhee {Chongkye Rhee Dblphjxcfeg}",
+      "Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}",
+      "S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Fully Vectorizable Nested-Factorization Preconditionings for Nonsymmetric Systems of Equations",
+     "authors": [
+      "J. C. Diaz {J. C. Diaz Dblpacxgfbg}",
+      "C. G. Macedo Jr."
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Fully Parallel Preconditioning for Sparse Systems of Equations",
+     "authors": [
+      "J. D. F. Cosgrove",
+      "J. C. Diaz {J. C. Diaz Dblpacxgfbg}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "On a Parallel Processing Algorithm for the Eigenvalue Problem",
+     "authors": [
+      "Kevin O'Neil {Kevin A. O'Neil Dblpfaxgcgi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Business Applications",
+   "chairs": [
+    "Hal Berghel {Hal Berghel Dblpbxhalberghel}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Event-Driven Technique for Specification of an Office Information System",
+     "authors": [
+      "Hossein Saiedian {Hossein Saiedian Dblpsxhosseinsaiedian}",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}",
+      "Rayford B. Vaughn {Rayford B. Vaughn Dblpdcxdfic}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Classification and Decision Support",
+     "authors": [
+      "David L. Sallach {David L. Sallach Dblpcaxdgbb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "An Intelligent Simulation System for Business Decision Making",
+     "authors": [
+      "Isaac Kwok Chow"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Issues Surrounding the Application of Secure Computing Models to Office Information Systems",
+     "authors": [
+      "Rayford B. Vaughn {Rayford B. Vaughn Dblpdcxdfic}",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}",
+      "Hossein Saiedian {Hossein Saiedian Dblpsxhosseinsaiedian}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Expert System Applications in Accounting and Editing",
+     "authors": [
+      "Ann Haycock",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parallel/Vector",
+   "chairs": [
+    "Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Message Passing Considerations for Hypercube Multiprocessors",
+     "authors": [
+      "Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A New Algorithm for Embedding Complete Binary Trees in Binary Hypercubes",
+     "authors": [
+      "Linda Barasch",
+      "S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}",
+      "Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Error Analysis in Parallel Computation",
+     "authors": [
+      "Kenneth Dowers {Kenneth Dowers Dblpahxfjbc}",
+      "S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}",
+      "Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Resource Managers for Multiprocessor Systems",
+     "authors": [
+      "Michael F. Stevens",
+      "Tony L. Cox"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal and Near-Optimal Scheduling of Vector Tasks on Multiple Pipeline Vector Processors",
+     "authors": [
+      "Ali Dalili-Yazdi"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Networks/Distributed Processing",
+   "chairs": [
+    "Dale Schoenefeld {Dale A. Schoenefeld Dblphjxbbfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Remote User Interface for the ADDS Multidatabase System",
+     "authors": [
+      "Wen F. Lee",
+      "Peter L. Olson {Peter L. Olson Dblpahxghfb}",
+      "George F. Thomas",
+      "Glenn R. Thompson {Glenn R. Thompson Dblpfcxdgif}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Establishing a Baseline to Measure Performance of Large Scale Data Partitioning on a Distributed System",
+     "authors": [
+      "Richard E. Courtney {Richard E. Courtney Dblpdcxbecb}",
+      "Bradford Blaker",
+      "David A. Gustafson {David A. Gustafson Dblpjcxddja}",
+      "Maarten van Swaay {Maarten van Swaay Dblpfaxchjh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Watchdog - A Proposed Mechanism for Implementation of Non-Discretionary Access Controls in a Network Environment",
+     "authors": [
+      "Rayford B. Vaughn {Rayford B. Vaughn Dblpdcxdfic}",
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Intelligent Data Objects: A Model for the Control and Manipulation of Data Objects in a Network Environment",
+     "authors": [
+      "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}",
+      "Janice Cox Honeyman {Janice C. Honeyman-Buck Dblpjgxeje}",
+      "Maarten van Swaay {Maarten van Swaay Dblpfaxchjh}",
+      "Rayford B. Vaughn {Rayford B. Vaughn Dblpdcxdfic}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Theory of Types as a Specification Tool for Distributed Systems",
+     "authors": [
+      "Chillakanti Pratap"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Algorithms and Data Structures",
+   "chairs": [
+    "Elizabeth A. Unger {Elizabeth A. Unger Dblpgcxfed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Timestamp Server for Concurrent Access to Persistent Structures",
+     "authors": [
+      "Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Concurrent Search and Insertion in Persistent Search Trees",
+     "authors": [
+      "Hack H. New",
+      "Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Space Efficient Persistent B-Tree",
+     "authors": [
+      "M. Kazerouni-Zand",
+      "Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Observations on Integrating Interactive Graphics into Large Batch-Oriented Simulations",
+     "authors": [
+      "Jeffrey C. Jackson {Jeffrey C. Jackson Dblpjgxfef}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Application of Modulo-3 Error Detection to the CORDIC Algorithms",
+     "authors": [
+      "Chris N. Hinds {Christopher Neal Hinds Dblpcafxecdb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Miscellaneous",
+   "chairs": [
+    "S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Application of Geometric Techniques to Computational Problems in Knowledge Representation",
+     "authors": [
+      "Arthur Ramer {Arthur Ramer Dblprxarthurramer}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A New Method for Space Curve Encoding",
+     "authors": [
+      "Y. H. Lu",
+      "S. C. Lee"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Machine Translation of First Order Logic to Prolog",
+     "authors": [
+      "Hal Berghel {Hal Berghel Dblpbxhalberghel}",
+      "David Roach {David Roach Dblpffxbdgb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Definition of Metrics to Measure the Usability of ES Shells",
+     "authors": [
+      "K. M. George {K. M. George Dblpbjxbbed}",
+      "Mansur Samadzadeh {Mansur H. Samadzadeh Dblpsxmansurhsamadzadeh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Traffic Signal Timing Optimization",
+     "authors": [
+      "Asnam A. Rahim",
+      "Samir A. Ahmed {Samir A. Ahmed Dblpbdjxcjgc}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpsxabrahamsilberschatz": "s/AbrahamSilberschatz",
+  "Dblppxrexlpage": "p/RexLPage",
+  "Dblpbfxgjhc": "15/6972",
+  "Dblphjxcfeg": "79/2546",
+  "Dblpgixgihi": "68/6878",
+  "Dblplxslakshmivarahan": "l/SLakshmivarahan",
+  "Dblpacxgfbg": "02/6516",
+  "Dblpfaxgcgi": "50/6268",
+  "Dblpbxhalberghel": "b/HalBerghel",
+  "Dblpsxhosseinsaiedian": "s/HosseinSaiedian",
+  "Dblpgcxfed": "62/543",
+  "Dblpdcxdfic": "32/3582",
+  "Dblpcaxdgbb": "20/3611",
+  "Dblpdaaxibai": "300/8108",
+  "Dblpidxfbg": "83/516",
+  "Dblpahxfjbc": "07/5912",
+  "Dblphjxbbfd": "79/1153",
+  "Dblpahxghfb": "07/6751",
+  "Dblpfcxdgif": "52/3685",
+  "Dblpdcxbecb": "32/1421",
+  "Dblpjcxddja": "92/3390",
+  "Dblpfaxchjh": "50/2797",
+  "Dblpjgxeje": "96/494",
+  "Dblpjgxfef": "96/545",
+  "Dblpcafxecdb": "205/4231",
+  "Dblprxarthurramer": "r/ArthurRamer",
+  "Dblpffxbdgb": "55/1361",
+  "Dblpbjxbbed": "19/1143",
+  "Dblpsxmansurhsamadzadeh": "s/MansurHSamadzadeh",
+  "Dblpbdjxcjgc": "139/2962"
+ }
+}

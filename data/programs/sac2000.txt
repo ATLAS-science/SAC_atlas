@@ -17,6 +17,8 @@
 # a message of the track chairs (front matter, chairs of the track): Introduction to the programming languages track (track introduction)
 # a message of the track chairs (front matter, chairs of the track): Message from the Track Chair: Improving Software Engineering Management Practice Through Modeling and Experimentation with Enabling Technologies
 # a message of the track chairs (front matter, chairs of the track): World Wide Web applications track (track introduction only)
+# programme: https://www.sigapp.org/sac/sac2000/ (index, keynote.html, finalprogramme.html) (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
 @session AI and Computational Logic | 
 Form Classification Using DP Matching | Yungcheol Byun {Yungcheol Byun Dblpghxggd}; Yillbyung Lee {Yillbyung Lee Dblphexbgce}
 Using Pads Instead of Fiducial Marks in Vision Assisted Assembly of PCB's | Khalil Khalili {Khalil Khalili Dblpfbxbfid}
@@ -200,3 +202,12 @@ Integrating Heterogeneous Data Sources Using the COIL Mediator Definition Langua
 Cooperative Planning: Using the Web for Cooperation in Architectural Planning | Hilda Tellioglu {Hilda Tellioglu Dblpdbxdagc}
 The Mobile Agent Technology to Support and to Access Museum Information | Paolo Bellavista {Paolo Bellavista Dblpbxpaolobellavista}; Antonio Corradi {Antonio Corradi Dblpjaxcdja}; Andrea Tomasi {Andrea Tomasi Dblpggxeiai}
 WWW-Based Cooperative Learning | Teresa Roselli {Teresa Roselli Dblpebxbihe}; C. Catanese {C. Catanese Dblpggxbcaf}; Stefania Loverro {Stefania Loverro Dblpdaxgfa}; Mary Victoria Pragnell {Mary Victoria Pragnell Dblpgdxghfb}; G. Sammitto {G. Sammitto Dblpffxeehd}
+@session Keynotes | 
+@keynote Rethinking the Software Process | Carlo Ghezzi {Carlo Ghezzi Dblpgxcarloghezzi}
+@session Panels | 
+@panel ACM/IEEE CS Computing Curriculum CC-2001 | Pradip K. Srimani {Pradip K. Srimani Dblpsxpradipksrimani} [moderator]
+@session Tutorials | 
+@talk Design and Analysis of Real-Time and Multimedia Communication Systems | Albert M. K. Cheng {Albert M. K. Cheng Dblpcxamkcheng}
+@talk Bulk Synchronous Parallelism in Practice | David B. Skillicorn {David B. Skillicorn Dblpsxdavidbskillicorn}
+@talk Human-Centered Electronic Commerce | Rajiv Khosla {Rajiv Khosla Dblpgaxii}; Ernesto Damiani {Ernesto Damiani Dblpdxedamiani}
+@talk Self-Stabilization: A New Paradigm for Fault Tolerance in Distributed Systems and Algorithms | Pradip K. Srimani {Pradip K. Srimani Dblpsxpradipksrimani}

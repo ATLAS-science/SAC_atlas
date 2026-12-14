@@ -1,0 +1,54 @@
+{
+ "year": 2020,
+ "source": "https://www.sigapp.org/sac/sac2020/keynote.html and tutorial_program.html",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Graph Embedding from Theory to Applications",
+     "authors": [
+      "Irwin King {Irwin King Dblpkxirwinking}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Terrain Learning with Multi-legged Walking Robots in Autonomous Exploration Missions",
+     "authors": [
+      "Jan Faigl {Jan Faigl Dblpigxccic}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Introduction to Bioinformatics",
+     "authors": [
+      "Sami Khuri {Sami Khuri Dblpgexigg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Emerging Low Power Wireless Technologies for IoT (ZigBee, 6LoWPAN and LoRa)",
+     "authors": [
+      "Ata Elahi {Ata Elahi Dblpcacxbdci}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpkxirwinking": "k/IrwinKing",
+  "Dblpigxccic": "86/2282",
+  "Dblpgexigg": "64/866",
+  "Dblpcacxbdci": "202/1328"
+ }
+}

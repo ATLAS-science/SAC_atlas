@@ -1,0 +1,62 @@
+{
+ "year": 1999,
+ "source": "https://www.sigapp.org/sac/sac1999/schedule.html and tut-*.html",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Computer Science: Its Achievements and Its Challenges",
+     "authors": [
+      "Edsger W. Dijkstra {Edsger W. Dijkstra Dblpdxwedijkstra}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Intelligent Pattern Recognition and Applications",
+     "authors": [
+      "Patrick S. P. Wang {Patrick Shen-Pei Wang Dblpafxefdh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Using a Functional Language for Industrial Applications",
+     "authors": [
+      "Torbjörn Keisu {Torbjörn Keisu Dblpccxchbj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Analysis and Verification of Real-Time Software and Systems",
+     "authors": [
+      "Albert M. K. Cheng {Albert M. K. Cheng Dblpcxamkcheng}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "An Introduction to Genetic Programming (GP)",
+     "authors": [
+      "Thomas D. Haynes {Thomas Haynes Dblpbgxdcje}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdxwedijkstra": "d/WEDijkstra",
+  "Dblpafxefdh": "05/4537",
+  "Dblpccxchbj": "22/2719",
+  "Dblpcxamkcheng": "c/AMKCheng",
+  "Dblpbgxdcje": "16/3294"
+ }
+}

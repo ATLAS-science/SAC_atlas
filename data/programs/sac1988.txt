@@ -1,0 +1,43 @@
+# SAC 1988
+# source: https://www.sigapp.org/sac/sac1988/ (WAC 1988 Conference Proceedings.pdf: table of contents; WAC 1988 Conference Program.pdf: sessions and chairs) (read 2026-12-14)
+# made by tools/add_programme.py from data/programme/sac1988.json
+# The proceedings of this year are not in dblp (nor in Crossref or OpenAlex).
+#   The whole meeting: the papers of the proceedings (scanned table of contents) in the sessions of the programme, with their chairs.
+@session Keynote | 
+@keynote Relational Operating Systems | Avi Silberschatz {Avi Silberschatz Dblpsxabrahamsilberschatz}
+@session Mathematics and Statistics | Rex Page {Rex L. Page Dblppxrexlpage}
+All Subsets Regression and the PRESS Statistic | Franklin Kemp {Franklin Kemp Dblpbfxgjhc}
+A Comparative Study on the Size and Depth Trade-off for Evaluating Polynomials | Chongkye Rhee {Chongkye Rhee Dblphjxcfeg}; Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}
+Fully Vectorizable Nested-Factorization Preconditionings for Nonsymmetric Systems of Equations | J. C. Diaz {J. C. Diaz Dblpacxgfbg}; C. G. Macedo Jr.
+Fully Parallel Preconditioning for Sparse Systems of Equations | J. D. F. Cosgrove; J. C. Diaz {J. C. Diaz Dblpacxgfbg}
+On a Parallel Processing Algorithm for the Eigenvalue Problem | Kevin O'Neil {Kevin A. O'Neil Dblpfaxgcgi}
+@session Business Applications | Hal Berghel {Hal Berghel Dblpbxhalberghel}
+An Event-Driven Technique for Specification of an Office Information System | Hossein Saiedian {Hossein Saiedian Dblpsxhosseinsaiedian}; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}; Rayford B. Vaughn {Rayford B. Vaughn Dblpdcxdfic}
+Dynamic Classification and Decision Support | David L. Sallach {David L. Sallach Dblpcaxdgbb}
+An Intelligent Simulation System for Business Decision Making | Isaac Kwok Chow
+Issues Surrounding the Application of Secure Computing Models to Office Information Systems | Rayford B. Vaughn {Rayford B. Vaughn Dblpdcxdfic}; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}; Hossein Saiedian {Hossein Saiedian Dblpsxhosseinsaiedian}
+Expert System Applications in Accounting and Editing | Ann Haycock; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+@session Parallel/Vector | Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}
+Message Passing Considerations for Hypercube Multiprocessors | Roger L. Wainwright {Roger L. Wainwright Dblpidxfbg}
+A New Algorithm for Embedding Complete Binary Trees in Binary Hypercubes | Linda Barasch; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}; Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}
+Error Analysis in Parallel Computation | Kenneth Dowers {Kenneth Dowers Dblpahxfjbc}; S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}; Sudarshan K. Dhall {Sudarshan K. Dhall Dblpgixgihi}
+Resource Managers for Multiprocessor Systems | Michael F. Stevens; Tony L. Cox
+Optimal and Near-Optimal Scheduling of Vector Tasks on Multiple Pipeline Vector Processors | Ali Dalili-Yazdi
+@session Networks/Distributed Processing | Dale Schoenefeld {Dale A. Schoenefeld Dblphjxbbfd}
+A Remote User Interface for the ADDS Multidatabase System | Wen F. Lee; Peter L. Olson {Peter L. Olson Dblpahxghfb}; George F. Thomas; Glenn R. Thompson {Glenn R. Thompson Dblpfcxdgif}
+Establishing a Baseline to Measure Performance of Large Scale Data Partitioning on a Distributed System | Richard E. Courtney {Richard E. Courtney Dblpdcxbecb}; Bradford Blaker; David A. Gustafson {David A. Gustafson Dblpjcxddja}; Maarten van Swaay {Maarten van Swaay Dblpfaxchjh}
+Watchdog - A Proposed Mechanism for Implementation of Non-Discretionary Access Controls in a Network Environment | Rayford B. Vaughn {Rayford B. Vaughn Dblpdcxdfic}; Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+Intelligent Data Objects: A Model for the Control and Manipulation of Data Objects in a Network Environment | Elizabeth A. Unger {E.A. Unger Dblpgcxfed}; Janice Cox Honeyman {Janice C. Honeyman-Buck Dblpjgxeje}; Maarten van Swaay {Maarten van Swaay Dblpfaxchjh}; Rayford B. Vaughn {Rayford B. Vaughn Dblpdcxdfic}
+Theory of Types as a Specification Tool for Distributed Systems | Chillakanti Pratap
+@session Algorithms and Data Structures | Elizabeth A. Unger {E.A. Unger Dblpgcxfed}
+Timestamp Server for Concurrent Access to Persistent Structures | Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}
+Concurrent Search and Insertion in Persistent Search Trees | Hack H. New; Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}
+A Space Efficient Persistent B-Tree | M. Kazerouni-Zand; Donald D. Fisher {Donald D. Fisher Dblpdaaxibai}
+Observations on Integrating Interactive Graphics into Large Batch-Oriented Simulations | Jeffrey C. Jackson {Jeffrey C. Jackson Dblpjgxfef}
+Application of Modulo-3 Error Detection to the CORDIC Algorithms | Chris N. Hinds {Christopher Neal Hinds Dblpcafxecdb}
+@session Miscellaneous | S. Lakshmivarahan {S. Lakshmivarahan Dblplxslakshmivarahan}
+Application of Geometric Techniques to Computational Problems in Knowledge Representation | Arthur Ramer {Arthur Ramer Dblprxarthurramer}
+A New Method for Space Curve Encoding | Y. H. Lu; S. C. Lee
+Machine Translation of First Order Logic to Prolog | Hal Berghel {Hal Berghel Dblpbxhalberghel}; David Roach {David Roach Dblpffxbdgb}
+Definition of Metrics to Measure the Usability of ES Shells | K. M. George {K. M. George Dblpbjxbbed}; Mansur Samadzadeh {Mansur H. Samadzadeh Dblpsxmansurhsamadzadeh}
+Traffic Signal Timing Optimization | Asnam A. Rahim; Samir A. Ahmed {Samir A. Ahmed Dblpbdjxcjgc}

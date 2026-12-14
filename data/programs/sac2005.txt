@@ -29,9 +29,10 @@
 # a message of the track chairs (front matter, chairs of the track): Editorial message special track on trust, recommendations, evidence and other collaboration know-how (TRECK)
 # a message of the track chairs (front matter, chairs of the track): Editorial message: special track on ubiquitous computing
 # a message of the track chairs (front matter, chairs of the track): Editorial message: special track on web technologies and applications
+# programme: https://www.sigapp.org/sac/sac2005/keynote_speakers.htm and tutorial_program.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 2 of them printed in the proceedings (moved here from their tracks), 3 only in the programme
+#   Cancelled tutorials are left out.
 @session Keynote Address | 
-@keynote The future of systematic information protection | Bob Hutchinson {Bob Hutchinson Dblpibxfadh}
-@keynote Order relations and rigor in computing | Ramon E. Moore {Ramon E. Moore Dblpmxramonemoore}
 @session AI and Computational Logic and Image Analysis (AI) | Chih-Cheng Hung {Chih-Cheng Hung Dblphbxegcf}; C. C. Hung {C. C. Hung Dblpdcxbbia}; Agostinho Rosa {Agostinho Rosa Dblpddjxbeff}
 Experimenting with a real-size man-hill to optimize pedagogical paths | Grégory Valigiani {Grégory Valigiani Dblpfjxcdif}; Raphael Biojout {Raphael Biojout Dblpeaxhfe}; Yannick Jamont {Yannick Jamont Dblpafxeeh}; Evelyne Lutton {Evelyne Lutton Dblpjbxbjjf}; Claire Bourgeois-République {Claire Bourgeois-République Dblpebxecci}; Pierre Collet {Pierre Collet Dblpcxpierrecollet}
 An hybridization of an ant-based clustering algorithm with growing neural gas networks for classification tasks | Marco Antonio Montes de Oca {Marco Antonio Montes de Oca Dblpaexbgjc}; Leonardo Garrido {Leonardo Garrido Dblpgcxechg}; José-Luis Aguirre {José-Luis Aguirre Dblpgjxbfei}
@@ -397,3 +398,10 @@ Sanitizing using metadata in MetaXQuery | Hao Jin {Hao Jin Dblpagxbjfi}; Curtis 
 @session Web Technologies and Applications (WTA): Poster Papers | 
 Learning system to introduce GIS to civil engineers | Ronaldo Luna {Ronaldo Luna Dblpjixccg}; William T. Lawrence {William T. Lawrence Dblpabxbadf}; John M. Sullivan {John M. Sullivan Dblpfexccfd}; Richard H. Hall {Richard H. Hall Dblpcgxehec}; Michael G. Hilgers {Michael G. Hilgers Dblpajxdeec}; Matt Buechler {Matt Buechler Dblpegxfjeh}
 wsBus: a framework for reliable web services interactions | Abdelkarim Erradi {Abdelkarim Erradi Dblpgdxdjic}; Piyush Maheshwari {Piyush Maheshwari Dblpdaxggdh}
+@session Keynotes | 
+@keynote The future of systematic information protection | Bob Hutchinson {Bob Hutchinson Dblpibxfadh}
+@keynote Order relations and rigor in computing | Ramon E. Moore {Ramon E. Moore Dblpmxramonemoore}
+@session Tutorials | 
+@talk Building Intelligent Applications Using Ontologies and the Semantic Web | Tim Finin {Tim Finin Dblpfxtwfinin}; Harry Chen {Harry Chen Dblpbgxgjdgyb}
+@talk Constraint Processing | Roman Barták {Roman Barták Dblpaexfdee}
+@talk Designing Software Product Lines with UML | Hassan Gomaa {Hassan Gomaa Dblpfdxbdj}

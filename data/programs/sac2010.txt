@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2010/keynotes10.htm and tutorials10.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 10 only in the programme
+#   Cancelled tutorials are left out.
 @session Document engineering track | Rafael Lins {Rafael Dueire Lins Dblpeexegbb}
 Text versus non-text distinction in online handwritten documents | Emanuel Indermühle {Emanuel Indermühle Dblpdfxgca}; Horst Bunke {Horst Bunke Dblpbxhorstbunke}; Faisal Shafait {Faisal Shafait Dblpigxdhi}; Thomas M. Breuel {Thomas M. Breuel Dblpbxthomasmbreuel}
 Enhancing document structure analysis using visual analytics | Andreas Stoffel {Andreas Stoffel Dblphdxheed}; David Spretke {David Spretke Dblpcdxiaai}; Henrik Kinnemann {Henrik Kinnemann Dblpbcxiaai}; Daniel A. Keim {Daniel A. Keim Dblpkxdanielakeim}
@@ -497,3 +500,15 @@ Checking concurrent contracts with aspects | Eric Kerfoot {Eric Kerfoot Dblphdxi
 Design-level metrics estimation based on code metrics | Ashkan Sami {Ashkan Sami Dblpjfxfafb}; Seyed Mostafa Fakhrahmad {Seyed Mostafa Fakhrahmad Dblpbgcxjcgd}
 Formal analysis of policy-based self-adaptive systems | Narges Khakpour {Narges Khakpour Dblphcxhfdh}; Ramtin Khosravi {Ramtin Khosravi Dblpjdxbagg}; Marjan Sirjani {Marjan Sirjani Dblpddxhib}; Saeed Jalili {Saeed Jalili Dblpfjxgdhf}
 Programming assistance based on contracts and modular verification in the automation domain | Dominik Hurnaus {Dominik Hurnaus Dblpfixecca}; Herbert Prähofer {Herbert Prähofer Dblppxherbertpraehofer}
+@session Keynotes | 
+@keynote What Programming Will Be | Bertrand Meyer {Bertrand Meyer Dblpmxbertrandmeyer}
+@keynote P2P, DSM, and Other Products of the Complexity Factory | Willy Zwaenepoel {Willy Zwaenepoel Dblpzxwzwaenepoel}
+@session Tutorials | 
+@talk Engineering Safety- and Security-Related Requirements for Software-Intensive Systems | Donald G. Firesmith {Donald G. Firesmith Dblpfxdonaldfiresmith}; Richard Librizzi
+@talk Data Stream Mining: From Theory to Applications and From Stationary to Mobile | João Gama {João Gama Dblpgxjgama}; Shonali Krishnaswamy {Shonali Krishnaswamy Dblpkxshonalikrishnaswamy}; Mohamed Medhat Gaber {Mohamed Medhat Gaber Dblphfxfcfb}
+@talk Satisfiability: Algorithms, Applications and Extensions | Javier Larrosa {Javier Larrosa Dblpchxchdi}; Inês Lynce {Inês Lynce Dblpjexddjj}; João Marques-Silva {João Marques-Silva Dblpdeaxggieyb}
+@talk Uncertainty Quantification and Uncertainty Reduction Techniques for Scientific Simulations | Haiyan Cheng {Haiyan Cheng Dblpfaxeace}
+@talk Scala - How to Make Best Use of Functions and Objects | Martin Odersky {Martin Odersky Dblpoxmartinodersky}
+@talk Reliable and Failure Type-Aware Component-Based Software Systems | Mohammad Zulkernine {Mohammad Zulkernine Dblpefxbbji}; Atef Mohamed {Atef Mohamed Dblpgixffae}
+@talk Introduction to Recommender Systems | Dietmar Jannach {Dietmar Jannach Dblpjxdietmarjannach}; Markus Zanker {Markus Zanker Dblpjaxdbeh}
+@talk Crowds and Pedestrian Dynamics: Modeling and Computational Approaches | Sara Manzoni {Sara Manzoni Dblpgcxdicc}; Alexander Makarenko {Alexander Makarenko Dblpfixgb}

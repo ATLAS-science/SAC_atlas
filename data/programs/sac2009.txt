@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2009/keynotes09.htm and tutorials09.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 2 only in the programme
+#   No tutorials this year.
 @session Computer networks track | Mario Freire {Mario Freire Dblphaxgjjc}; Edmundo Monteiro {Edmundo Monteiro Dblpmxedmundomonteiro}; Manuela Pereira {Manuela Pereira Dblpgixehgc}; Teresa Vazão Vasques
 Network protocol interoperability testing based on contextual signatures and passive testing | Fatiha Zaïdi {Fatiha Zaïdi Dblpjbxdeig}; Emmanuel Bayse {Emmanuel Bayse Dblphjxhac}; Ana R. Cavalli {Ana R. Cavalli Dblpfbxfjgf}
 Cross-layer cooperation between membership estimation and routing | Juan Carlos García {Juan Carlos García Dblphdxdbdi}; Stefan Beyer {Stefan Beyer Dblpbaxdbij}; Pablo Galdámez {Pablo Galdámez Dblphfxgcce}
@@ -457,3 +460,6 @@ Lightweight monitoring of sensor software | Mustafa Hammad {Mustafa Hammad Dblpc
 Jointly optimizing data acquisition and delivery in traffic monitoring VANETs | Antonios Skordylis {Antonios Skordylis Dblphixgbih}; Niki Trigoni {Niki Trigoni Dblptxnikitrigoni}
 Real-time multi-view vision systems using WSNs | Paolo Pagano {Paolo Pagano Dblpihxgifj}; Francesco Piga {Francesco Piga Dblpabxghab}; Yao Liang {Yao Liang Dblpaixfbbh}
 Opportunistic real-time routing in multi-hop wireless sensor networks | Junwhan Kim {Junwhan Kim Dblpajxejdb}; Binoy Ravindran {Binoy Ravindran Dblpgbxcjif}
+@session Keynotes | 
+@keynote Computational Aspects and Algorithms for Dynamic Spectrum Allocation | Vahid Tarokh {Vahid Tarokh Dblpbfxcacg}
+@keynote Astronomy in Hawaii: Exploring Our Universe with the Largest Telescopes in the World | Rolf-Peter Kudritzki

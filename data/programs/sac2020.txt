@@ -4,6 +4,9 @@
 # All papers of the proceedings as dblp lists them, track by track, in the order of their first pages.
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2020/keynote.html and tutorial_program.html (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 4 only in the programme
+#   Cancelled tutorials are left out.
 @session AI and agents: BIO - Bioinformatics track | Paola Lecca {Paola Lecca Dblpbjxdijg}; Dan Tulpan {Dan Tulpan Dblphjxbjdd}; Juan Manuel Corchado {Juan Manuel Corchado Dblpihxgdej}
 Formal analysis of the biological circuits using higher-order-logic theorem proving | Sa'ed Abed {Sa'ed Abed Dblphfxchcg}; Adnan Rashid {Adnan Rashid Dblphaxjeijyb}; Osman Hasan {Osman Hasan Dblpcfxcicg}
 De novo drug design using self attention mechanism | Vedang Mandhana {Vedang Mandhana Dblpcgcxahfi}; Rutuja Taware {Rutuja Taware Dblpcgcxahfd}
@@ -389,3 +392,9 @@ XIEv: dynamic analysis for crawling and modeling of web applications | Manuel Le
 @session Distributed systems: WT - Web technologies track: Poster papers | 
 Censorship-resistant web annotations based on ethereum and IPFS | João Santos {João Santos Dblpfdxbadgg}; Nuno Santos {Nuno Santos Dblpahxjghyb}; David Dias {David Dias Dblpbiaxdbbi}
 RAMLFlask: managing artifact coupling for web APIs | Stefan Sobernig {Stefan Sobernig Dblpdfxica}; Michael Maurer {Michael Maurer Dblpbaxfijj}; Mark Strembeck {Mark Strembeck Dblpafxgeda}
+@session Keynotes | 
+@keynote Graph Embedding from Theory to Applications | Irwin King {Irwin King Dblpkxirwinking}
+@keynote Terrain Learning with Multi-legged Walking Robots in Autonomous Exploration Missions | Jan Faigl {Jan Faigl Dblpigxccic}
+@session Tutorials | 
+@talk Introduction to Bioinformatics | Sami Khuri {Sami Khuri Dblpgexigg}
+@talk Emerging Low Power Wireless Technologies for IoT (ZigBee, 6LoWPAN and LoRa) | Ata Elahi {Ata Elahi Dblpcacxbdci}

@@ -7,8 +7,9 @@
 # a message of the track chairs (front matter, chairs of the track): Coordination models, languages applications track chair messages
 # a message of the track chairs (front matter, chairs of the track): Evolutionary computation and optimization track
 # a message of the track chairs (front matter, chairs of the track): Location and storage management in mobile computing systems - track chair message
+# programme: https://www.acm.org/conferences/sac/sac2001/Final_Program.pdf (copy of 2003-12-08 on https://web.archive.org/) (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 1 of them printed in the proceedings (moved here from their tracks), 8 only in the programme
 @session Keynote | 
-@keynote A decade of applied computing | Hal Berghel {Hal Berghel Dblpbxhalberghel}
 @session AI and Computational Logic - 1 | 
 On verifying game designs and playing strategies using reinforcement learning | Dimitrios Kalles {Dimitrios Kalles Dblpkxdimitrioskalles}; Panagiotis Kanellopoulos {Panagiotis Kanellopoulos Dblpabxfbfh}
 A new decomposition technique for solving Markov decision processes | Pierre Laroche {Pierre Laroche Dblphhxgaja}; Yann Boniface {Yann Boniface Dblpdgxcgjh}; René Schott {René Schott Dblpjbxfjaf}
@@ -165,3 +166,15 @@ Building a layered framework for the table abstraction | H. Conrad Cunningham {H
 A software reuse reference model approach in developing an automated educational system for patients health care management | Anil Khatri {Anil Khatri Dblpacxefih}; David C. Rine {David C. Rine Dblpegxich}
 Algorithms to detect chained-inference faults in information distribution systems | Yih-Peng Hwang {Yih-Peng Hwang Dblpefxeghc}; David C. Rine {David C. Rine Dblpegxich}
 A debugging calculus for mobile ambients | Gian-Luigi Ferrari {Gian-Luigi Ferrari Dblpfxgianluigiferrari}; Emilio Tuosto {Emilio Tuosto Dblpbaxffcj}
+@session Keynotes | 
+@keynote Whole Genome Assemblies of the Drosophila and Human Genomes | Gene Myers {Eugene W. Myers Dblpmxeugenewmyers}
+@keynote A decade of applied computing | Hal Berghel {Hal Berghel Dblpbxhalberghel}
+@session Panels | 
+@panel Bioinformatics Curricula Panel | Michael Recce {Michael Recce Dblpddxcchc} [moderator]; Paul Kearney {Paul E. Kearney Dblpajxdcgh}; Daniel Davison {Daniel B. Davison Dblpagxecad}; Peter Tolias; John Salerno {John Salerno Dblpjdxdagj}; Warren Jones {Warren T. Jones Dblpdbxffci}
+@session Tutorials | 
+@talk Building Infrastructures for Training and Research in Computational Science | Don Morton {Donald J. Morton Dblpejxcaeb}; Guy Robinson {Guy Robinson Dblpbaxfiie}
+@talk Engineering Internet Agents Applications via Coordination | Andrea Omicini {Andrea Omicini Dblpoxandreaomicini}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+@talk A Survey of Parallel Programming Models | Claudia Leopold {Claudia Leopold Dblpiaxjaic}
+@talk Digital Video and Audio | Angelo Yfantis {Evangelos A. Yfantis Dblpjjxeeja}
+@talk Introduction to Bioinformatics | M. T. Hallett {Michael T. Hallett Dblphxmichaelthallett}
+@talk Relationship Analysis: A Systematic Approach to Linking on the Web | Michael Bieber {Michael Bieber Dblpbxmichaelbieber}

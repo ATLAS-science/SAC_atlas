@@ -5,6 +5,9 @@
 #   + 1 papers of the proceedings that dblp lacks, from Crossref (read 2026-12-14)
 # A track is written as a session; its chairs are the authors of the track's message (until 2008) or of its "Session details" record in the ACM proceedings (from 2009).
 # Left out: 0 records with no authors.
+# programme: https://www.sigapp.org/sac/sac2007/keynotes07.htm and tutorials07.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 6 only in the programme
+#   Cancelled tutorials are left out.
 @session Advances in spatial and image-based information systems | 
 Reporting leadership patterns among trajectories | Mattias Andersson {Mattias Andersson Dblpigxehdbyc}; Joachim Gudmundsson {Joachim Gudmundsson Dblpffxffcf}; Patrick Laube {Patrick Laube Dblphbxdihg}; Thomas Wolle {Thomas Wolle Dblpbcxjhe}
 Distortion-constrained compression of vector maps | Alexander Kolesnikov {Alexander Kolesnikov Dblpggxficdyb}; Alexander Akimov {Alexander Akimov Dblphbxejac}
@@ -364,3 +367,12 @@ IC-service: a service-oriented approach to the development of recommendation sys
 A petri net semantics for web service choreography | Yu Huang {Yu Huang Dblpdjxgdabye}; Hanpin Wang {Hanpin Wang Dblpidxbcfj}
 Towards supporting user interface agility in developing heterogeneous device enabled business processes | Yaojin Yang {Yaojin Yang Dblpdjxcbih}; Lasse Pajunen {Lasse Pajunen Dblpbdxgiha}
 Web service orchestration and verification using MSC and CP nets | Aabhas V. Paliwal {Aabhas V. Paliwal Dblpjjxecce}; Nabil R. Adam {Nabil R. Adam Dblpaxnradam}; Christof Bornhövd {Christof Bornhövd Dblpdexbhdb}
+@session Keynotes | 
+@keynote A New DBMS Architecture for DB-IR Integration | Kyu-Young Whang {Kyu-Young Whang Dblpwxkyuyoungwhang}
+@keynote The Evolution of Digital Evidence as a Forensic Science | Marc Rogers {Marc Rogers Dblpeixdjhe}
+@session Invited talks | 
+@invited Korean IT Policy - IT839 | Jung-hee Song
+@session Tutorials | 
+@talk Introduction to Security-enhanced Linux (SELinux) | Haklin Kimm {Haklin Kimm Dblpcfxbiic}
+@talk Introduction to OWL Ontology Development and OWL Reasoning | Young-Tack Park {Young-Tack Park Dblpagxdhf}
+@talk Similarity Search - The Metric Space Approach | Pavel Zezula {Pavel Zezula Dblpzxpzezula}; Giuseppe Amato {Giuseppe Amato Dblpfexgif}; Vlastislav Dohnal {Vlastislav Dohnal Dblpbhxceeh}

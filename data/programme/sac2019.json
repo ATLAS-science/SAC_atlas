@@ -1,0 +1,73 @@
+{
+ "year": 2019,
+ "source": "https://www.sigapp.org/sac/sac2019/keynote.html and tutorial_program.html",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Deep Learning for the Processing of Hyperspectral Data: Over a Decade of History",
+     "authors": [
+      "Jocelyn Chanussot {Jocelyn Chanussot Dblpjhxcibg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Data Driven Character Simulation",
+     "authors": [
+      "Yiorgos L. Chrysanthou {Yiorgos Chrysanthou Dblpgdxddhe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Verification of Business Process Models using Semantic Specifications",
+     "authors": [
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Architecting Software-Intensive Systems on the Internet-of-Things with SysADL",
+     "authors": [
+      "Flavio Oquendo {Flávio Oquendo Dblpdcxbfd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Formal Verification for an Internet of Secured Things",
+     "authors": [
+      "Allan Blanchard {Allan Blanchard Dblpbgcxdjed}",
+      "Nikolai Kosmatov {Nikolai Kosmatov Dblpjixdieh}",
+      "Frédéric Loulergue {Frédéric Loulergue Dblplxfredericloulergue}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Specifying Requirements through Interaction Design",
+     "authors": [
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpjhxcibg": "97/2816",
+  "Dblpgdxddhe": "63/3374",
+  "Dblpkxhermannkaindl": "k/HermannKaindl",
+  "Dblpdcxbfd": "32/153",
+  "Dblpbgcxdjed": "162/3943",
+  "Dblpjixdieh": "98/3847",
+  "Dblplxfredericloulergue": "l/FredericLoulergue"
+ }
+}

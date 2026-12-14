@@ -1,0 +1,38 @@
+{
+ "year": 1998,
+ "source": "https://www.sigapp.org/sac/sac1998/",
+ "read": "2026-12-14",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Beowulf PC Clusters: Breaking the Cost Barrier to High End Application Computing",
+     "authors": [
+      "Thomas Sterling {Thomas Sterling Dblpcddxacfe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Algebraic Aspects of Fuzzy Logic",
+     "authors": [
+      "Antonio Di Nola {Antonio Di Nola Dblpgbxdfb}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcddxacfe": "233/0254",
+  "Dblpgbxdfb": "61/351"
+ }
+}

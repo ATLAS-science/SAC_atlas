@@ -6,7 +6,9 @@
 # has the same full name; the others are written by name only.
 # GAP: no sessions or session chairs (the proceedings list the papers only).
 # Left out: 0 records with no authors.
-Information technology information resources: the haves, the have nots | D.D. Fisher {D. D. Fisher Dblpbhaxihie}
+# programme: https://www.sigapp.org/sac/sac1990/ (SAC 1990 Program.pdf) (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 1 of them printed in the proceedings (moved here from their tracks), 2 only in the programme
+#   Keynote and panels (the papers come from the proceedings). The invited address of the second day was 'to be announced'.
 A depth-first approach to system integration | A.T.-I. Yaung {Alan T. Yaung Dblpcfxdahd}
 A design approach for a distributed test automation system | S. Glicker {S. Glicker Dblpbhaxjaad}; F. Hosch
 Correspondent computing for software implementation fault tolerance | P.-N. Lee {P.-N. Lee Dblpfixbcie}; J. Blankenship
@@ -76,3 +78,8 @@ The generalized M/G/C//N-queue as a model for time-sharing systems | A. Tehranip
 A highly reliable pyramid tree network architecture | M. Mohsin; B. Gupta {B. Gupta Dblpbexefgf}
 The conditional and residual waiting time distributions of the M/G/1 queue | A. van de Liefvoort {A. van de Liefvoort Dblpcjxecdc}
 Evolution of architectural design representations | R.E. Courtney; D.A. Gustafson
+@session Keynotes | 
+@keynote Information technology information resources: the haves, the have nots | D.D. Fisher {D. D. Fisher Dblpbhaxihie}
+@session Panels | 
+@panel Non-Standard Logics for Expert Systems | Richard Rankin {Richard Rankin Dblphjxfgdh} [moderator]
+@panel Software Reliability: Theory, Practice and Controversy | Frederick T. Sheldon {Frederick T. Sheldon Dblpdcxgbbb} [moderator]

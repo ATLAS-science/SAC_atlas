@@ -1,0 +1,74 @@
+{
+ "year": 2012,
+ "source": "https://www.sigapp.org/sac/sac2012/keynotes12.htm and tutorials12.htm",
+ "read": "2026-12-14",
+ "note": "Cancelled tutorials are left out.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Context-Aware System Design: A Data-Oriented Perspective",
+     "authors": [
+      "Letizia Tanca {Letizia Tanca Dblptxletiziatanca}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Advice to a Friend",
+     "authors": [
+      "Anthony Finkelstein {Anthony Finkelstein Dblpfxafinkelstein}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Requirements Meet Interaction Design",
+     "authors": [
+      "Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Evaluation of Recommender Systems",
+     "authors": [
+      "Dietmar Jannach {Dietmar Jannach Dblpjxdietmarjannach}",
+      "Markus Zanker {Markus Zanker Dblpjaxdbeh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Metaheuristic Algorithms: Theory and Applications",
+     "authors": [
+      "Luca Maria Gambardella {Luca Maria Gambardella Dblpbgxciif}",
+      "Roberto Montemanni {Roberto Montemanni Dblpjexfidd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Web Crawling",
+     "authors": [
+      "Denis Shestakov {Denis Shestakov Dblpihxfdce}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblptxletiziatanca": "t/LetiziaTanca",
+  "Dblpfxafinkelstein": "f/AFinkelstein",
+  "Dblpkxhermannkaindl": "k/HermannKaindl",
+  "Dblpjxdietmarjannach": "j/DietmarJannach",
+  "Dblpjaxdbeh": "90/3147",
+  "Dblpbgxciif": "16/2885",
+  "Dblpjexfidd": "94/5833",
+  "Dblpihxfdce": "87/5324"
+ }
+}

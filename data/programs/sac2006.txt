@@ -34,6 +34,8 @@
 # a message of the track chairs (front matter, chairs of the track): Editorial message
 # a message of the track chairs (front matter, chairs of the track): Editorial message: second special track on trust, recommendations, evidence and other collaboration know-how (TRECK'06)
 # a message of the track chairs (front matter, chairs of the track): Editorial message: special track on ubiquitous computing
+# programme: https://www.sigapp.org/sac/sac2006/pages/keynotes.htm and pages/tutorials.htm (read 2026-12-14)
+#   keynotes, invited talks, panels and tutorials added by tools/add_programme.py; 0 of them printed in the proceedings (moved here from their tracks), 8 only in the programme
 @session AI and computational logic and image analysis (AI) | C. C. Hung {C. C. Hung Dblpdcxbbia}; Agostinho Rosa {Agostinho Rosa Dblpddjxbeff}
 An evidential approach in ensembles | Yaxin Bi {Yaxin Bi Dblpjbxgfc}; Werner Dubitzky {Werner Dubitzky Dblpicxgia}
 Solving first-order constraints in the theory of finite or infinite trees: introduction to the decomposable theories | Khalil Djelloul {Khalil Djelloul Dblpdxkdjelloul}; Thi-Bich-Hanh Dao {Thi-Bich-Hanh Dao Dblpaaxbjdc}
@@ -433,3 +435,13 @@ Ubiquitous presence systems | Matthias Kranz {Matthias Kranz Dblphjxfgjj}; Paul 
 BBQ: group-based querying in a ubiquitous environment | Gary Hoi Kit Lam {Gary Hoi Kit Lam Dblpeaxbica}; Hong Va Leong {Hong Va Leong Dblplxhongvaleong}; Stephen Chi-fai Chan {Stephen Chi-fai Chan Dblpafxdfeh}
 Domotic house gateway | Paolo Pellegrino {Paolo Pellegrino Dblpjfxfdif}; Dario Bonino {Dario Bonino Dblpcgxfegc}; Fulvio Corno {Fulvio Corno Dblpfjxchhh}
 Hiding complexity and heterogeneity of the physical world in smart living environments | Thierry Bodhuin {Thierry Bodhuin Dblpbaxbeia}; Gerardo Canfora {Gerardo Canfora Dblpgdxeede}; Rosa Preziosi {Rosa Preziosi Dblpbhxgbaj}; Maria Tortorella {Maria Tortorella Dblpdcxdbhi}
+@session Keynotes | 
+@keynote Intelligent Agent Technology: Human-Machine Natural Dialogue and Inter-Agent Communication | David Sadek {David Sadek Dblpgcxbbad}
+@keynote Advanced Program Development using Abstract Interpretation | Manuel Hermenegildo {Manuel V. Hermenegildo Dblphxmanuelvhermenegildo}
+@session Tutorials | 
+@talk Stream Processing: Issues, Techniques, and Solutions | Sharma Chakravarthy {Sharma Chakravarthy Dblpcxschakravarthy}
+@talk Semantic Web Services | Jorge Cardoso {Jorge Cardoso Dblpgfxbccf}
+@talk An Introduction to Data Grid Management Systems (DGMS) | Arun Swaran Jagatheesan {Arun Jagatheesan Dblpgbxgjfg}
+@talk Model-Based Testing - From Theory to Industrial Applications | Bruno Legeard {Bruno Legeard Dblpadxebfh}
+@talk SQL/XML: Closing the Gap between the Relational World and XML | Wolfgang Lehner {Wolfgang Lehner Dblplxwlehner}; Harald Schöning {Harald Schöning Dblpgaxffhc}
+@talk Designing Software Product Lines with UML 2.0: From Use Cases to Pattern-Based Software Architectures | Hassan Gomaa {Hassan Gomaa Dblpfdxbdj}

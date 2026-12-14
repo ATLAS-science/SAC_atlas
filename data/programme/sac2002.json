@@ -1,0 +1,31 @@
+{
+ "year": 2002,
+ "source": "https://www.sigapp.org/sac/sac2002/Program.htm",
+ "read": "2026-12-14",
+ "note": "The tutorials were cancelled (TutorialCall.htm).",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Computational Functional Genomics",
+     "authors": [
+      "Alvis Brazma {Alvis Brazma Dblpifxfjed}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "How Applied Technology Allows Decrease Energy Consumption through TOU (Time of Use) Management: A Practical Case",
+     "authors": [
+      "Diego Pavia"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpifxfjed": "85/5943"
+ }
+}
