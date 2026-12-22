@@ -1,6 +1,6 @@
 # SAC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SAC_atlas/**
+**Open the atlas: https://atlas-science.github.io/SAC_atlas/**
 
 A map of the people of **SAC (the ACM/SIGAPP Symposium on Applied Computing)**, a large yearly symposium on
 the applications of computing, organised by ACM SIGAPP (the Special Interest Group on Applied Computing) and
@@ -80,7 +80,7 @@ so that every user of dblp gets the fix.
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the other conference atlases
-(for example the [IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS)). Every build also writes
+(for example the [IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS)). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.

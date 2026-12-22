@@ -4,8 +4,8 @@ id: sac                        # short id, lower case; ids of papers start with 
 short: SAC
 name: ACM/SIGAPP Symposium on Applied Computing
 edition_word: symposium        # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/SAC_atlas
-site: https://zebozebo702.github.io/SAC_atlas/
+repo: https://github.com/ATLAS-science/SAC_atlas
+site: https://atlas-science.github.io/SAC_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at SAC (the ACM/SIGAPP Symposium on Applied
   Computing), a large yearly symposium on applications of computing, held since the 1980s, with some forty
