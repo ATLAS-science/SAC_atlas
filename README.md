@@ -118,5 +118,6 @@ The page uses [vis-network](https://visjs.github.io/vis-network/) for the drawin
 The page counts visits with [GoatCounter](https://www.goatcounter.com/). It sets no cookies and
 stores no personal data: only the page, the site a visitor came from, the country, the browser
 and the screen size.
-To tell people from robots, it also notes, once per visit, that the visitor moved about the page, stayed for a minute
-or opened an author's card. It never notes which author, nor what was typed.
+To tell people from robots, it also notes, once per visit, what the visitor looks like: a person (moved about the page,
+stayed for a minute, opened an author's card), a robot (its browser names a device that cannot exist) or no movement at
+all. It never notes which author, nor what was typed.
